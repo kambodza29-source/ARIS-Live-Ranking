@@ -2,7 +2,7 @@
   "season_start": "2026-11-03",
   "player_count": 326,
   "staff_count": 7,
-  "updated_at_local": "29.11.2026 16:01",
+  "updated_at_local": "29.11.2026 16:31",
   "staff": [
     {
       "ai_kills": 0,
@@ -707,13 +707,13 @@
       "ids": [
         "XwdQh5-9WB_43tFJt4eTku07s2ogtouYCU1FecZjjqQ="
       ],
-      "last_seen": "2026-11-26T19:20:45.720",
+      "last_seen": "2026-11-29T16:27:20.487",
       "longest_ai_kill_m": 824,
       "longest_ai_kill_weapon": "Desert Tech MDRX",
       "market_income": 803702,
       "market_sales": 913,
       "name": "Ryky_cz",
-      "vehicle_driver_entries": 38,
+      "vehicle_driver_entries": 39,
       "vehicle_passenger_entries": 7,
       "vehicle_trip_straightline_m": 41261.5,
       "vehicle_trips": 38,
@@ -1578,11 +1578,11 @@
       "ids": [
         "eRJy-IpSoVlpv1_lDjM5wcgyzP5tFGGfTbnD9MEaT4E="
       ],
-      "last_seen": "2026-11-29T15:23:39.072",
+      "last_seen": "2026-11-29T16:26:27.033",
       "longest_ai_kill_m": 266,
       "longest_ai_kill_weapon": "Mosin 91/30",
-      "market_income": 131544,
-      "market_sales": 184,
+      "market_income": 133574,
+      "market_sales": 190,
       "name": "Hanka",
       "vehicle_driver_entries": 0,
       "vehicle_passenger_entries": 0,
@@ -2356,13 +2356,13 @@
       "vehicle_trip_straightline_m": 27548.4,
       "vehicle_trips": 31,
       "weapons": {
+        "AAC Honey Badger": 1,
         "BK-18": 3,
         "CR-527": 12,
         "Deagle": 2,
         "Lee Enfield": 3,
         "SK 59/66": 7,
-        "VSD": 25,
-        "AAC Honey Badger": 1
+        "VSD": 25
       },
       "weapon_master_kills": 25,
       "is_admin": false,
@@ -2811,6 +2811,38 @@
     },
     {
       "ai_kills": 32,
+      "deaths": 0,
+      "favorite_weapon": "DMR",
+      "favorite_weapon_kills": 13,
+      "first_seen": "2026-11-10T00:18:00.814",
+      "ids": [
+        "aJrVC7SIZ7eT2K2fWy0wi3aT0xZ0QaszgsOGCeIOQ-Q="
+      ],
+      "last_seen": "2026-11-29T16:26:35.848",
+      "longest_ai_kill_m": 419,
+      "longest_ai_kill_weapon": "DMR",
+      "market_income": 84807,
+      "market_sales": 82,
+      "name": "Chosse_CZ",
+      "vehicle_driver_entries": 5,
+      "vehicle_passenger_entries": 0,
+      "vehicle_trip_straightline_m": 8125.0,
+      "vehicle_trips": 5,
+      "weapons": {
+        "BK-133": 1,
+        "BK-18": 5,
+        "CR-527": 10,
+        "DMR": 13,
+        "KAS-74U": 2,
+        "SK 59/66": 1
+      },
+      "weapon_master_kills": 13,
+      "is_admin": false,
+      "aris_score": 0,
+      "aris_score_breakdown": {}
+    },
+    {
+      "ai_kills": 32,
       "deaths": 12,
       "favorite_weapon": "CR-527",
       "favorite_weapon_kills": 20,
@@ -2836,38 +2868,6 @@
         "Sawed-off BK-12": 1
       },
       "weapon_master_kills": 20,
-      "is_admin": false,
-      "aris_score": 0,
-      "aris_score_breakdown": {}
-    },
-    {
-      "ai_kills": 31,
-      "deaths": 0,
-      "favorite_weapon": "DMR",
-      "favorite_weapon_kills": 12,
-      "first_seen": "2026-11-10T00:18:00.814",
-      "ids": [
-        "aJrVC7SIZ7eT2K2fWy0wi3aT0xZ0QaszgsOGCeIOQ-Q="
-      ],
-      "last_seen": "2026-11-29T15:46:51.763",
-      "longest_ai_kill_m": 419,
-      "longest_ai_kill_weapon": "DMR",
-      "market_income": 84807,
-      "market_sales": 82,
-      "name": "Chosse_CZ",
-      "vehicle_driver_entries": 5,
-      "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 8125.0,
-      "vehicle_trips": 5,
-      "weapons": {
-        "BK-133": 1,
-        "BK-18": 5,
-        "CR-527": 10,
-        "DMR": 12,
-        "KAS-74U": 2,
-        "SK 59/66": 1
-      },
-      "weapon_master_kills": 12,
       "is_admin": false,
       "aris_score": 0,
       "aris_score_breakdown": {}
@@ -3236,12 +3236,12 @@
       "weapons": {
         "AKML": 2,
         "CR-527": 12,
+        "R12": 1,
         "Revolver": 2,
         "SG5-K": 2,
         "SSG 82": 2,
         "Sawed-off BK-43": 2,
-        "VSD": 2,
-        "R12": 1
+        "VSD": 2
       },
       "weapon_master_kills": 12,
       "is_admin": false,
@@ -6247,13 +6247,13 @@
       "ids": [
         "XwdQh5-9WB_43tFJt4eTku07s2ogtouYCU1FecZjjqQ="
       ],
-      "last_seen": "2026-11-26T19:20:45.720",
+      "last_seen": "2026-11-29T16:27:20.487",
       "longest_ai_kill_m": 824,
       "longest_ai_kill_weapon": "Desert Tech MDRX",
       "market_income": 803702,
       "market_sales": 913,
       "name": "Ryky_cz",
-      "vehicle_driver_entries": 38,
+      "vehicle_driver_entries": 39,
       "vehicle_passenger_entries": 7,
       "vehicle_trip_straightline_m": 41261.5,
       "vehicle_trips": 38,
@@ -7172,13 +7172,13 @@
       "vehicle_trip_straightline_m": 27548.4,
       "vehicle_trips": 31,
       "weapons": {
+        "AAC Honey Badger": 1,
         "BK-18": 3,
         "CR-527": 12,
         "Deagle": 2,
         "Lee Enfield": 3,
         "SK 59/66": 7,
-        "VSD": 25,
-        "AAC Honey Badger": 1
+        "VSD": 25
       },
       "weapon_master_kills": 25,
       "is_admin": false,
@@ -8038,15 +8038,15 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 31,
+      "ai_kills": 32,
       "deaths": 0,
       "favorite_weapon": "DMR",
-      "favorite_weapon_kills": 12,
+      "favorite_weapon_kills": 13,
       "first_seen": "2026-11-10T00:18:00.814",
       "ids": [
         "aJrVC7SIZ7eT2K2fWy0wi3aT0xZ0QaszgsOGCeIOQ-Q="
       ],
-      "last_seen": "2026-11-29T15:46:51.763",
+      "last_seen": "2026-11-29T16:26:35.848",
       "longest_ai_kill_m": 419,
       "longest_ai_kill_weapon": "DMR",
       "market_income": 84807,
@@ -8060,11 +8060,11 @@
         "BK-133": 1,
         "BK-18": 5,
         "CR-527": 10,
-        "DMR": 12,
+        "DMR": 13,
         "KAS-74U": 2,
         "SK 59/66": 1
       },
-      "weapon_master_kills": 12,
+      "weapon_master_kills": 13,
       "is_admin": false,
       "aris_score": 0,
       "aris_score_breakdown": {}
@@ -8522,12 +8522,12 @@
       "weapons": {
         "AKML": 2,
         "CR-527": 12,
+        "R12": 1,
         "Revolver": 2,
         "SG5-K": 2,
         "SSG 82": 2,
         "Sawed-off BK-43": 2,
-        "VSD": 2,
-        "R12": 1
+        "VSD": 2
       },
       "weapon_master_kills": 12,
       "is_admin": false,
@@ -9179,11 +9179,11 @@
       "ids": [
         "eRJy-IpSoVlpv1_lDjM5wcgyzP5tFGGfTbnD9MEaT4E="
       ],
-      "last_seen": "2026-11-29T15:23:39.072",
+      "last_seen": "2026-11-29T16:26:27.033",
       "longest_ai_kill_m": 266,
       "longest_ai_kill_weapon": "Mosin 91/30",
-      "market_income": 131544,
-      "market_sales": 184,
+      "market_income": 133574,
+      "market_sales": 190,
       "name": "Hanka",
       "vehicle_driver_entries": 0,
       "vehicle_passenger_entries": 0,
@@ -14227,12 +14227,12 @@
       "weapons": {
         "AKML": 2,
         "CR-527": 12,
+        "R12": 1,
         "Revolver": 2,
         "SG5-K": 2,
         "SSG 82": 2,
         "Sawed-off BK-43": 2,
-        "VSD": 2,
-        "R12": 1
+        "VSD": 2
       },
       "weapon_master_kills": 12,
       "is_admin": false,
@@ -15740,13 +15740,13 @@
       "ids": [
         "XwdQh5-9WB_43tFJt4eTku07s2ogtouYCU1FecZjjqQ="
       ],
-      "last_seen": "2026-11-26T19:20:45.720",
+      "last_seen": "2026-11-29T16:27:20.487",
       "longest_ai_kill_m": 824,
       "longest_ai_kill_weapon": "Desert Tech MDRX",
       "market_income": 803702,
       "market_sales": 913,
       "name": "Ryky_cz",
-      "vehicle_driver_entries": 38,
+      "vehicle_driver_entries": 39,
       "vehicle_passenger_entries": 7,
       "vehicle_trip_straightline_m": 41261.5,
       "vehicle_trips": 38,
@@ -16976,11 +16976,11 @@
       "ids": [
         "eRJy-IpSoVlpv1_lDjM5wcgyzP5tFGGfTbnD9MEaT4E="
       ],
-      "last_seen": "2026-11-29T15:23:39.072",
+      "last_seen": "2026-11-29T16:26:27.033",
       "longest_ai_kill_m": 266,
       "longest_ai_kill_weapon": "Mosin 91/30",
-      "market_income": 131544,
-      "market_sales": 184,
+      "market_income": 133574,
+      "market_sales": 190,
       "name": "Hanka",
       "vehicle_driver_entries": 0,
       "vehicle_passenger_entries": 0,
@@ -18034,13 +18034,13 @@
       "vehicle_trip_straightline_m": 27548.4,
       "vehicle_trips": 31,
       "weapons": {
+        "AAC Honey Badger": 1,
         "BK-18": 3,
         "CR-527": 12,
         "Deagle": 2,
         "Lee Enfield": 3,
         "SK 59/66": 7,
-        "VSD": 25,
-        "AAC Honey Badger": 1
+        "VSD": 25
       },
       "weapon_master_kills": 25,
       "is_admin": false,
@@ -20019,13 +20019,13 @@
       "ids": [
         "XwdQh5-9WB_43tFJt4eTku07s2ogtouYCU1FecZjjqQ="
       ],
-      "last_seen": "2026-11-26T19:20:45.720",
+      "last_seen": "2026-11-29T16:27:20.487",
       "longest_ai_kill_m": 824,
       "longest_ai_kill_weapon": "Desert Tech MDRX",
       "market_income": 803702,
       "market_sales": 913,
       "name": "Ryky_cz",
-      "vehicle_driver_entries": 38,
+      "vehicle_driver_entries": 39,
       "vehicle_passenger_entries": 7,
       "vehicle_trip_straightline_m": 41261.5,
       "vehicle_trips": 38,
@@ -21178,11 +21178,11 @@
       "ids": [
         "eRJy-IpSoVlpv1_lDjM5wcgyzP5tFGGfTbnD9MEaT4E="
       ],
-      "last_seen": "2026-11-29T15:23:39.072",
+      "last_seen": "2026-11-29T16:26:27.033",
       "longest_ai_kill_m": 266,
       "longest_ai_kill_weapon": "Mosin 91/30",
-      "market_income": 131544,
-      "market_sales": 184,
+      "market_income": 133574,
+      "market_sales": 190,
       "name": "Hanka",
       "vehicle_driver_entries": 0,
       "vehicle_passenger_entries": 0,
@@ -21481,15 +21481,15 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 31,
+      "ai_kills": 32,
       "deaths": 0,
       "favorite_weapon": "DMR",
-      "favorite_weapon_kills": 12,
+      "favorite_weapon_kills": 13,
       "first_seen": "2026-11-10T00:18:00.814",
       "ids": [
         "aJrVC7SIZ7eT2K2fWy0wi3aT0xZ0QaszgsOGCeIOQ-Q="
       ],
-      "last_seen": "2026-11-29T15:46:51.763",
+      "last_seen": "2026-11-29T16:26:35.848",
       "longest_ai_kill_m": 419,
       "longest_ai_kill_weapon": "DMR",
       "market_income": 84807,
@@ -21503,11 +21503,11 @@
         "BK-133": 1,
         "BK-18": 5,
         "CR-527": 10,
-        "DMR": 12,
+        "DMR": 13,
         "KAS-74U": 2,
         "SK 59/66": 1
       },
-      "weapon_master_kills": 12,
+      "weapon_master_kills": 13,
       "is_admin": false,
       "aris_score": 0,
       "aris_score_breakdown": {}
@@ -21534,12 +21534,12 @@
       "weapons": {
         "AKML": 2,
         "CR-527": 12,
+        "R12": 1,
         "Revolver": 2,
         "SG5-K": 2,
         "SSG 82": 2,
         "Sawed-off BK-43": 2,
-        "VSD": 2,
-        "R12": 1
+        "VSD": 2
       },
       "weapon_master_kills": 12,
       "is_admin": false,
@@ -21566,13 +21566,13 @@
       "vehicle_trip_straightline_m": 27548.4,
       "vehicle_trips": 31,
       "weapons": {
+        "AAC Honey Badger": 1,
         "BK-18": 3,
         "CR-527": 12,
         "Deagle": 2,
         "Lee Enfield": 3,
         "SK 59/66": 7,
-        "VSD": 25,
-        "AAC Honey Badger": 1
+        "VSD": 25
       },
       "weapon_master_kills": 25,
       "is_admin": false,
@@ -24002,13 +24002,13 @@
       "ids": [
         "XwdQh5-9WB_43tFJt4eTku07s2ogtouYCU1FecZjjqQ="
       ],
-      "last_seen": "2026-11-26T19:20:45.720",
+      "last_seen": "2026-11-29T16:27:20.487",
       "longest_ai_kill_m": 824,
       "longest_ai_kill_weapon": "Desert Tech MDRX",
       "market_income": 803702,
       "market_sales": 913,
       "name": "Ryky_cz",
-      "vehicle_driver_entries": 38,
+      "vehicle_driver_entries": 39,
       "vehicle_passenger_entries": 7,
       "vehicle_trip_straightline_m": 41261.5,
       "vehicle_trips": 38,
@@ -24197,13 +24197,13 @@
       "vehicle_trip_straightline_m": 27548.4,
       "vehicle_trips": 31,
       "weapons": {
+        "AAC Honey Badger": 1,
         "BK-18": 3,
         "CR-527": 12,
         "Deagle": 2,
         "Lee Enfield": 3,
         "SK 59/66": 7,
-        "VSD": 25,
-        "AAC Honey Badger": 1
+        "VSD": 25
       },
       "weapon_master_kills": 25,
       "is_admin": false,
@@ -24657,15 +24657,15 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 31,
+      "ai_kills": 32,
       "deaths": 0,
       "favorite_weapon": "DMR",
-      "favorite_weapon_kills": 12,
+      "favorite_weapon_kills": 13,
       "first_seen": "2026-11-10T00:18:00.814",
       "ids": [
         "aJrVC7SIZ7eT2K2fWy0wi3aT0xZ0QaszgsOGCeIOQ-Q="
       ],
-      "last_seen": "2026-11-29T15:46:51.763",
+      "last_seen": "2026-11-29T16:26:35.848",
       "longest_ai_kill_m": 419,
       "longest_ai_kill_weapon": "DMR",
       "market_income": 84807,
@@ -24679,11 +24679,11 @@
         "BK-133": 1,
         "BK-18": 5,
         "CR-527": 10,
-        "DMR": 12,
+        "DMR": 13,
         "KAS-74U": 2,
         "SK 59/66": 1
       },
-      "weapon_master_kills": 12,
+      "weapon_master_kills": 13,
       "is_admin": false,
       "aris_score": 0,
       "aris_score_breakdown": {}
@@ -25546,13 +25546,13 @@
       "ids": [
         "XwdQh5-9WB_43tFJt4eTku07s2ogtouYCU1FecZjjqQ="
       ],
-      "last_seen": "2026-11-26T19:20:45.720",
+      "last_seen": "2026-11-29T16:27:20.487",
       "longest_ai_kill_m": 824,
       "longest_ai_kill_weapon": "Desert Tech MDRX",
       "market_income": 803702,
       "market_sales": 913,
       "name": "Ryky_cz",
-      "vehicle_driver_entries": 38,
+      "vehicle_driver_entries": 39,
       "vehicle_passenger_entries": 7,
       "vehicle_trip_straightline_m": 41261.5,
       "vehicle_trips": 38,
@@ -26925,13 +26925,13 @@
       "vehicle_trip_straightline_m": 27548.4,
       "vehicle_trips": 31,
       "weapons": {
+        "AAC Honey Badger": 1,
         "BK-18": 3,
         "CR-527": 12,
         "Deagle": 2,
         "Lee Enfield": 3,
         "SK 59/66": 7,
-        "VSD": 25,
-        "AAC Honey Badger": 1
+        "VSD": 25
       },
       "weapon_master_kills": 25,
       "is_admin": false,
@@ -27050,11 +27050,11 @@
       "ids": [
         "eRJy-IpSoVlpv1_lDjM5wcgyzP5tFGGfTbnD9MEaT4E="
       ],
-      "last_seen": "2026-11-29T15:23:39.072",
+      "last_seen": "2026-11-29T16:26:27.033",
       "longest_ai_kill_m": 266,
       "longest_ai_kill_weapon": "Mosin 91/30",
-      "market_income": 131544,
-      "market_sales": 184,
+      "market_income": 133574,
+      "market_sales": 190,
       "name": "Hanka",
       "vehicle_driver_entries": 0,
       "vehicle_passenger_entries": 0,
@@ -28133,6 +28133,38 @@
       "aris_score_breakdown": {}
     },
     {
+      "ai_kills": 32,
+      "deaths": 0,
+      "favorite_weapon": "DMR",
+      "favorite_weapon_kills": 13,
+      "first_seen": "2026-11-10T00:18:00.814",
+      "ids": [
+        "aJrVC7SIZ7eT2K2fWy0wi3aT0xZ0QaszgsOGCeIOQ-Q="
+      ],
+      "last_seen": "2026-11-29T16:26:35.848",
+      "longest_ai_kill_m": 419,
+      "longest_ai_kill_weapon": "DMR",
+      "market_income": 84807,
+      "market_sales": 82,
+      "name": "Chosse_CZ",
+      "vehicle_driver_entries": 5,
+      "vehicle_passenger_entries": 0,
+      "vehicle_trip_straightline_m": 8125.0,
+      "vehicle_trips": 5,
+      "weapons": {
+        "BK-133": 1,
+        "BK-18": 5,
+        "CR-527": 10,
+        "DMR": 13,
+        "KAS-74U": 2,
+        "SK 59/66": 1
+      },
+      "weapon_master_kills": 13,
+      "is_admin": false,
+      "aris_score": 0,
+      "aris_score_breakdown": {}
+    },
+    {
       "ai_kills": 33,
       "deaths": 1,
       "favorite_weapon": "AKS-74UN",
@@ -28429,38 +28461,6 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 31,
-      "deaths": 0,
-      "favorite_weapon": "DMR",
-      "favorite_weapon_kills": 12,
-      "first_seen": "2026-11-10T00:18:00.814",
-      "ids": [
-        "aJrVC7SIZ7eT2K2fWy0wi3aT0xZ0QaszgsOGCeIOQ-Q="
-      ],
-      "last_seen": "2026-11-29T15:46:51.763",
-      "longest_ai_kill_m": 419,
-      "longest_ai_kill_weapon": "DMR",
-      "market_income": 84807,
-      "market_sales": 82,
-      "name": "Chosse_CZ",
-      "vehicle_driver_entries": 5,
-      "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 8125.0,
-      "vehicle_trips": 5,
-      "weapons": {
-        "BK-133": 1,
-        "BK-18": 5,
-        "CR-527": 10,
-        "DMR": 12,
-        "KAS-74U": 2,
-        "SK 59/66": 1
-      },
-      "weapon_master_kills": 12,
-      "is_admin": false,
-      "aris_score": 0,
-      "aris_score_breakdown": {}
-    },
-    {
       "ai_kills": 63,
       "deaths": 2,
       "favorite_weapon": "AKS-74UN",
@@ -28548,12 +28548,12 @@
       "weapons": {
         "AKML": 2,
         "CR-527": 12,
+        "R12": 1,
         "Revolver": 2,
         "SG5-K": 2,
         "SSG 82": 2,
         "Sawed-off BK-43": 2,
-        "VSD": 2,
-        "R12": 1
+        "VSD": 2
       },
       "weapon_master_kills": 12,
       "is_admin": false,
@@ -31498,13 +31498,13 @@
       "ids": [
         "XwdQh5-9WB_43tFJt4eTku07s2ogtouYCU1FecZjjqQ="
       ],
-      "last_seen": "2026-11-26T19:20:45.720",
+      "last_seen": "2026-11-29T16:27:20.487",
       "longest_ai_kill_m": 824,
       "longest_ai_kill_weapon": "Desert Tech MDRX",
       "market_income": 803702,
       "market_sales": 913,
       "name": "Ryky_cz",
-      "vehicle_driver_entries": 38,
+      "vehicle_driver_entries": 39,
       "vehicle_passenger_entries": 7,
       "vehicle_trip_straightline_m": 41261.5,
       "vehicle_trips": 38,
@@ -32703,11 +32703,11 @@
       "ids": [
         "eRJy-IpSoVlpv1_lDjM5wcgyzP5tFGGfTbnD9MEaT4E="
       ],
-      "last_seen": "2026-11-29T15:23:39.072",
+      "last_seen": "2026-11-29T16:26:27.033",
       "longest_ai_kill_m": 266,
       "longest_ai_kill_weapon": "Mosin 91/30",
-      "market_income": 131544,
-      "market_sales": 184,
+      "market_income": 133574,
+      "market_sales": 190,
       "name": "Hanka",
       "vehicle_driver_entries": 0,
       "vehicle_passenger_entries": 0,
@@ -33100,13 +33100,13 @@
       "vehicle_trip_straightline_m": 27548.4,
       "vehicle_trips": 31,
       "weapons": {
+        "AAC Honey Badger": 1,
         "BK-18": 3,
         "CR-527": 12,
         "Deagle": 2,
         "Lee Enfield": 3,
         "SK 59/66": 7,
-        "VSD": 25,
-        "AAC Honey Badger": 1
+        "VSD": 25
       },
       "weapon_master_kills": 25,
       "is_admin": false,
@@ -33306,15 +33306,15 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 31,
+      "ai_kills": 32,
       "deaths": 0,
       "favorite_weapon": "DMR",
-      "favorite_weapon_kills": 12,
+      "favorite_weapon_kills": 13,
       "first_seen": "2026-11-10T00:18:00.814",
       "ids": [
         "aJrVC7SIZ7eT2K2fWy0wi3aT0xZ0QaszgsOGCeIOQ-Q="
       ],
-      "last_seen": "2026-11-29T15:46:51.763",
+      "last_seen": "2026-11-29T16:26:35.848",
       "longest_ai_kill_m": 419,
       "longest_ai_kill_weapon": "DMR",
       "market_income": 84807,
@@ -33328,11 +33328,11 @@
         "BK-133": 1,
         "BK-18": 5,
         "CR-527": 10,
-        "DMR": 12,
+        "DMR": 13,
         "KAS-74U": 2,
         "SK 59/66": 1
       },
-      "weapon_master_kills": 12,
+      "weapon_master_kills": 13,
       "is_admin": false,
       "aris_score": 0,
       "aris_score_breakdown": {}
@@ -33396,12 +33396,12 @@
       "weapons": {
         "AKML": 2,
         "CR-527": 12,
+        "R12": 1,
         "Revolver": 2,
         "SG5-K": 2,
         "SSG 82": 2,
         "Sawed-off BK-43": 2,
-        "VSD": 2,
-        "R12": 1
+        "VSD": 2
       },
       "weapon_master_kills": 12,
       "is_admin": false,
@@ -35320,13 +35320,13 @@
       "ids": [
         "XwdQh5-9WB_43tFJt4eTku07s2ogtouYCU1FecZjjqQ="
       ],
-      "last_seen": "2026-11-26T19:20:45.720",
+      "last_seen": "2026-11-29T16:27:20.487",
       "longest_ai_kill_m": 824,
       "longest_ai_kill_weapon": "Desert Tech MDRX",
       "market_income": 803702,
       "market_sales": 913,
       "name": "Ryky_cz",
-      "vehicle_driver_entries": 38,
+      "vehicle_driver_entries": 39,
       "vehicle_passenger_entries": 7,
       "vehicle_trip_straightline_m": 41261.5,
       "vehicle_trips": 38,
