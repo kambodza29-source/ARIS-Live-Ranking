@@ -2,7 +2,7 @@
   "season_start": "2026-11-03",
   "player_count": 368,
   "staff_count": 7,
-  "updated_at_local": "05.12.2026 07:01",
+  "updated_at_local": "05.12.2026 07:31",
   "staff": [
     {
       "ai_kills": 14,
@@ -1797,6 +1797,49 @@
     },
     {
       "ai_kills": 93,
+      "deaths": 3,
+      "favorite_weapon": "CR-550 Savanna",
+      "favorite_weapon_kills": 27,
+      "first_seen": "2026-11-18T07:13:33.456",
+      "ids": [
+        "bvPSP7NqJ7NHusqLi6Zd_Chqn-lCc4buGoJ4Di_0zAQ="
+      ],
+      "last_seen": "2026-12-05T07:17:14.800",
+      "longest_ai_kill_m": 690,
+      "longest_ai_kill_weapon": "B&T APR338",
+      "market_income": 108046,
+      "market_sales": 94,
+      "name": "BOT",
+      "vehicle_driver_entries": 0,
+      "vehicle_passenger_entries": 0,
+      "vehicle_trip_straightline_m": 0.0,
+      "vehicle_trips": 0,
+      "weapons": {
+        "AUR A1": 1,
+        "B&T APR338": 6,
+        "Blaze": 6,
+        "CR-527": 2,
+        "CR-550 Savanna": 27,
+        "CR-61 Skorpion": 2,
+        "Crossbow": 1,
+        "IJ-70": 1,
+        "K14": 2,
+        "KA-101": 1,
+        "Kolt 1911": 1,
+        "M110 SASS": 11,
+        "M4-A1": 5,
+        "Repeater Carbine": 5,
+        "SCR 16": 1,
+        "SK 59/66": 20,
+        "SVAL": 1
+      },
+      "weapon_master_kills": 27,
+      "is_admin": false,
+      "aris_score": 0,
+      "aris_score_breakdown": {}
+    },
+    {
+      "ai_kills": 93,
       "deaths": 12,
       "favorite_weapon": "CR-527",
       "favorite_weapon_kills": 35,
@@ -1866,49 +1909,6 @@
         "VSD": 18
       },
       "weapon_master_kills": 36,
-      "is_admin": false,
-      "aris_score": 0,
-      "aris_score_breakdown": {}
-    },
-    {
-      "ai_kills": 91,
-      "deaths": 3,
-      "favorite_weapon": "CR-550 Savanna",
-      "favorite_weapon_kills": 27,
-      "first_seen": "2026-11-18T07:13:33.456",
-      "ids": [
-        "bvPSP7NqJ7NHusqLi6Zd_Chqn-lCc4buGoJ4Di_0zAQ="
-      ],
-      "last_seen": "2026-12-05T05:48:27.217",
-      "longest_ai_kill_m": 690,
-      "longest_ai_kill_weapon": "B&T APR338",
-      "market_income": 108046,
-      "market_sales": 94,
-      "name": "BOT",
-      "vehicle_driver_entries": 0,
-      "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 0.0,
-      "vehicle_trips": 0,
-      "weapons": {
-        "AUR A1": 1,
-        "B&T APR338": 6,
-        "Blaze": 6,
-        "CR-527": 2,
-        "CR-550 Savanna": 27,
-        "CR-61 Skorpion": 2,
-        "Crossbow": 1,
-        "IJ-70": 1,
-        "K14": 2,
-        "KA-101": 1,
-        "Kolt 1911": 1,
-        "M110 SASS": 9,
-        "M4-A1": 5,
-        "Repeater Carbine": 5,
-        "SCR 16": 1,
-        "SK 59/66": 20,
-        "SVAL": 1
-      },
-      "weapon_master_kills": 27,
       "is_admin": false,
       "aris_score": 0,
       "aris_score_breakdown": {}
@@ -4221,6 +4221,37 @@
       "aris_score_breakdown": {}
     },
     {
+      "ai_kills": 17,
+      "deaths": 0,
+      "favorite_weapon": "HK G28 TAN",
+      "favorite_weapon_kills": 6,
+      "first_seen": "2026-11-07T18:34:23.520",
+      "ids": [
+        "D30THmNziltET7_qC95mkj5NyKYPGjASw4l8d1ClbN8="
+      ],
+      "last_seen": "2026-12-05T07:15:47.704",
+      "longest_ai_kill_m": 371,
+      "longest_ai_kill_weapon": "B&T APR338",
+      "market_income": 63781,
+      "market_sales": 60,
+      "name": "Siedma",
+      "vehicle_driver_entries": 23,
+      "vehicle_passenger_entries": 1,
+      "vehicle_trip_straightline_m": 4654.0,
+      "vehicle_trips": 19,
+      "weapons": {
+        "HK G28": 2,
+        "HK G28 TAN": 6,
+        "RPK-74M": 2,
+        "SCR 16": 4,
+        "B&T APR338": 3
+      },
+      "weapon_master_kills": 6,
+      "is_admin": false,
+      "aris_score": 0,
+      "aris_score_breakdown": {}
+    },
+    {
       "ai_kills": 16,
       "deaths": 3,
       "favorite_weapon": "Desert Tech MDRX",
@@ -4366,36 +4397,6 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 14,
-      "deaths": 0,
-      "favorite_weapon": "HK G28 TAN",
-      "favorite_weapon_kills": 6,
-      "first_seen": "2026-11-07T18:34:23.520",
-      "ids": [
-        "D30THmNziltET7_qC95mkj5NyKYPGjASw4l8d1ClbN8="
-      ],
-      "last_seen": "2026-12-05T06:56:23.714",
-      "longest_ai_kill_m": 153,
-      "longest_ai_kill_weapon": "HK G28 TAN",
-      "market_income": 63781,
-      "market_sales": 60,
-      "name": "Siedma",
-      "vehicle_driver_entries": 19,
-      "vehicle_passenger_entries": 1,
-      "vehicle_trip_straightline_m": 2913.4,
-      "vehicle_trips": 14,
-      "weapons": {
-        "HK G28": 2,
-        "HK G28 TAN": 6,
-        "RPK-74M": 2,
-        "SCR 16": 4
-      },
-      "weapon_master_kills": 6,
-      "is_admin": false,
-      "aris_score": 0,
-      "aris_score_breakdown": {}
-    },
-    {
       "ai_kills": 13,
       "deaths": 0,
       "favorite_weapon": "DMR",
@@ -4419,6 +4420,35 @@
         "DMR": 10
       },
       "weapon_master_kills": 10,
+      "is_admin": false,
+      "aris_score": 0,
+      "aris_score_breakdown": {}
+    },
+    {
+      "ai_kills": 13,
+      "deaths": 3,
+      "favorite_weapon": "Blaze",
+      "favorite_weapon_kills": 8,
+      "first_seen": "2026-11-29T21:02:07.342",
+      "ids": [
+        "vhB9DLCDVgsZ26ECgD7d-fGXqirDYZqb_ZG1Wwqv9ZM="
+      ],
+      "last_seen": "2026-12-05T07:27:30.313",
+      "longest_ai_kill_m": 110,
+      "longest_ai_kill_weapon": "Blaze",
+      "market_income": 5508,
+      "market_sales": 9,
+      "name": "hipik",
+      "vehicle_driver_entries": 0,
+      "vehicle_passenger_entries": 0,
+      "vehicle_trip_straightline_m": 0.0,
+      "vehicle_trips": 0,
+      "weapons": {
+        "BK-18": 1,
+        "Blaze": 8,
+        "CR-527": 4
+      },
+      "weapon_master_kills": 8,
       "is_admin": false,
       "aris_score": 0,
       "aris_score_breakdown": {}
@@ -4864,34 +4894,6 @@
       "weapons": {
         "AK-103 TAN (Multikaliberní)": 1,
         "DMR": 8
-      },
-      "weapon_master_kills": 8,
-      "is_admin": false,
-      "aris_score": 0,
-      "aris_score_breakdown": {}
-    },
-    {
-      "ai_kills": 9,
-      "deaths": 3,
-      "favorite_weapon": "Blaze",
-      "favorite_weapon_kills": 8,
-      "first_seen": "2026-11-29T21:02:07.342",
-      "ids": [
-        "vhB9DLCDVgsZ26ECgD7d-fGXqirDYZqb_ZG1Wwqv9ZM="
-      ],
-      "last_seen": "2026-12-02T04:42:39.134",
-      "longest_ai_kill_m": 110,
-      "longest_ai_kill_weapon": "Blaze",
-      "market_income": 5508,
-      "market_sales": 9,
-      "name": "hipik",
-      "vehicle_driver_entries": 0,
-      "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 0.0,
-      "vehicle_trips": 0,
-      "weapons": {
-        "BK-18": 1,
-        "Blaze": 8
       },
       "weapon_master_kills": 8,
       "is_admin": false,
@@ -7630,7 +7632,7 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 91,
+      "ai_kills": 93,
       "deaths": 3,
       "favorite_weapon": "CR-550 Savanna",
       "favorite_weapon_kills": 27,
@@ -7638,7 +7640,7 @@
       "ids": [
         "bvPSP7NqJ7NHusqLi6Zd_Chqn-lCc4buGoJ4Di_0zAQ="
       ],
-      "last_seen": "2026-12-05T05:48:27.217",
+      "last_seen": "2026-12-05T07:17:14.800",
       "longest_ai_kill_m": 690,
       "longest_ai_kill_weapon": "B&T APR338",
       "market_income": 108046,
@@ -7660,7 +7662,7 @@
         "K14": 2,
         "KA-101": 1,
         "Kolt 1911": 1,
-        "M110 SASS": 9,
+        "M110 SASS": 11,
         "M4-A1": 5,
         "Repeater Carbine": 5,
         "SCR 16": 1,
@@ -9490,6 +9492,37 @@
         "SK 59/66": 5
       },
       "weapon_master_kills": 21,
+      "is_admin": false,
+      "aris_score": 0,
+      "aris_score_breakdown": {}
+    },
+    {
+      "ai_kills": 17,
+      "deaths": 0,
+      "favorite_weapon": "HK G28 TAN",
+      "favorite_weapon_kills": 6,
+      "first_seen": "2026-11-07T18:34:23.520",
+      "ids": [
+        "D30THmNziltET7_qC95mkj5NyKYPGjASw4l8d1ClbN8="
+      ],
+      "last_seen": "2026-12-05T07:15:47.704",
+      "longest_ai_kill_m": 371,
+      "longest_ai_kill_weapon": "B&T APR338",
+      "market_income": 63781,
+      "market_sales": 60,
+      "name": "Siedma",
+      "vehicle_driver_entries": 23,
+      "vehicle_passenger_entries": 1,
+      "vehicle_trip_straightline_m": 4654.0,
+      "vehicle_trips": 19,
+      "weapons": {
+        "HK G28": 2,
+        "HK G28 TAN": 6,
+        "RPK-74M": 2,
+        "SCR 16": 4,
+        "B&T APR338": 3
+      },
+      "weapon_master_kills": 6,
       "is_admin": false,
       "aris_score": 0,
       "aris_score_breakdown": {}
@@ -11376,36 +11409,6 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 14,
-      "deaths": 0,
-      "favorite_weapon": "HK G28 TAN",
-      "favorite_weapon_kills": 6,
-      "first_seen": "2026-11-07T18:34:23.520",
-      "ids": [
-        "D30THmNziltET7_qC95mkj5NyKYPGjASw4l8d1ClbN8="
-      ],
-      "last_seen": "2026-12-05T06:56:23.714",
-      "longest_ai_kill_m": 153,
-      "longest_ai_kill_weapon": "HK G28 TAN",
-      "market_income": 63781,
-      "market_sales": 60,
-      "name": "Siedma",
-      "vehicle_driver_entries": 19,
-      "vehicle_passenger_entries": 1,
-      "vehicle_trip_straightline_m": 2913.4,
-      "vehicle_trips": 14,
-      "weapons": {
-        "HK G28": 2,
-        "HK G28 TAN": 6,
-        "RPK-74M": 2,
-        "SCR 16": 4
-      },
-      "weapon_master_kills": 6,
-      "is_admin": false,
-      "aris_score": 0,
-      "aris_score_breakdown": {}
-    },
-    {
       "ai_kills": 12,
       "deaths": 2,
       "favorite_weapon": "BK-18",
@@ -11723,7 +11726,7 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 9,
+      "ai_kills": 13,
       "deaths": 3,
       "favorite_weapon": "Blaze",
       "favorite_weapon_kills": 8,
@@ -11731,7 +11734,7 @@
       "ids": [
         "vhB9DLCDVgsZ26ECgD7d-fGXqirDYZqb_ZG1Wwqv9ZM="
       ],
-      "last_seen": "2026-12-02T04:42:39.134",
+      "last_seen": "2026-12-05T07:27:30.313",
       "longest_ai_kill_m": 110,
       "longest_ai_kill_weapon": "Blaze",
       "market_income": 5508,
@@ -11743,7 +11746,8 @@
       "vehicle_trips": 0,
       "weapons": {
         "BK-18": 1,
-        "Blaze": 8
+        "Blaze": 8,
+        "CR-527": 4
       },
       "weapon_master_kills": 8,
       "is_admin": false,
@@ -15333,7 +15337,7 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 91,
+      "ai_kills": 93,
       "deaths": 3,
       "favorite_weapon": "CR-550 Savanna",
       "favorite_weapon_kills": 27,
@@ -15341,7 +15345,7 @@
       "ids": [
         "bvPSP7NqJ7NHusqLi6Zd_Chqn-lCc4buGoJ4Di_0zAQ="
       ],
-      "last_seen": "2026-12-05T05:48:27.217",
+      "last_seen": "2026-12-05T07:17:14.800",
       "longest_ai_kill_m": 690,
       "longest_ai_kill_weapon": "B&T APR338",
       "market_income": 108046,
@@ -15363,7 +15367,7 @@
         "K14": 2,
         "KA-101": 1,
         "Kolt 1911": 1,
-        "M110 SASS": 9,
+        "M110 SASS": 11,
         "M4-A1": 5,
         "Repeater Carbine": 5,
         "SCR 16": 1,
@@ -15630,7 +15634,7 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 9,
+      "ai_kills": 13,
       "deaths": 3,
       "favorite_weapon": "Blaze",
       "favorite_weapon_kills": 8,
@@ -15638,7 +15642,7 @@
       "ids": [
         "vhB9DLCDVgsZ26ECgD7d-fGXqirDYZqb_ZG1Wwqv9ZM="
       ],
-      "last_seen": "2026-12-02T04:42:39.134",
+      "last_seen": "2026-12-05T07:27:30.313",
       "longest_ai_kill_m": 110,
       "longest_ai_kill_weapon": "Blaze",
       "market_income": 5508,
@@ -15650,7 +15654,8 @@
       "vehicle_trips": 0,
       "weapons": {
         "BK-18": 1,
-        "Blaze": 8
+        "Blaze": 8,
+        "CR-527": 4
       },
       "weapon_master_kills": 8,
       "is_admin": false,
@@ -24052,7 +24057,7 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 91,
+      "ai_kills": 93,
       "deaths": 3,
       "favorite_weapon": "CR-550 Savanna",
       "favorite_weapon_kills": 27,
@@ -24060,7 +24065,7 @@
       "ids": [
         "bvPSP7NqJ7NHusqLi6Zd_Chqn-lCc4buGoJ4Di_0zAQ="
       ],
-      "last_seen": "2026-12-05T05:48:27.217",
+      "last_seen": "2026-12-05T07:17:14.800",
       "longest_ai_kill_m": 690,
       "longest_ai_kill_weapon": "B&T APR338",
       "market_income": 108046,
@@ -24082,7 +24087,7 @@
         "K14": 2,
         "KA-101": 1,
         "Kolt 1911": 1,
-        "M110 SASS": 9,
+        "M110 SASS": 11,
         "M4-A1": 5,
         "Repeater Carbine": 5,
         "SCR 16": 1,
@@ -24381,7 +24386,7 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 14,
+      "ai_kills": 17,
       "deaths": 0,
       "favorite_weapon": "HK G28 TAN",
       "favorite_weapon_kills": 6,
@@ -24389,21 +24394,22 @@
       "ids": [
         "D30THmNziltET7_qC95mkj5NyKYPGjASw4l8d1ClbN8="
       ],
-      "last_seen": "2026-12-05T06:56:23.714",
-      "longest_ai_kill_m": 153,
-      "longest_ai_kill_weapon": "HK G28 TAN",
+      "last_seen": "2026-12-05T07:15:47.704",
+      "longest_ai_kill_m": 371,
+      "longest_ai_kill_weapon": "B&T APR338",
       "market_income": 63781,
       "market_sales": 60,
       "name": "Siedma",
-      "vehicle_driver_entries": 19,
+      "vehicle_driver_entries": 23,
       "vehicle_passenger_entries": 1,
-      "vehicle_trip_straightline_m": 2913.4,
-      "vehicle_trips": 14,
+      "vehicle_trip_straightline_m": 4654.0,
+      "vehicle_trips": 19,
       "weapons": {
         "HK G28": 2,
         "HK G28 TAN": 6,
         "RPK-74M": 2,
-        "SCR 16": 4
+        "SCR 16": 4,
+        "B&T APR338": 3
       },
       "weapon_master_kills": 6,
       "is_admin": false,
@@ -25318,7 +25324,7 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 9,
+      "ai_kills": 13,
       "deaths": 3,
       "favorite_weapon": "Blaze",
       "favorite_weapon_kills": 8,
@@ -25326,7 +25332,7 @@
       "ids": [
         "vhB9DLCDVgsZ26ECgD7d-fGXqirDYZqb_ZG1Wwqv9ZM="
       ],
-      "last_seen": "2026-12-02T04:42:39.134",
+      "last_seen": "2026-12-05T07:27:30.313",
       "longest_ai_kill_m": 110,
       "longest_ai_kill_weapon": "Blaze",
       "market_income": 5508,
@@ -25338,7 +25344,8 @@
       "vehicle_trips": 0,
       "weapons": {
         "BK-18": 1,
-        "Blaze": 8
+        "Blaze": 8,
+        "CR-527": 4
       },
       "weapon_master_kills": 8,
       "is_admin": false,
@@ -28622,6 +28629,37 @@
       "aris_score_breakdown": {}
     },
     {
+      "ai_kills": 17,
+      "deaths": 0,
+      "favorite_weapon": "HK G28 TAN",
+      "favorite_weapon_kills": 6,
+      "first_seen": "2026-11-07T18:34:23.520",
+      "ids": [
+        "D30THmNziltET7_qC95mkj5NyKYPGjASw4l8d1ClbN8="
+      ],
+      "last_seen": "2026-12-05T07:15:47.704",
+      "longest_ai_kill_m": 371,
+      "longest_ai_kill_weapon": "B&T APR338",
+      "market_income": 63781,
+      "market_sales": 60,
+      "name": "Siedma",
+      "vehicle_driver_entries": 23,
+      "vehicle_passenger_entries": 1,
+      "vehicle_trip_straightline_m": 4654.0,
+      "vehicle_trips": 19,
+      "weapons": {
+        "HK G28": 2,
+        "HK G28 TAN": 6,
+        "RPK-74M": 2,
+        "SCR 16": 4,
+        "B&T APR338": 3
+      },
+      "weapon_master_kills": 6,
+      "is_admin": false,
+      "aris_score": 0,
+      "aris_score_breakdown": {}
+    },
+    {
       "ai_kills": 2,
       "deaths": 0,
       "favorite_weapon": "Accuracy International AX50",
@@ -28702,36 +28740,6 @@
         "VSD": 1
       },
       "weapon_master_kills": 4,
-      "is_admin": false,
-      "aris_score": 0,
-      "aris_score_breakdown": {}
-    },
-    {
-      "ai_kills": 14,
-      "deaths": 0,
-      "favorite_weapon": "HK G28 TAN",
-      "favorite_weapon_kills": 6,
-      "first_seen": "2026-11-07T18:34:23.520",
-      "ids": [
-        "D30THmNziltET7_qC95mkj5NyKYPGjASw4l8d1ClbN8="
-      ],
-      "last_seen": "2026-12-05T06:56:23.714",
-      "longest_ai_kill_m": 153,
-      "longest_ai_kill_weapon": "HK G28 TAN",
-      "market_income": 63781,
-      "market_sales": 60,
-      "name": "Siedma",
-      "vehicle_driver_entries": 19,
-      "vehicle_passenger_entries": 1,
-      "vehicle_trip_straightline_m": 2913.4,
-      "vehicle_trips": 14,
-      "weapons": {
-        "HK G28": 2,
-        "HK G28 TAN": 6,
-        "RPK-74M": 2,
-        "SCR 16": 4
-      },
-      "weapon_master_kills": 6,
       "is_admin": false,
       "aris_score": 0,
       "aris_score_breakdown": {}
@@ -31075,7 +31083,7 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 91,
+      "ai_kills": 93,
       "deaths": 3,
       "favorite_weapon": "CR-550 Savanna",
       "favorite_weapon_kills": 27,
@@ -31083,7 +31091,7 @@
       "ids": [
         "bvPSP7NqJ7NHusqLi6Zd_Chqn-lCc4buGoJ4Di_0zAQ="
       ],
-      "last_seen": "2026-12-05T05:48:27.217",
+      "last_seen": "2026-12-05T07:17:14.800",
       "longest_ai_kill_m": 690,
       "longest_ai_kill_weapon": "B&T APR338",
       "market_income": 108046,
@@ -31105,7 +31113,7 @@
         "K14": 2,
         "KA-101": 1,
         "Kolt 1911": 1,
-        "M110 SASS": 9,
+        "M110 SASS": 11,
         "M4-A1": 5,
         "Repeater Carbine": 5,
         "SCR 16": 1,
@@ -33163,7 +33171,7 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 9,
+      "ai_kills": 13,
       "deaths": 3,
       "favorite_weapon": "Blaze",
       "favorite_weapon_kills": 8,
@@ -33171,7 +33179,7 @@
       "ids": [
         "vhB9DLCDVgsZ26ECgD7d-fGXqirDYZqb_ZG1Wwqv9ZM="
       ],
-      "last_seen": "2026-12-02T04:42:39.134",
+      "last_seen": "2026-12-05T07:27:30.313",
       "longest_ai_kill_m": 110,
       "longest_ai_kill_weapon": "Blaze",
       "market_income": 5508,
@@ -33183,7 +33191,8 @@
       "vehicle_trips": 0,
       "weapons": {
         "BK-18": 1,
-        "Blaze": 8
+        "Blaze": 8,
+        "CR-527": 4
       },
       "weapon_master_kills": 8,
       "is_admin": false,
@@ -33633,7 +33642,7 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 14,
+      "ai_kills": 17,
       "deaths": 0,
       "favorite_weapon": "HK G28 TAN",
       "favorite_weapon_kills": 6,
@@ -33641,21 +33650,22 @@
       "ids": [
         "D30THmNziltET7_qC95mkj5NyKYPGjASw4l8d1ClbN8="
       ],
-      "last_seen": "2026-12-05T06:56:23.714",
-      "longest_ai_kill_m": 153,
-      "longest_ai_kill_weapon": "HK G28 TAN",
+      "last_seen": "2026-12-05T07:15:47.704",
+      "longest_ai_kill_m": 371,
+      "longest_ai_kill_weapon": "B&T APR338",
       "market_income": 63781,
       "market_sales": 60,
       "name": "Siedma",
-      "vehicle_driver_entries": 19,
+      "vehicle_driver_entries": 23,
       "vehicle_passenger_entries": 1,
-      "vehicle_trip_straightline_m": 2913.4,
-      "vehicle_trips": 14,
+      "vehicle_trip_straightline_m": 4654.0,
+      "vehicle_trips": 19,
       "weapons": {
         "HK G28": 2,
         "HK G28 TAN": 6,
         "RPK-74M": 2,
-        "SCR 16": 4
+        "SCR 16": 4,
+        "B&T APR338": 3
       },
       "weapon_master_kills": 6,
       "is_admin": false,
@@ -38019,7 +38029,7 @@
       }
     },
     {
-      "ai_kills": 91,
+      "ai_kills": 93,
       "deaths": 3,
       "favorite_weapon": "CR-550 Savanna",
       "favorite_weapon_kills": 27,
@@ -38027,7 +38037,7 @@
       "ids": [
         "bvPSP7NqJ7NHusqLi6Zd_Chqn-lCc4buGoJ4Di_0zAQ="
       ],
-      "last_seen": "2026-12-05T05:48:27.217",
+      "last_seen": "2026-12-05T07:17:14.800",
       "longest_ai_kill_m": 690,
       "longest_ai_kill_weapon": "B&T APR338",
       "market_income": 108046,
@@ -38049,7 +38059,7 @@
         "K14": 2,
         "KA-101": 1,
         "Kolt 1911": 1,
-        "M110 SASS": 9,
+        "M110 SASS": 11,
         "M4-A1": 5,
         "Repeater Carbine": 5,
         "SCR 16": 1,
@@ -38391,7 +38401,7 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 14,
+      "ai_kills": 17,
       "deaths": 0,
       "favorite_weapon": "HK G28 TAN",
       "favorite_weapon_kills": 6,
@@ -38399,21 +38409,22 @@
       "ids": [
         "D30THmNziltET7_qC95mkj5NyKYPGjASw4l8d1ClbN8="
       ],
-      "last_seen": "2026-12-05T06:56:23.714",
-      "longest_ai_kill_m": 153,
-      "longest_ai_kill_weapon": "HK G28 TAN",
+      "last_seen": "2026-12-05T07:15:47.704",
+      "longest_ai_kill_m": 371,
+      "longest_ai_kill_weapon": "B&T APR338",
       "market_income": 63781,
       "market_sales": 60,
       "name": "Siedma",
-      "vehicle_driver_entries": 19,
+      "vehicle_driver_entries": 23,
       "vehicle_passenger_entries": 1,
-      "vehicle_trip_straightline_m": 2913.4,
-      "vehicle_trips": 14,
+      "vehicle_trip_straightline_m": 4654.0,
+      "vehicle_trips": 19,
       "weapons": {
         "HK G28": 2,
         "HK G28 TAN": 6,
         "RPK-74M": 2,
-        "SCR 16": 4
+        "SCR 16": 4,
+        "B&T APR338": 3
       },
       "weapon_master_kills": 6,
       "is_admin": false,
@@ -39232,7 +39243,7 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 9,
+      "ai_kills": 13,
       "deaths": 3,
       "favorite_weapon": "Blaze",
       "favorite_weapon_kills": 8,
@@ -39240,7 +39251,7 @@
       "ids": [
         "vhB9DLCDVgsZ26ECgD7d-fGXqirDYZqb_ZG1Wwqv9ZM="
       ],
-      "last_seen": "2026-12-02T04:42:39.134",
+      "last_seen": "2026-12-05T07:27:30.313",
       "longest_ai_kill_m": 110,
       "longest_ai_kill_weapon": "Blaze",
       "market_income": 5508,
@@ -39252,7 +39263,8 @@
       "vehicle_trips": 0,
       "weapons": {
         "BK-18": 1,
-        "Blaze": 8
+        "Blaze": 8,
+        "CR-527": 4
       },
       "weapon_master_kills": 8,
       "is_admin": false,
