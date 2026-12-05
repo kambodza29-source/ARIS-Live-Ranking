@@ -2,7 +2,7 @@
   "season_start": "2026-11-03",
   "player_count": 371,
   "staff_count": 7,
-  "updated_at_local": "05.12.2026 08:31",
+  "updated_at_local": "05.12.2026 09:01",
   "staff": [
     {
       "ai_kills": 14,
@@ -292,10 +292,10 @@
       },
       "weapon_master_kills": 156,
       "is_admin": false,
-      "aris_score": 250,
+      "aris_score": 240,
       "aris_score_breakdown": {
         "ai_hunter": 90,
-        "trader_king": 80,
+        "trader_king": 70,
         "road_warrior": 40,
         "weapon_master": 20,
         "salesman": 20
@@ -389,11 +389,11 @@
       },
       "weapon_master_kills": 356,
       "is_admin": false,
-      "aris_score": 430,
+      "aris_score": 420,
       "aris_score_breakdown": {
         "ai_hunter": 70,
         "longest_shot": 100,
-        "trader_king": 30,
+        "trader_king": 20,
         "road_warrior": 60,
         "weapon_master": 100,
         "salesman": 70
@@ -444,17 +444,17 @@
       },
       "weapon_master_kills": 167,
       "is_admin": false,
-      "aris_score": 320,
+      "aris_score": 310,
       "aris_score_breakdown": {
         "ai_hunter": 60,
-        "trader_king": 20,
+        "trader_king": 10,
         "road_warrior": 100,
         "weapon_master": 40,
         "salesman": 100
       }
     },
     {
-      "ai_kills": 471,
+      "ai_kills": 475,
       "deaths": 5,
       "favorite_weapon": "LMT M900 DMR",
       "favorite_weapon_kills": 263,
@@ -462,16 +462,16 @@
       "ids": [
         "V1omU0_4XkQb_sLMUMdiCi10WWj1cDSvy_Axn1XUTmw="
       ],
-      "last_seen": "2026-12-05T00:58:47.581",
+      "last_seen": "2026-12-05T09:01:27.962",
       "longest_ai_kill_m": 620,
       "longest_ai_kill_weapon": "MDT TAC21",
-      "market_income": 4263877,
-      "market_sales": 2132,
+      "market_income": 4283041,
+      "market_sales": 2151,
       "name": "Sproly",
-      "vehicle_driver_entries": 229,
+      "vehicle_driver_entries": 239,
       "vehicle_passenger_entries": 78,
-      "vehicle_trip_straightline_m": 292203.6,
-      "vehicle_trips": 164,
+      "vehicle_trip_straightline_m": 301811.9,
+      "vehicle_trips": 170,
       "weapons": {
         "AK-105": 2,
         "AKMN": 8,
@@ -485,16 +485,16 @@
         "DMR": 3,
         "LMT M900 DMR": 263,
         "M70 Tundra": 8,
-        "MDT TAC21": 25,
+        "MDT TAC21": 29,
         "RK 62 M2 (Multikaliberní)": 23,
         "Remington MSR": 61
       },
       "weapon_master_kills": 263,
       "is_admin": false,
-      "aris_score": 240,
+      "aris_score": 230,
       "aris_score_breakdown": {
         "ai_hunter": 50,
-        "trader_king": 40,
+        "trader_king": 30,
         "weapon_master": 70,
         "salesman": 80
       }
@@ -535,11 +535,11 @@
       },
       "weapon_master_kills": 133,
       "is_admin": false,
-      "aris_score": 290,
+      "aris_score": 280,
       "aris_score_breakdown": {
         "ai_hunter": 40,
         "longest_shot": 20,
-        "trader_king": 70,
+        "trader_king": 60,
         "road_warrior": 70,
         "salesman": 90
       }
@@ -628,11 +628,11 @@
       },
       "weapon_master_kills": 154,
       "is_admin": false,
-      "aris_score": 240,
+      "aris_score": 230,
       "aris_score_breakdown": {
         "ai_hunter": 20,
         "longest_shot": 90,
-        "trader_king": 90,
+        "trader_king": 80,
         "road_warrior": 30,
         "weapon_master": 10
       }
@@ -849,6 +849,44 @@
       }
     },
     {
+      "ai_kills": 236,
+      "deaths": 7,
+      "favorite_weapon": "LMT M900 DMR",
+      "favorite_weapon_kills": 139,
+      "first_seen": "2026-11-03T20:18:56.451",
+      "ids": [
+        "U_ygQ_7hKs1GpDhTerStQAaU4vkTyt1XMyTL24g-G2k="
+      ],
+      "last_seen": "2026-12-05T08:55:38.764",
+      "longest_ai_kill_m": 519,
+      "longest_ai_kill_weapon": "LMT M900 DMR",
+      "market_income": 166750,
+      "market_sales": 397,
+      "name": "Kytovecz",
+      "vehicle_driver_entries": 48,
+      "vehicle_passenger_entries": 3,
+      "vehicle_trip_straightline_m": 30847.4,
+      "vehicle_trips": 28,
+      "weapons": {
+        "AK-105": 6,
+        "BK-18": 3,
+        "Blaze": 40,
+        "CR-527": 19,
+        "KAS-74U": 1,
+        "L15 Defense TAN": 8,
+        "LE-MAS": 2,
+        "LMT M900 DMR": 139,
+        "Lee Enfield": 3,
+        "M4-A1": 12,
+        "Mosin 91/30": 1,
+        "SK 59/66": 2
+      },
+      "weapon_master_kills": 139,
+      "is_admin": false,
+      "aris_score": 0,
+      "aris_score_breakdown": {}
+    },
+    {
       "ai_kills": 233,
       "deaths": 2,
       "favorite_weapon": "DMR",
@@ -887,44 +925,6 @@
       "aris_score_breakdown": {
         "longest_shot": 50
       }
-    },
-    {
-      "ai_kills": 232,
-      "deaths": 7,
-      "favorite_weapon": "LMT M900 DMR",
-      "favorite_weapon_kills": 135,
-      "first_seen": "2026-11-03T20:18:56.451",
-      "ids": [
-        "U_ygQ_7hKs1GpDhTerStQAaU4vkTyt1XMyTL24g-G2k="
-      ],
-      "last_seen": "2026-12-04T21:23:23.032",
-      "longest_ai_kill_m": 519,
-      "longest_ai_kill_weapon": "LMT M900 DMR",
-      "market_income": 166750,
-      "market_sales": 397,
-      "name": "Kytovecz",
-      "vehicle_driver_entries": 48,
-      "vehicle_passenger_entries": 3,
-      "vehicle_trip_straightline_m": 30847.4,
-      "vehicle_trips": 28,
-      "weapons": {
-        "AK-105": 6,
-        "BK-18": 3,
-        "Blaze": 40,
-        "CR-527": 19,
-        "KAS-74U": 1,
-        "L15 Defense TAN": 8,
-        "LE-MAS": 2,
-        "LMT M900 DMR": 135,
-        "Lee Enfield": 3,
-        "M4-A1": 12,
-        "Mosin 91/30": 1,
-        "SK 59/66": 2
-      },
-      "weapon_master_kills": 135,
-      "is_admin": false,
-      "aris_score": 0,
-      "aris_score_breakdown": {}
     },
     {
       "ai_kills": 227,
@@ -2106,16 +2106,16 @@
       "ids": [
         "LInp708bqYCzoN_h5fetQdq2gfKYsXbzY_2lku1PTs8="
       ],
-      "last_seen": "2026-12-04T15:07:34.657",
+      "last_seen": "2026-12-05T08:58:06.338",
       "longest_ai_kill_m": 418,
       "longest_ai_kill_weapon": "Desert Tech MDRX",
       "market_income": 6371300,
       "market_sales": 101,
       "name": "Ugurty 8,90",
-      "vehicle_driver_entries": 144,
+      "vehicle_driver_entries": 148,
       "vehicle_passenger_entries": 31,
-      "vehicle_trip_straightline_m": 244372.1,
-      "vehicle_trips": 139,
+      "vehicle_trip_straightline_m": 251750.7,
+      "vehicle_trips": 143,
       "weapons": {
         "AKML": 11,
         "BRN-180": 13,
@@ -2126,9 +2126,9 @@
       },
       "weapon_master_kills": 31,
       "is_admin": false,
-      "aris_score": 60,
+      "aris_score": 50,
       "aris_score_breakdown": {
-        "trader_king": 60
+        "trader_king": 50
       }
     },
     {
@@ -2384,9 +2384,9 @@
       },
       "weapon_master_kills": 13,
       "is_admin": false,
-      "aris_score": 50,
+      "aris_score": 40,
       "aris_score_breakdown": {
-        "trader_king": 50
+        "trader_king": 40
       }
     },
     {
@@ -3691,7 +3691,7 @@
       "ids": [
         "bNuP43bseIfTd3loqPvBsteJPwjF8NPuX3EmOxE94qw="
       ],
-      "last_seen": "2026-12-05T08:26:13.905",
+      "last_seen": "2026-12-05T08:33:18.824",
       "longest_ai_kill_m": 453,
       "longest_ai_kill_weapon": "CR-527",
       "market_income": 1285887,
@@ -3699,8 +3699,8 @@
       "name": "Slayer",
       "vehicle_driver_entries": 120,
       "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 182841.5,
-      "vehicle_trips": 111,
+      "vehicle_trip_straightline_m": 182842.3,
+      "vehicle_trips": 112,
       "weapons": {
         "B&T APC223 PRO": 1,
         "BK-18": 1,
@@ -4609,6 +4609,34 @@
     },
     {
       "ai_kills": 12,
+      "deaths": 0,
+      "favorite_weapon": "DMR",
+      "favorite_weapon_kills": 11,
+      "first_seen": "2026-12-03T18:55:03.437",
+      "ids": [
+        "lasmvzJItRz2FRplkhM5ErxxmcLkWk4DwQR_kfIsXh0="
+      ],
+      "last_seen": "2026-12-05T09:00:42.459",
+      "longest_ai_kill_m": 354,
+      "longest_ai_kill_weapon": "DMR",
+      "market_income": 0,
+      "market_sales": 0,
+      "name": "G r i m D a v e",
+      "vehicle_driver_entries": 33,
+      "vehicle_passenger_entries": 0,
+      "vehicle_trip_straightline_m": 45137.0,
+      "vehicle_trips": 33,
+      "weapons": {
+        "AK-103 TAN (Multikaliberní)": 1,
+        "DMR": 11
+      },
+      "weapon_master_kills": 11,
+      "is_admin": false,
+      "aris_score": 0,
+      "aris_score_breakdown": {}
+    },
+    {
+      "ai_kills": 12,
       "deaths": 1,
       "favorite_weapon": "Blaze",
       "favorite_weapon_kills": 7,
@@ -4695,10 +4723,8 @@
       },
       "weapon_master_kills": 6,
       "is_admin": false,
-      "aris_score": 10,
-      "aris_score_breakdown": {
-        "trader_king": 10
-      }
+      "aris_score": 0,
+      "aris_score_breakdown": {}
     },
     {
       "ai_kills": 10,
@@ -4875,34 +4901,6 @@
     },
     {
       "ai_kills": 9,
-      "deaths": 0,
-      "favorite_weapon": "DMR",
-      "favorite_weapon_kills": 8,
-      "first_seen": "2026-12-03T18:55:03.437",
-      "ids": [
-        "lasmvzJItRz2FRplkhM5ErxxmcLkWk4DwQR_kfIsXh0="
-      ],
-      "last_seen": "2026-12-05T08:25:16.410",
-      "longest_ai_kill_m": 280,
-      "longest_ai_kill_weapon": "DMR",
-      "market_income": 0,
-      "market_sales": 0,
-      "name": "G r i m D a v e",
-      "vehicle_driver_entries": 28,
-      "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 35503.6,
-      "vehicle_trips": 27,
-      "weapons": {
-        "AK-103 TAN (Multikaliberní)": 1,
-        "DMR": 8
-      },
-      "weapon_master_kills": 8,
-      "is_admin": false,
-      "aris_score": 0,
-      "aris_score_breakdown": {}
-    },
-    {
-      "ai_kills": 9,
       "deaths": 2,
       "favorite_weapon": "CR-527",
       "favorite_weapon_kills": 4,
@@ -4982,6 +4980,34 @@
         "Desert Tech MDRX": 8
       },
       "weapon_master_kills": 8,
+      "is_admin": false,
+      "aris_score": 0,
+      "aris_score_breakdown": {}
+    },
+    {
+      "ai_kills": 8,
+      "deaths": 2,
+      "favorite_weapon": "Pioneer",
+      "favorite_weapon_kills": 5,
+      "first_seen": "2026-11-30T18:32:41.316",
+      "ids": [
+        "cn7kUZD_WFbkRzyrqbuVKShBrRhDeNkqFPmpTNxPlTU="
+      ],
+      "last_seen": "2026-12-05T08:33:36.987",
+      "longest_ai_kill_m": 107,
+      "longest_ai_kill_weapon": "Pioneer",
+      "market_income": 0,
+      "market_sales": 0,
+      "name": "KazatelSkaza",
+      "vehicle_driver_entries": 0,
+      "vehicle_passenger_entries": 0,
+      "vehicle_trip_straightline_m": 0.0,
+      "vehicle_trips": 0,
+      "weapons": {
+        "Crossbow": 3,
+        "Pioneer": 5
+      },
+      "weapon_master_kills": 5,
       "is_admin": false,
       "aris_score": 0,
       "aris_score_breakdown": {}
@@ -5125,34 +5151,6 @@
         "Pioneer": 2
       },
       "weapon_master_kills": 2,
-      "is_admin": false,
-      "aris_score": 0,
-      "aris_score_breakdown": {}
-    },
-    {
-      "ai_kills": 7,
-      "deaths": 2,
-      "favorite_weapon": "Pioneer",
-      "favorite_weapon_kills": 4,
-      "first_seen": "2026-11-30T18:32:41.316",
-      "ids": [
-        "cn7kUZD_WFbkRzyrqbuVKShBrRhDeNkqFPmpTNxPlTU="
-      ],
-      "last_seen": "2026-12-04T21:40:53.536",
-      "longest_ai_kill_m": 107,
-      "longest_ai_kill_weapon": "Pioneer",
-      "market_income": 0,
-      "market_sales": 0,
-      "name": "KazatelSkaza",
-      "vehicle_driver_entries": 0,
-      "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 0.0,
-      "vehicle_trips": 0,
-      "weapons": {
-        "Crossbow": 3,
-        "Pioneer": 4
-      },
-      "weapon_master_kills": 4,
       "is_admin": false,
       "aris_score": 0,
       "aris_score_breakdown": {}
@@ -6353,6 +6351,35 @@
     },
     {
       "ai_kills": 1,
+      "deaths": 0,
+      "favorite_weapon": "M70 Tundra",
+      "favorite_weapon_kills": 1,
+      "first_seen": "2026-12-05T08:12:24.352",
+      "ids": [
+        "v7AbqzjY8ZKWu2D778qPcCDyiy3qaVM3sIrwhIP5R1o="
+      ],
+      "last_seen": "2026-12-05T09:00:28.022",
+      "longest_ai_kill_m": 66,
+      "longest_ai_kill_weapon": "M70 Tundra",
+      "market_income": 19802414,
+      "market_sales": 261,
+      "name": "CentairlyNotGhost",
+      "vehicle_driver_entries": 14,
+      "vehicle_passenger_entries": 0,
+      "vehicle_trip_straightline_m": 16020.0,
+      "vehicle_trips": 13,
+      "weapons": {
+        "M70 Tundra": 1
+      },
+      "weapon_master_kills": 1,
+      "is_admin": false,
+      "aris_score": 90,
+      "aris_score_breakdown": {
+        "trader_king": 90
+      }
+    },
+    {
+      "ai_kills": 1,
       "deaths": 1,
       "favorite_weapon": "AKS-74UN",
       "favorite_weapon_kills": 1,
@@ -6739,11 +6766,11 @@
       },
       "weapon_master_kills": 356,
       "is_admin": false,
-      "aris_score": 430,
+      "aris_score": 420,
       "aris_score_breakdown": {
         "ai_hunter": 70,
         "longest_shot": 100,
-        "trader_king": 30,
+        "trader_king": 20,
         "road_warrior": 60,
         "weapon_master": 100,
         "salesman": 70
@@ -6789,11 +6816,11 @@
       },
       "weapon_master_kills": 154,
       "is_admin": false,
-      "aris_score": 240,
+      "aris_score": 230,
       "aris_score_breakdown": {
         "ai_hunter": 20,
         "longest_shot": 90,
-        "trader_king": 90,
+        "trader_king": 80,
         "road_warrior": 30,
         "weapon_master": 10
       }
@@ -7077,11 +7104,11 @@
       },
       "weapon_master_kills": 133,
       "is_admin": false,
-      "aris_score": 290,
+      "aris_score": 280,
       "aris_score_breakdown": {
         "ai_hunter": 40,
         "longest_shot": 20,
-        "trader_king": 70,
+        "trader_king": 60,
         "road_warrior": 70,
         "salesman": 90
       }
@@ -7203,10 +7230,10 @@
       },
       "weapon_master_kills": 156,
       "is_admin": false,
-      "aris_score": 250,
+      "aris_score": 240,
       "aris_score_breakdown": {
         "ai_hunter": 90,
-        "trader_king": 80,
+        "trader_king": 70,
         "road_warrior": 40,
         "weapon_master": 20,
         "salesman": 20
@@ -7249,9 +7276,9 @@
       },
       "weapon_master_kills": 13,
       "is_admin": false,
-      "aris_score": 50,
+      "aris_score": 40,
       "aris_score_breakdown": {
-        "trader_king": 50
+        "trader_king": 40
       }
     },
     {
@@ -7341,10 +7368,10 @@
       },
       "weapon_master_kills": 167,
       "is_admin": false,
-      "aris_score": 320,
+      "aris_score": 310,
       "aris_score_breakdown": {
         "ai_hunter": 60,
-        "trader_king": 20,
+        "trader_king": 10,
         "road_warrior": 100,
         "weapon_master": 40,
         "salesman": 100
@@ -8044,7 +8071,7 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 471,
+      "ai_kills": 475,
       "deaths": 5,
       "favorite_weapon": "LMT M900 DMR",
       "favorite_weapon_kills": 263,
@@ -8052,16 +8079,16 @@
       "ids": [
         "V1omU0_4XkQb_sLMUMdiCi10WWj1cDSvy_Axn1XUTmw="
       ],
-      "last_seen": "2026-12-05T00:58:47.581",
+      "last_seen": "2026-12-05T09:01:27.962",
       "longest_ai_kill_m": 620,
       "longest_ai_kill_weapon": "MDT TAC21",
-      "market_income": 4263877,
-      "market_sales": 2132,
+      "market_income": 4283041,
+      "market_sales": 2151,
       "name": "Sproly",
-      "vehicle_driver_entries": 229,
+      "vehicle_driver_entries": 239,
       "vehicle_passenger_entries": 78,
-      "vehicle_trip_straightline_m": 292203.6,
-      "vehicle_trips": 164,
+      "vehicle_trip_straightline_m": 301811.9,
+      "vehicle_trips": 170,
       "weapons": {
         "AK-105": 2,
         "AKMN": 8,
@@ -8075,16 +8102,16 @@
         "DMR": 3,
         "LMT M900 DMR": 263,
         "M70 Tundra": 8,
-        "MDT TAC21": 25,
+        "MDT TAC21": 29,
         "RK 62 M2 (Multikaliberní)": 23,
         "Remington MSR": 61
       },
       "weapon_master_kills": 263,
       "is_admin": false,
-      "aris_score": 240,
+      "aris_score": 230,
       "aris_score_breakdown": {
         "ai_hunter": 50,
-        "trader_king": 40,
+        "trader_king": 30,
         "weapon_master": 70,
         "salesman": 80
       }
@@ -8304,15 +8331,15 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 232,
+      "ai_kills": 236,
       "deaths": 7,
       "favorite_weapon": "LMT M900 DMR",
-      "favorite_weapon_kills": 135,
+      "favorite_weapon_kills": 139,
       "first_seen": "2026-11-03T20:18:56.451",
       "ids": [
         "U_ygQ_7hKs1GpDhTerStQAaU4vkTyt1XMyTL24g-G2k="
       ],
-      "last_seen": "2026-12-04T21:23:23.032",
+      "last_seen": "2026-12-05T08:55:38.764",
       "longest_ai_kill_m": 519,
       "longest_ai_kill_weapon": "LMT M900 DMR",
       "market_income": 166750,
@@ -8330,13 +8357,13 @@
         "KAS-74U": 1,
         "L15 Defense TAN": 8,
         "LE-MAS": 2,
-        "LMT M900 DMR": 135,
+        "LMT M900 DMR": 139,
         "Lee Enfield": 3,
         "M4-A1": 12,
         "Mosin 91/30": 1,
         "SK 59/66": 2
       },
-      "weapon_master_kills": 135,
+      "weapon_master_kills": 139,
       "is_admin": false,
       "aris_score": 0,
       "aris_score_breakdown": {}
@@ -8867,7 +8894,7 @@
       "ids": [
         "bNuP43bseIfTd3loqPvBsteJPwjF8NPuX3EmOxE94qw="
       ],
-      "last_seen": "2026-12-05T08:26:13.905",
+      "last_seen": "2026-12-05T08:33:18.824",
       "longest_ai_kill_m": 453,
       "longest_ai_kill_weapon": "CR-527",
       "market_income": 1285887,
@@ -8875,8 +8902,8 @@
       "name": "Slayer",
       "vehicle_driver_entries": 120,
       "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 182841.5,
-      "vehicle_trips": 111,
+      "vehicle_trip_straightline_m": 182842.3,
+      "vehicle_trips": 112,
       "weapons": {
         "B&T APC223 PRO": 1,
         "BK-18": 1,
@@ -9063,16 +9090,16 @@
       "ids": [
         "LInp708bqYCzoN_h5fetQdq2gfKYsXbzY_2lku1PTs8="
       ],
-      "last_seen": "2026-12-04T15:07:34.657",
+      "last_seen": "2026-12-05T08:58:06.338",
       "longest_ai_kill_m": 418,
       "longest_ai_kill_weapon": "Desert Tech MDRX",
       "market_income": 6371300,
       "market_sales": 101,
       "name": "Ugurty 8,90",
-      "vehicle_driver_entries": 144,
+      "vehicle_driver_entries": 148,
       "vehicle_passenger_entries": 31,
-      "vehicle_trip_straightline_m": 244372.1,
-      "vehicle_trips": 139,
+      "vehicle_trip_straightline_m": 251750.7,
+      "vehicle_trips": 143,
       "weapons": {
         "AKML": 11,
         "BRN-180": 13,
@@ -9083,9 +9110,9 @@
       },
       "weapon_master_kills": 31,
       "is_admin": false,
-      "aris_score": 60,
+      "aris_score": 50,
       "aris_score_breakdown": {
-        "trader_king": 60
+        "trader_king": 50
       }
     },
     {
@@ -9369,10 +9396,8 @@
       },
       "weapon_master_kills": 6,
       "is_admin": false,
-      "aris_score": 10,
-      "aris_score_breakdown": {
-        "trader_king": 10
-      }
+      "aris_score": 0,
+      "aris_score_breakdown": {}
     },
     {
       "ai_kills": 19,
@@ -9734,6 +9759,34 @@
         "VS-89": 3
       },
       "weapon_master_kills": 33,
+      "is_admin": false,
+      "aris_score": 0,
+      "aris_score_breakdown": {}
+    },
+    {
+      "ai_kills": 12,
+      "deaths": 0,
+      "favorite_weapon": "DMR",
+      "favorite_weapon_kills": 11,
+      "first_seen": "2026-12-03T18:55:03.437",
+      "ids": [
+        "lasmvzJItRz2FRplkhM5ErxxmcLkWk4DwQR_kfIsXh0="
+      ],
+      "last_seen": "2026-12-05T09:00:42.459",
+      "longest_ai_kill_m": 354,
+      "longest_ai_kill_weapon": "DMR",
+      "market_income": 0,
+      "market_sales": 0,
+      "name": "G r i m D a v e",
+      "vehicle_driver_entries": 33,
+      "vehicle_passenger_entries": 0,
+      "vehicle_trip_straightline_m": 45137.0,
+      "vehicle_trips": 33,
+      "weapons": {
+        "AK-103 TAN (Multikaliberní)": 1,
+        "DMR": 11
+      },
+      "weapon_master_kills": 11,
       "is_admin": false,
       "aris_score": 0,
       "aris_score_breakdown": {}
@@ -10164,34 +10217,6 @@
         "DMR": 4
       },
       "weapon_master_kills": 4,
-      "is_admin": false,
-      "aris_score": 0,
-      "aris_score_breakdown": {}
-    },
-    {
-      "ai_kills": 9,
-      "deaths": 0,
-      "favorite_weapon": "DMR",
-      "favorite_weapon_kills": 8,
-      "first_seen": "2026-12-03T18:55:03.437",
-      "ids": [
-        "lasmvzJItRz2FRplkhM5ErxxmcLkWk4DwQR_kfIsXh0="
-      ],
-      "last_seen": "2026-12-05T08:25:16.410",
-      "longest_ai_kill_m": 280,
-      "longest_ai_kill_weapon": "DMR",
-      "market_income": 0,
-      "market_sales": 0,
-      "name": "G r i m D a v e",
-      "vehicle_driver_entries": 28,
-      "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 35503.6,
-      "vehicle_trips": 27,
-      "weapons": {
-        "AK-103 TAN (Multikaliberní)": 1,
-        "DMR": 8
-      },
-      "weapon_master_kills": 8,
       "is_admin": false,
       "aris_score": 0,
       "aris_score_breakdown": {}
@@ -11784,15 +11809,15 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 7,
+      "ai_kills": 8,
       "deaths": 2,
       "favorite_weapon": "Pioneer",
-      "favorite_weapon_kills": 4,
+      "favorite_weapon_kills": 5,
       "first_seen": "2026-11-30T18:32:41.316",
       "ids": [
         "cn7kUZD_WFbkRzyrqbuVKShBrRhDeNkqFPmpTNxPlTU="
       ],
-      "last_seen": "2026-12-04T21:40:53.536",
+      "last_seen": "2026-12-05T08:33:36.987",
       "longest_ai_kill_m": 107,
       "longest_ai_kill_weapon": "Pioneer",
       "market_income": 0,
@@ -11804,9 +11829,9 @@
       "vehicle_trips": 0,
       "weapons": {
         "Crossbow": 3,
-        "Pioneer": 4
+        "Pioneer": 5
       },
-      "weapon_master_kills": 4,
+      "weapon_master_kills": 5,
       "is_admin": false,
       "aris_score": 0,
       "aris_score_breakdown": {}
@@ -12121,6 +12146,35 @@
       "is_admin": false,
       "aris_score": 0,
       "aris_score_breakdown": {}
+    },
+    {
+      "ai_kills": 1,
+      "deaths": 0,
+      "favorite_weapon": "M70 Tundra",
+      "favorite_weapon_kills": 1,
+      "first_seen": "2026-12-05T08:12:24.352",
+      "ids": [
+        "v7AbqzjY8ZKWu2D778qPcCDyiy3qaVM3sIrwhIP5R1o="
+      ],
+      "last_seen": "2026-12-05T09:00:28.022",
+      "longest_ai_kill_m": 66,
+      "longest_ai_kill_weapon": "M70 Tundra",
+      "market_income": 19802414,
+      "market_sales": 261,
+      "name": "CentairlyNotGhost",
+      "vehicle_driver_entries": 14,
+      "vehicle_passenger_entries": 0,
+      "vehicle_trip_straightline_m": 16020.0,
+      "vehicle_trips": 13,
+      "weapons": {
+        "M70 Tundra": 1
+      },
+      "weapon_master_kills": 1,
+      "is_admin": false,
+      "aris_score": 90,
+      "aris_score_breakdown": {
+        "trader_king": 90
+      }
     },
     {
       "ai_kills": 1,
@@ -13519,9 +13573,9 @@
       },
       "weapon_master_kills": 13,
       "is_admin": false,
-      "aris_score": 50,
+      "aris_score": 40,
       "aris_score_breakdown": {
-        "trader_king": 50
+        "trader_king": 40
       }
     },
     {
@@ -14005,15 +14059,15 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 232,
+      "ai_kills": 236,
       "deaths": 7,
       "favorite_weapon": "LMT M900 DMR",
-      "favorite_weapon_kills": 135,
+      "favorite_weapon_kills": 139,
       "first_seen": "2026-11-03T20:18:56.451",
       "ids": [
         "U_ygQ_7hKs1GpDhTerStQAaU4vkTyt1XMyTL24g-G2k="
       ],
-      "last_seen": "2026-12-04T21:23:23.032",
+      "last_seen": "2026-12-05T08:55:38.764",
       "longest_ai_kill_m": 519,
       "longest_ai_kill_weapon": "LMT M900 DMR",
       "market_income": 166750,
@@ -14031,13 +14085,13 @@
         "KAS-74U": 1,
         "L15 Defense TAN": 8,
         "LE-MAS": 2,
-        "LMT M900 DMR": 135,
+        "LMT M900 DMR": 139,
         "Lee Enfield": 3,
         "M4-A1": 12,
         "Mosin 91/30": 1,
         "SK 59/66": 2
       },
-      "weapon_master_kills": 135,
+      "weapon_master_kills": 139,
       "is_admin": false,
       "aris_score": 0,
       "aris_score_breakdown": {}
@@ -14206,11 +14260,11 @@
       },
       "weapon_master_kills": 356,
       "is_admin": false,
-      "aris_score": 430,
+      "aris_score": 420,
       "aris_score_breakdown": {
         "ai_hunter": 70,
         "longest_shot": 100,
-        "trader_king": 30,
+        "trader_king": 20,
         "road_warrior": 60,
         "weapon_master": 100,
         "salesman": 70
@@ -14438,10 +14492,10 @@
       },
       "weapon_master_kills": 156,
       "is_admin": false,
-      "aris_score": 250,
+      "aris_score": 240,
       "aris_score_breakdown": {
         "ai_hunter": 90,
-        "trader_king": 80,
+        "trader_king": 70,
         "road_warrior": 40,
         "weapon_master": 20,
         "salesman": 20
@@ -14612,7 +14666,7 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 471,
+      "ai_kills": 475,
       "deaths": 5,
       "favorite_weapon": "LMT M900 DMR",
       "favorite_weapon_kills": 263,
@@ -14620,16 +14674,16 @@
       "ids": [
         "V1omU0_4XkQb_sLMUMdiCi10WWj1cDSvy_Axn1XUTmw="
       ],
-      "last_seen": "2026-12-05T00:58:47.581",
+      "last_seen": "2026-12-05T09:01:27.962",
       "longest_ai_kill_m": 620,
       "longest_ai_kill_weapon": "MDT TAC21",
-      "market_income": 4263877,
-      "market_sales": 2132,
+      "market_income": 4283041,
+      "market_sales": 2151,
       "name": "Sproly",
-      "vehicle_driver_entries": 229,
+      "vehicle_driver_entries": 239,
       "vehicle_passenger_entries": 78,
-      "vehicle_trip_straightline_m": 292203.6,
-      "vehicle_trips": 164,
+      "vehicle_trip_straightline_m": 301811.9,
+      "vehicle_trips": 170,
       "weapons": {
         "AK-105": 2,
         "AKMN": 8,
@@ -14643,16 +14697,16 @@
         "DMR": 3,
         "LMT M900 DMR": 263,
         "M70 Tundra": 8,
-        "MDT TAC21": 25,
+        "MDT TAC21": 29,
         "RK 62 M2 (Multikaliberní)": 23,
         "Remington MSR": 61
       },
       "weapon_master_kills": 263,
       "is_admin": false,
-      "aris_score": 240,
+      "aris_score": 230,
       "aris_score_breakdown": {
         "ai_hunter": 50,
-        "trader_king": 40,
+        "trader_king": 30,
         "weapon_master": 70,
         "salesman": 80
       }
@@ -16920,15 +16974,15 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 7,
+      "ai_kills": 8,
       "deaths": 2,
       "favorite_weapon": "Pioneer",
-      "favorite_weapon_kills": 4,
+      "favorite_weapon_kills": 5,
       "first_seen": "2026-11-30T18:32:41.316",
       "ids": [
         "cn7kUZD_WFbkRzyrqbuVKShBrRhDeNkqFPmpTNxPlTU="
       ],
-      "last_seen": "2026-12-04T21:40:53.536",
+      "last_seen": "2026-12-05T08:33:36.987",
       "longest_ai_kill_m": 107,
       "longest_ai_kill_weapon": "Pioneer",
       "market_income": 0,
@@ -16940,9 +16994,9 @@
       "vehicle_trips": 0,
       "weapons": {
         "Crossbow": 3,
-        "Pioneer": 4
+        "Pioneer": 5
       },
-      "weapon_master_kills": 4,
+      "weapon_master_kills": 5,
       "is_admin": false,
       "aris_score": 0,
       "aris_score_breakdown": {}
@@ -17019,10 +17073,10 @@
       },
       "weapon_master_kills": 167,
       "is_admin": false,
-      "aris_score": 320,
+      "aris_score": 310,
       "aris_score_breakdown": {
         "ai_hunter": 60,
-        "trader_king": 20,
+        "trader_king": 10,
         "road_warrior": 100,
         "weapon_master": 40,
         "salesman": 100
@@ -17592,7 +17646,7 @@
       "ids": [
         "bNuP43bseIfTd3loqPvBsteJPwjF8NPuX3EmOxE94qw="
       ],
-      "last_seen": "2026-12-05T08:26:13.905",
+      "last_seen": "2026-12-05T08:33:18.824",
       "longest_ai_kill_m": 453,
       "longest_ai_kill_weapon": "CR-527",
       "market_income": 1285887,
@@ -17600,8 +17654,8 @@
       "name": "Slayer",
       "vehicle_driver_entries": 120,
       "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 182841.5,
-      "vehicle_trips": 111,
+      "vehicle_trip_straightline_m": 182842.3,
+      "vehicle_trips": 112,
       "weapons": {
         "B&T APC223 PRO": 1,
         "BK-18": 1,
@@ -18380,10 +18434,8 @@
       },
       "weapon_master_kills": 6,
       "is_admin": false,
-      "aris_score": 10,
-      "aris_score_breakdown": {
-        "trader_king": 10
-      }
+      "aris_score": 0,
+      "aris_score_breakdown": {}
     },
     {
       "ai_kills": 144,
@@ -19936,22 +19988,22 @@
       "aris_score_breakdown": {}
     },
     {
-      "name": "Neovius",
-      "ids": [],
-      "first_seen": "2026-12-05T08:20:06.061",
-      "last_seen": "2026-12-05T08:20:06.061",
       "ai_kills": 0,
       "deaths": 1,
-      "longest_ai_kill_m": 0,
-      "longest_ai_kill_weapon": "",
       "favorite_weapon": "",
       "favorite_weapon_kills": 0,
+      "first_seen": "2026-12-05T08:20:06.061",
+      "ids": [],
+      "last_seen": "2026-12-05T08:20:06.061",
+      "longest_ai_kill_m": 0,
+      "longest_ai_kill_weapon": "",
       "market_income": 0,
       "market_sales": 0,
+      "name": "Neovius",
       "vehicle_driver_entries": 0,
       "vehicle_passenger_entries": 0,
-      "vehicle_trips": 0,
       "vehicle_trip_straightline_m": 0.0,
+      "vehicle_trips": 0,
       "weapons": {},
       "weapon_master_kills": 0,
       "is_admin": false,
@@ -20750,11 +20802,11 @@
       },
       "weapon_master_kills": 133,
       "is_admin": false,
-      "aris_score": 290,
+      "aris_score": 280,
       "aris_score_breakdown": {
         "ai_hunter": 40,
         "longest_shot": 20,
-        "trader_king": 70,
+        "trader_king": 60,
         "road_warrior": 70,
         "salesman": 90
       }
@@ -21252,11 +21304,11 @@
       },
       "weapon_master_kills": 154,
       "is_admin": false,
-      "aris_score": 240,
+      "aris_score": 230,
       "aris_score_breakdown": {
         "ai_hunter": 20,
         "longest_shot": 90,
-        "trader_king": 90,
+        "trader_king": 80,
         "road_warrior": 30,
         "weapon_master": 10
       }
@@ -21681,6 +21733,35 @@
       }
     },
     {
+      "ai_kills": 1,
+      "deaths": 0,
+      "favorite_weapon": "M70 Tundra",
+      "favorite_weapon_kills": 1,
+      "first_seen": "2026-12-05T08:12:24.352",
+      "ids": [
+        "v7AbqzjY8ZKWu2D778qPcCDyiy3qaVM3sIrwhIP5R1o="
+      ],
+      "last_seen": "2026-12-05T09:00:28.022",
+      "longest_ai_kill_m": 66,
+      "longest_ai_kill_weapon": "M70 Tundra",
+      "market_income": 19802414,
+      "market_sales": 261,
+      "name": "CentairlyNotGhost",
+      "vehicle_driver_entries": 14,
+      "vehicle_passenger_entries": 0,
+      "vehicle_trip_straightline_m": 16020.0,
+      "vehicle_trips": 13,
+      "weapons": {
+        "M70 Tundra": 1
+      },
+      "weapon_master_kills": 1,
+      "is_admin": false,
+      "aris_score": 90,
+      "aris_score_breakdown": {
+        "trader_king": 90
+      }
+    },
+    {
       "ai_kills": 353,
       "deaths": 1,
       "favorite_weapon": "DMR",
@@ -21720,11 +21801,11 @@
       },
       "weapon_master_kills": 154,
       "is_admin": false,
-      "aris_score": 240,
+      "aris_score": 230,
       "aris_score_breakdown": {
         "ai_hunter": 20,
         "longest_shot": 90,
-        "trader_king": 90,
+        "trader_king": 80,
         "road_warrior": 30,
         "weapon_master": 10
       }
@@ -21767,10 +21848,10 @@
       },
       "weapon_master_kills": 156,
       "is_admin": false,
-      "aris_score": 250,
+      "aris_score": 240,
       "aris_score_breakdown": {
         "ai_hunter": 90,
-        "trader_king": 80,
+        "trader_king": 70,
         "road_warrior": 40,
         "weapon_master": 20,
         "salesman": 20
@@ -21812,11 +21893,11 @@
       },
       "weapon_master_kills": 133,
       "is_admin": false,
-      "aris_score": 290,
+      "aris_score": 280,
       "aris_score_breakdown": {
         "ai_hunter": 40,
         "longest_shot": 20,
-        "trader_king": 70,
+        "trader_king": 60,
         "road_warrior": 70,
         "salesman": 90
       }
@@ -21830,16 +21911,16 @@
       "ids": [
         "LInp708bqYCzoN_h5fetQdq2gfKYsXbzY_2lku1PTs8="
       ],
-      "last_seen": "2026-12-04T15:07:34.657",
+      "last_seen": "2026-12-05T08:58:06.338",
       "longest_ai_kill_m": 418,
       "longest_ai_kill_weapon": "Desert Tech MDRX",
       "market_income": 6371300,
       "market_sales": 101,
       "name": "Ugurty 8,90",
-      "vehicle_driver_entries": 144,
+      "vehicle_driver_entries": 148,
       "vehicle_passenger_entries": 31,
-      "vehicle_trip_straightline_m": 244372.1,
-      "vehicle_trips": 139,
+      "vehicle_trip_straightline_m": 251750.7,
+      "vehicle_trips": 143,
       "weapons": {
         "AKML": 11,
         "BRN-180": 13,
@@ -21850,9 +21931,9 @@
       },
       "weapon_master_kills": 31,
       "is_admin": false,
-      "aris_score": 60,
+      "aris_score": 50,
       "aris_score_breakdown": {
-        "trader_king": 60
+        "trader_king": 50
       }
     },
     {
@@ -21892,13 +21973,13 @@
       },
       "weapon_master_kills": 13,
       "is_admin": false,
-      "aris_score": 50,
+      "aris_score": 40,
       "aris_score_breakdown": {
-        "trader_king": 50
+        "trader_king": 40
       }
     },
     {
-      "ai_kills": 471,
+      "ai_kills": 475,
       "deaths": 5,
       "favorite_weapon": "LMT M900 DMR",
       "favorite_weapon_kills": 263,
@@ -21906,16 +21987,16 @@
       "ids": [
         "V1omU0_4XkQb_sLMUMdiCi10WWj1cDSvy_Axn1XUTmw="
       ],
-      "last_seen": "2026-12-05T00:58:47.581",
+      "last_seen": "2026-12-05T09:01:27.962",
       "longest_ai_kill_m": 620,
       "longest_ai_kill_weapon": "MDT TAC21",
-      "market_income": 4263877,
-      "market_sales": 2132,
+      "market_income": 4283041,
+      "market_sales": 2151,
       "name": "Sproly",
-      "vehicle_driver_entries": 229,
+      "vehicle_driver_entries": 239,
       "vehicle_passenger_entries": 78,
-      "vehicle_trip_straightline_m": 292203.6,
-      "vehicle_trips": 164,
+      "vehicle_trip_straightline_m": 301811.9,
+      "vehicle_trips": 170,
       "weapons": {
         "AK-105": 2,
         "AKMN": 8,
@@ -21929,16 +22010,16 @@
         "DMR": 3,
         "LMT M900 DMR": 263,
         "M70 Tundra": 8,
-        "MDT TAC21": 25,
+        "MDT TAC21": 29,
         "RK 62 M2 (Multikaliberní)": 23,
         "Remington MSR": 61
       },
       "weapon_master_kills": 263,
       "is_admin": false,
-      "aris_score": 240,
+      "aris_score": 230,
       "aris_score_breakdown": {
         "ai_hunter": 50,
-        "trader_king": 40,
+        "trader_king": 30,
         "weapon_master": 70,
         "salesman": 80
       }
@@ -21982,11 +22063,11 @@
       },
       "weapon_master_kills": 356,
       "is_admin": false,
-      "aris_score": 430,
+      "aris_score": 420,
       "aris_score_breakdown": {
         "ai_hunter": 70,
         "longest_shot": 100,
-        "trader_king": 30,
+        "trader_king": 20,
         "road_warrior": 60,
         "weapon_master": 100,
         "salesman": 70
@@ -22037,10 +22118,10 @@
       },
       "weapon_master_kills": 167,
       "is_admin": false,
-      "aris_score": 320,
+      "aris_score": 310,
       "aris_score_breakdown": {
         "ai_hunter": 60,
-        "trader_king": 20,
+        "trader_king": 10,
         "road_warrior": 100,
         "weapon_master": 40,
         "salesman": 100
@@ -22071,10 +22152,8 @@
       },
       "weapon_master_kills": 6,
       "is_admin": false,
-      "aris_score": 10,
-      "aris_score_breakdown": {
-        "trader_king": 10
-      }
+      "aris_score": 0,
+      "aris_score_breakdown": {}
     },
     {
       "ai_kills": 793,
@@ -22568,7 +22647,7 @@
       "ids": [
         "bNuP43bseIfTd3loqPvBsteJPwjF8NPuX3EmOxE94qw="
       ],
-      "last_seen": "2026-12-05T08:26:13.905",
+      "last_seen": "2026-12-05T08:33:18.824",
       "longest_ai_kill_m": 453,
       "longest_ai_kill_weapon": "CR-527",
       "market_income": 1285887,
@@ -22576,8 +22655,8 @@
       "name": "Slayer",
       "vehicle_driver_entries": 120,
       "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 182841.5,
-      "vehicle_trips": 111,
+      "vehicle_trip_straightline_m": 182842.3,
+      "vehicle_trips": 112,
       "weapons": {
         "B&T APC223 PRO": 1,
         "BK-18": 1,
@@ -23759,15 +23838,15 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 232,
+      "ai_kills": 236,
       "deaths": 7,
       "favorite_weapon": "LMT M900 DMR",
-      "favorite_weapon_kills": 135,
+      "favorite_weapon_kills": 139,
       "first_seen": "2026-11-03T20:18:56.451",
       "ids": [
         "U_ygQ_7hKs1GpDhTerStQAaU4vkTyt1XMyTL24g-G2k="
       ],
-      "last_seen": "2026-12-04T21:23:23.032",
+      "last_seen": "2026-12-05T08:55:38.764",
       "longest_ai_kill_m": 519,
       "longest_ai_kill_weapon": "LMT M900 DMR",
       "market_income": 166750,
@@ -23785,13 +23864,13 @@
         "KAS-74U": 1,
         "L15 Defense TAN": 8,
         "LE-MAS": 2,
-        "LMT M900 DMR": 135,
+        "LMT M900 DMR": 139,
         "Lee Enfield": 3,
         "M4-A1": 12,
         "Mosin 91/30": 1,
         "SK 59/66": 2
       },
-      "weapon_master_kills": 135,
+      "weapon_master_kills": 139,
       "is_admin": false,
       "aris_score": 0,
       "aris_score_breakdown": {}
@@ -25897,10 +25976,10 @@
       },
       "weapon_master_kills": 167,
       "is_admin": false,
-      "aris_score": 320,
+      "aris_score": 310,
       "aris_score_breakdown": {
         "ai_hunter": 60,
-        "trader_king": 20,
+        "trader_king": 10,
         "road_warrior": 100,
         "weapon_master": 40,
         "salesman": 100
@@ -26035,11 +26114,11 @@
       },
       "weapon_master_kills": 133,
       "is_admin": false,
-      "aris_score": 290,
+      "aris_score": 280,
       "aris_score_breakdown": {
         "ai_hunter": 40,
         "longest_shot": 20,
-        "trader_king": 70,
+        "trader_king": 60,
         "road_warrior": 70,
         "salesman": 90
       }
@@ -26083,11 +26162,11 @@
       },
       "weapon_master_kills": 356,
       "is_admin": false,
-      "aris_score": 430,
+      "aris_score": 420,
       "aris_score_breakdown": {
         "ai_hunter": 70,
         "longest_shot": 100,
-        "trader_king": 30,
+        "trader_king": 20,
         "road_warrior": 60,
         "weapon_master": 100,
         "salesman": 70
@@ -26166,10 +26245,10 @@
       },
       "weapon_master_kills": 156,
       "is_admin": false,
-      "aris_score": 250,
+      "aris_score": 240,
       "aris_score_breakdown": {
         "ai_hunter": 90,
-        "trader_king": 80,
+        "trader_king": 70,
         "road_warrior": 40,
         "weapon_master": 20,
         "salesman": 20
@@ -26215,11 +26294,11 @@
       },
       "weapon_master_kills": 154,
       "is_admin": false,
-      "aris_score": 240,
+      "aris_score": 230,
       "aris_score_breakdown": {
         "ai_hunter": 20,
         "longest_shot": 90,
-        "trader_king": 90,
+        "trader_king": 80,
         "road_warrior": 30,
         "weapon_master": 10
       }
@@ -26531,7 +26610,7 @@
       }
     },
     {
-      "ai_kills": 471,
+      "ai_kills": 475,
       "deaths": 5,
       "favorite_weapon": "LMT M900 DMR",
       "favorite_weapon_kills": 263,
@@ -26539,16 +26618,16 @@
       "ids": [
         "V1omU0_4XkQb_sLMUMdiCi10WWj1cDSvy_Axn1XUTmw="
       ],
-      "last_seen": "2026-12-05T00:58:47.581",
+      "last_seen": "2026-12-05T09:01:27.962",
       "longest_ai_kill_m": 620,
       "longest_ai_kill_weapon": "MDT TAC21",
-      "market_income": 4263877,
-      "market_sales": 2132,
+      "market_income": 4283041,
+      "market_sales": 2151,
       "name": "Sproly",
-      "vehicle_driver_entries": 229,
+      "vehicle_driver_entries": 239,
       "vehicle_passenger_entries": 78,
-      "vehicle_trip_straightline_m": 292203.6,
-      "vehicle_trips": 164,
+      "vehicle_trip_straightline_m": 301811.9,
+      "vehicle_trips": 170,
       "weapons": {
         "AK-105": 2,
         "AKMN": 8,
@@ -26562,16 +26641,16 @@
         "DMR": 3,
         "LMT M900 DMR": 263,
         "M70 Tundra": 8,
-        "MDT TAC21": 25,
+        "MDT TAC21": 29,
         "RK 62 M2 (Multikaliberní)": 23,
         "Remington MSR": 61
       },
       "weapon_master_kills": 263,
       "is_admin": false,
-      "aris_score": 240,
+      "aris_score": 230,
       "aris_score_breakdown": {
         "ai_hunter": 50,
-        "trader_king": 40,
+        "trader_king": 30,
         "weapon_master": 70,
         "salesman": 80
       }
@@ -26704,16 +26783,16 @@
       "ids": [
         "LInp708bqYCzoN_h5fetQdq2gfKYsXbzY_2lku1PTs8="
       ],
-      "last_seen": "2026-12-04T15:07:34.657",
+      "last_seen": "2026-12-05T08:58:06.338",
       "longest_ai_kill_m": 418,
       "longest_ai_kill_weapon": "Desert Tech MDRX",
       "market_income": 6371300,
       "market_sales": 101,
       "name": "Ugurty 8,90",
-      "vehicle_driver_entries": 144,
+      "vehicle_driver_entries": 148,
       "vehicle_passenger_entries": 31,
-      "vehicle_trip_straightline_m": 244372.1,
-      "vehicle_trips": 139,
+      "vehicle_trip_straightline_m": 251750.7,
+      "vehicle_trips": 143,
       "weapons": {
         "AKML": 11,
         "BRN-180": 13,
@@ -26724,9 +26803,9 @@
       },
       "weapon_master_kills": 31,
       "is_admin": false,
-      "aris_score": 60,
+      "aris_score": 50,
       "aris_score_breakdown": {
-        "trader_king": 60
+        "trader_king": 50
       }
     },
     {
@@ -27000,7 +27079,7 @@
       "ids": [
         "bNuP43bseIfTd3loqPvBsteJPwjF8NPuX3EmOxE94qw="
       ],
-      "last_seen": "2026-12-05T08:26:13.905",
+      "last_seen": "2026-12-05T08:33:18.824",
       "longest_ai_kill_m": 453,
       "longest_ai_kill_weapon": "CR-527",
       "market_income": 1285887,
@@ -27008,8 +27087,8 @@
       "name": "Slayer",
       "vehicle_driver_entries": 120,
       "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 182841.5,
-      "vehicle_trips": 111,
+      "vehicle_trip_straightline_m": 182842.3,
+      "vehicle_trips": 112,
       "weapons": {
         "B&T APC223 PRO": 1,
         "BK-18": 1,
@@ -27547,10 +27626,8 @@
       },
       "weapon_master_kills": 6,
       "is_admin": false,
-      "aris_score": 10,
-      "aris_score_breakdown": {
-        "trader_king": 10
-      }
+      "aris_score": 0,
+      "aris_score_breakdown": {}
     },
     {
       "ai_kills": 286,
@@ -27755,6 +27832,34 @@
       "aris_score_breakdown": {}
     },
     {
+      "ai_kills": 12,
+      "deaths": 0,
+      "favorite_weapon": "DMR",
+      "favorite_weapon_kills": 11,
+      "first_seen": "2026-12-03T18:55:03.437",
+      "ids": [
+        "lasmvzJItRz2FRplkhM5ErxxmcLkWk4DwQR_kfIsXh0="
+      ],
+      "last_seen": "2026-12-05T09:00:42.459",
+      "longest_ai_kill_m": 354,
+      "longest_ai_kill_weapon": "DMR",
+      "market_income": 0,
+      "market_sales": 0,
+      "name": "G r i m D a v e",
+      "vehicle_driver_entries": 33,
+      "vehicle_passenger_entries": 0,
+      "vehicle_trip_straightline_m": 45137.0,
+      "vehicle_trips": 33,
+      "weapons": {
+        "AK-103 TAN (Multikaliberní)": 1,
+        "DMR": 11
+      },
+      "weapon_master_kills": 11,
+      "is_admin": false,
+      "aris_score": 0,
+      "aris_score_breakdown": {}
+    },
+    {
       "ai_kills": 113,
       "deaths": 2,
       "favorite_weapon": "Blaze",
@@ -27785,34 +27890,6 @@
         "SVAL": 1
       },
       "weapon_master_kills": 34,
-      "is_admin": false,
-      "aris_score": 0,
-      "aris_score_breakdown": {}
-    },
-    {
-      "ai_kills": 9,
-      "deaths": 0,
-      "favorite_weapon": "DMR",
-      "favorite_weapon_kills": 8,
-      "first_seen": "2026-12-03T18:55:03.437",
-      "ids": [
-        "lasmvzJItRz2FRplkhM5ErxxmcLkWk4DwQR_kfIsXh0="
-      ],
-      "last_seen": "2026-12-05T08:25:16.410",
-      "longest_ai_kill_m": 280,
-      "longest_ai_kill_weapon": "DMR",
-      "market_income": 0,
-      "market_sales": 0,
-      "name": "G r i m D a v e",
-      "vehicle_driver_entries": 28,
-      "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 35503.6,
-      "vehicle_trips": 27,
-      "weapons": {
-        "AK-103 TAN (Multikaliberní)": 1,
-        "DMR": 8
-      },
-      "weapon_master_kills": 8,
       "is_admin": false,
       "aris_score": 0,
       "aris_score_breakdown": {}
@@ -27913,15 +27990,15 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 232,
+      "ai_kills": 236,
       "deaths": 7,
       "favorite_weapon": "LMT M900 DMR",
-      "favorite_weapon_kills": 135,
+      "favorite_weapon_kills": 139,
       "first_seen": "2026-11-03T20:18:56.451",
       "ids": [
         "U_ygQ_7hKs1GpDhTerStQAaU4vkTyt1XMyTL24g-G2k="
       ],
-      "last_seen": "2026-12-04T21:23:23.032",
+      "last_seen": "2026-12-05T08:55:38.764",
       "longest_ai_kill_m": 519,
       "longest_ai_kill_weapon": "LMT M900 DMR",
       "market_income": 166750,
@@ -27939,13 +28016,13 @@
         "KAS-74U": 1,
         "L15 Defense TAN": 8,
         "LE-MAS": 2,
-        "LMT M900 DMR": 135,
+        "LMT M900 DMR": 139,
         "Lee Enfield": 3,
         "M4-A1": 12,
         "Mosin 91/30": 1,
         "SK 59/66": 2
       },
-      "weapon_master_kills": 135,
+      "weapon_master_kills": 139,
       "is_admin": false,
       "aris_score": 0,
       "aris_score_breakdown": {}
@@ -28261,6 +28338,35 @@
       "is_admin": false,
       "aris_score": 0,
       "aris_score_breakdown": {}
+    },
+    {
+      "ai_kills": 1,
+      "deaths": 0,
+      "favorite_weapon": "M70 Tundra",
+      "favorite_weapon_kills": 1,
+      "first_seen": "2026-12-05T08:12:24.352",
+      "ids": [
+        "v7AbqzjY8ZKWu2D778qPcCDyiy3qaVM3sIrwhIP5R1o="
+      ],
+      "last_seen": "2026-12-05T09:00:28.022",
+      "longest_ai_kill_m": 66,
+      "longest_ai_kill_weapon": "M70 Tundra",
+      "market_income": 19802414,
+      "market_sales": 261,
+      "name": "CentairlyNotGhost",
+      "vehicle_driver_entries": 14,
+      "vehicle_passenger_entries": 0,
+      "vehicle_trip_straightline_m": 16020.0,
+      "vehicle_trips": 13,
+      "weapons": {
+        "M70 Tundra": 1
+      },
+      "weapon_master_kills": 1,
+      "is_admin": false,
+      "aris_score": 90,
+      "aris_score_breakdown": {
+        "trader_king": 90
+      }
     },
     {
       "ai_kills": 63,
@@ -28797,31 +28903,6 @@
       "aris_score_breakdown": {}
     },
     {
-      "name": "CentairlyNotGhost",
-      "ids": [
-        "v7AbqzjY8ZKWu2D778qPcCDyiy3qaVM3sIrwhIP5R1o="
-      ],
-      "first_seen": "2026-12-05T08:12:24.352",
-      "last_seen": "2026-12-05T08:25:17.970",
-      "ai_kills": 0,
-      "deaths": 0,
-      "longest_ai_kill_m": 0,
-      "longest_ai_kill_weapon": "",
-      "favorite_weapon": "",
-      "favorite_weapon_kills": 0,
-      "market_income": 0,
-      "market_sales": 0,
-      "vehicle_driver_entries": 3,
-      "vehicle_passenger_entries": 0,
-      "vehicle_trips": 2,
-      "vehicle_trip_straightline_m": 2894.1,
-      "weapons": {},
-      "weapon_master_kills": 0,
-      "is_admin": false,
-      "aris_score": 0,
-      "aris_score_breakdown": {}
-    },
-    {
       "ai_kills": 9,
       "deaths": 1,
       "favorite_weapon": "CR-527",
@@ -29202,11 +29283,11 @@
       },
       "weapon_master_kills": 356,
       "is_admin": false,
-      "aris_score": 430,
+      "aris_score": 420,
       "aris_score_breakdown": {
         "ai_hunter": 70,
         "longest_shot": 100,
-        "trader_king": 30,
+        "trader_king": 20,
         "road_warrior": 60,
         "weapon_master": 100,
         "salesman": 70
@@ -29307,7 +29388,7 @@
       }
     },
     {
-      "ai_kills": 471,
+      "ai_kills": 475,
       "deaths": 5,
       "favorite_weapon": "LMT M900 DMR",
       "favorite_weapon_kills": 263,
@@ -29315,16 +29396,16 @@
       "ids": [
         "V1omU0_4XkQb_sLMUMdiCi10WWj1cDSvy_Axn1XUTmw="
       ],
-      "last_seen": "2026-12-05T00:58:47.581",
+      "last_seen": "2026-12-05T09:01:27.962",
       "longest_ai_kill_m": 620,
       "longest_ai_kill_weapon": "MDT TAC21",
-      "market_income": 4263877,
-      "market_sales": 2132,
+      "market_income": 4283041,
+      "market_sales": 2151,
       "name": "Sproly",
-      "vehicle_driver_entries": 229,
+      "vehicle_driver_entries": 239,
       "vehicle_passenger_entries": 78,
-      "vehicle_trip_straightline_m": 292203.6,
-      "vehicle_trips": 164,
+      "vehicle_trip_straightline_m": 301811.9,
+      "vehicle_trips": 170,
       "weapons": {
         "AK-105": 2,
         "AKMN": 8,
@@ -29338,16 +29419,16 @@
         "DMR": 3,
         "LMT M900 DMR": 263,
         "M70 Tundra": 8,
-        "MDT TAC21": 25,
+        "MDT TAC21": 29,
         "RK 62 M2 (Multikaliberní)": 23,
         "Remington MSR": 61
       },
       "weapon_master_kills": 263,
       "is_admin": false,
-      "aris_score": 240,
+      "aris_score": 230,
       "aris_score_breakdown": {
         "ai_hunter": 50,
-        "trader_king": 40,
+        "trader_king": 30,
         "weapon_master": 70,
         "salesman": 80
       }
@@ -29484,10 +29565,10 @@
       },
       "weapon_master_kills": 167,
       "is_admin": false,
-      "aris_score": 320,
+      "aris_score": 310,
       "aris_score_breakdown": {
         "ai_hunter": 60,
-        "trader_king": 20,
+        "trader_king": 10,
         "road_warrior": 100,
         "weapon_master": 40,
         "salesman": 100
@@ -29570,10 +29651,10 @@
       },
       "weapon_master_kills": 156,
       "is_admin": false,
-      "aris_score": 250,
+      "aris_score": 240,
       "aris_score_breakdown": {
         "ai_hunter": 90,
-        "trader_king": 80,
+        "trader_king": 70,
         "road_warrior": 40,
         "weapon_master": 20,
         "salesman": 20
@@ -29619,11 +29700,11 @@
       },
       "weapon_master_kills": 154,
       "is_admin": false,
-      "aris_score": 240,
+      "aris_score": 230,
       "aris_score_breakdown": {
         "ai_hunter": 20,
         "longest_shot": 90,
-        "trader_king": 90,
+        "trader_king": 80,
         "road_warrior": 30,
         "weapon_master": 10
       }
@@ -29718,15 +29799,15 @@
       }
     },
     {
-      "ai_kills": 232,
+      "ai_kills": 236,
       "deaths": 7,
       "favorite_weapon": "LMT M900 DMR",
-      "favorite_weapon_kills": 135,
+      "favorite_weapon_kills": 139,
       "first_seen": "2026-11-03T20:18:56.451",
       "ids": [
         "U_ygQ_7hKs1GpDhTerStQAaU4vkTyt1XMyTL24g-G2k="
       ],
-      "last_seen": "2026-12-04T21:23:23.032",
+      "last_seen": "2026-12-05T08:55:38.764",
       "longest_ai_kill_m": 519,
       "longest_ai_kill_weapon": "LMT M900 DMR",
       "market_income": 166750,
@@ -29744,13 +29825,13 @@
         "KAS-74U": 1,
         "L15 Defense TAN": 8,
         "LE-MAS": 2,
-        "LMT M900 DMR": 135,
+        "LMT M900 DMR": 139,
         "Lee Enfield": 3,
         "M4-A1": 12,
         "Mosin 91/30": 1,
         "SK 59/66": 2
       },
-      "weapon_master_kills": 135,
+      "weapon_master_kills": 139,
       "is_admin": false,
       "aris_score": 0,
       "aris_score_breakdown": {}
@@ -29791,11 +29872,11 @@
       },
       "weapon_master_kills": 133,
       "is_admin": false,
-      "aris_score": 290,
+      "aris_score": 280,
       "aris_score_breakdown": {
         "ai_hunter": 40,
         "longest_shot": 20,
-        "trader_king": 70,
+        "trader_king": 60,
         "road_warrior": 70,
         "salesman": 90
       }
@@ -30961,16 +31042,16 @@
       "ids": [
         "LInp708bqYCzoN_h5fetQdq2gfKYsXbzY_2lku1PTs8="
       ],
-      "last_seen": "2026-12-04T15:07:34.657",
+      "last_seen": "2026-12-05T08:58:06.338",
       "longest_ai_kill_m": 418,
       "longest_ai_kill_weapon": "Desert Tech MDRX",
       "market_income": 6371300,
       "market_sales": 101,
       "name": "Ugurty 8,90",
-      "vehicle_driver_entries": 144,
+      "vehicle_driver_entries": 148,
       "vehicle_passenger_entries": 31,
-      "vehicle_trip_straightline_m": 244372.1,
-      "vehicle_trips": 139,
+      "vehicle_trip_straightline_m": 251750.7,
+      "vehicle_trips": 143,
       "weapons": {
         "AKML": 11,
         "BRN-180": 13,
@@ -30981,9 +31062,9 @@
       },
       "weapon_master_kills": 31,
       "is_admin": false,
-      "aris_score": 60,
+      "aris_score": 50,
       "aris_score_breakdown": {
-        "trader_king": 60
+        "trader_king": 50
       }
     },
     {
@@ -32565,9 +32646,9 @@
       },
       "weapon_master_kills": 13,
       "is_admin": false,
-      "aris_score": 50,
+      "aris_score": 40,
       "aris_score_breakdown": {
-        "trader_king": 50
+        "trader_king": 40
       }
     },
     {
@@ -32770,7 +32851,7 @@
       "ids": [
         "bNuP43bseIfTd3loqPvBsteJPwjF8NPuX3EmOxE94qw="
       ],
-      "last_seen": "2026-12-05T08:26:13.905",
+      "last_seen": "2026-12-05T08:33:18.824",
       "longest_ai_kill_m": 453,
       "longest_ai_kill_weapon": "CR-527",
       "market_income": 1285887,
@@ -32778,8 +32859,8 @@
       "name": "Slayer",
       "vehicle_driver_entries": 120,
       "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 182841.5,
-      "vehicle_trips": 111,
+      "vehicle_trip_straightline_m": 182842.3,
+      "vehicle_trips": 112,
       "weapons": {
         "B&T APC223 PRO": 1,
         "BK-18": 1,
@@ -32848,6 +32929,34 @@
         "CR-527": 11,
         "Repeater Carbine": 1,
         "SG5-K": 1
+      },
+      "weapon_master_kills": 11,
+      "is_admin": false,
+      "aris_score": 0,
+      "aris_score_breakdown": {}
+    },
+    {
+      "ai_kills": 12,
+      "deaths": 0,
+      "favorite_weapon": "DMR",
+      "favorite_weapon_kills": 11,
+      "first_seen": "2026-12-03T18:55:03.437",
+      "ids": [
+        "lasmvzJItRz2FRplkhM5ErxxmcLkWk4DwQR_kfIsXh0="
+      ],
+      "last_seen": "2026-12-05T09:00:42.459",
+      "longest_ai_kill_m": 354,
+      "longest_ai_kill_weapon": "DMR",
+      "market_income": 0,
+      "market_sales": 0,
+      "name": "G r i m D a v e",
+      "vehicle_driver_entries": 33,
+      "vehicle_passenger_entries": 0,
+      "vehicle_trip_straightline_m": 45137.0,
+      "vehicle_trips": 33,
+      "weapons": {
+        "AK-103 TAN (Multikaliberní)": 1,
+        "DMR": 11
       },
       "weapon_master_kills": 11,
       "is_admin": false,
@@ -33220,34 +33329,6 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 9,
-      "deaths": 0,
-      "favorite_weapon": "DMR",
-      "favorite_weapon_kills": 8,
-      "first_seen": "2026-12-03T18:55:03.437",
-      "ids": [
-        "lasmvzJItRz2FRplkhM5ErxxmcLkWk4DwQR_kfIsXh0="
-      ],
-      "last_seen": "2026-12-05T08:25:16.410",
-      "longest_ai_kill_m": 280,
-      "longest_ai_kill_weapon": "DMR",
-      "market_income": 0,
-      "market_sales": 0,
-      "name": "G r i m D a v e",
-      "vehicle_driver_entries": 28,
-      "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 35503.6,
-      "vehicle_trips": 27,
-      "weapons": {
-        "AK-103 TAN (Multikaliberní)": 1,
-        "DMR": 8
-      },
-      "weapon_master_kills": 8,
-      "is_admin": false,
-      "aris_score": 0,
-      "aris_score_breakdown": {}
-    },
-    {
       "ai_kills": 16,
       "deaths": 3,
       "favorite_weapon": "Blaze",
@@ -33596,10 +33677,8 @@
       },
       "weapon_master_kills": 6,
       "is_admin": false,
-      "aris_score": 10,
-      "aris_score_breakdown": {
-        "trader_king": 10
-      }
+      "aris_score": 0,
+      "aris_score_breakdown": {}
     },
     {
       "ai_kills": 10,
@@ -33771,6 +33850,34 @@
         "B&T APR338": 4,
         "Barrett Model 98B": 1,
         "COLT M4A1 CUSTOM": 5
+      },
+      "weapon_master_kills": 5,
+      "is_admin": false,
+      "aris_score": 0,
+      "aris_score_breakdown": {}
+    },
+    {
+      "ai_kills": 8,
+      "deaths": 2,
+      "favorite_weapon": "Pioneer",
+      "favorite_weapon_kills": 5,
+      "first_seen": "2026-11-30T18:32:41.316",
+      "ids": [
+        "cn7kUZD_WFbkRzyrqbuVKShBrRhDeNkqFPmpTNxPlTU="
+      ],
+      "last_seen": "2026-12-05T08:33:36.987",
+      "longest_ai_kill_m": 107,
+      "longest_ai_kill_weapon": "Pioneer",
+      "market_income": 0,
+      "market_sales": 0,
+      "name": "KazatelSkaza",
+      "vehicle_driver_entries": 0,
+      "vehicle_passenger_entries": 0,
+      "vehicle_trip_straightline_m": 0.0,
+      "vehicle_trips": 0,
+      "weapons": {
+        "Crossbow": 3,
+        "Pioneer": 5
       },
       "weapon_master_kills": 5,
       "is_admin": false,
@@ -34052,34 +34159,6 @@
         "Deagle": 4,
         "M70 Tundra": 3,
         "VSD": 1
-      },
-      "weapon_master_kills": 4,
-      "is_admin": false,
-      "aris_score": 0,
-      "aris_score_breakdown": {}
-    },
-    {
-      "ai_kills": 7,
-      "deaths": 2,
-      "favorite_weapon": "Pioneer",
-      "favorite_weapon_kills": 4,
-      "first_seen": "2026-11-30T18:32:41.316",
-      "ids": [
-        "cn7kUZD_WFbkRzyrqbuVKShBrRhDeNkqFPmpTNxPlTU="
-      ],
-      "last_seen": "2026-12-04T21:40:53.536",
-      "longest_ai_kill_m": 107,
-      "longest_ai_kill_weapon": "Pioneer",
-      "market_income": 0,
-      "market_sales": 0,
-      "name": "KazatelSkaza",
-      "vehicle_driver_entries": 0,
-      "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 0.0,
-      "vehicle_trips": 0,
-      "weapons": {
-        "Crossbow": 3,
-        "Pioneer": 4
       },
       "weapon_master_kills": 4,
       "is_admin": false,
@@ -35192,6 +35271,35 @@
     },
     {
       "ai_kills": 1,
+      "deaths": 0,
+      "favorite_weapon": "M70 Tundra",
+      "favorite_weapon_kills": 1,
+      "first_seen": "2026-12-05T08:12:24.352",
+      "ids": [
+        "v7AbqzjY8ZKWu2D778qPcCDyiy3qaVM3sIrwhIP5R1o="
+      ],
+      "last_seen": "2026-12-05T09:00:28.022",
+      "longest_ai_kill_m": 66,
+      "longest_ai_kill_weapon": "M70 Tundra",
+      "market_income": 19802414,
+      "market_sales": 261,
+      "name": "CentairlyNotGhost",
+      "vehicle_driver_entries": 14,
+      "vehicle_passenger_entries": 0,
+      "vehicle_trip_straightline_m": 16020.0,
+      "vehicle_trips": 13,
+      "weapons": {
+        "M70 Tundra": 1
+      },
+      "weapon_master_kills": 1,
+      "is_admin": false,
+      "aris_score": 90,
+      "aris_score_breakdown": {
+        "trader_king": 90
+      }
+    },
+    {
+      "ai_kills": 1,
       "deaths": 1,
       "favorite_weapon": "AKS-74UN",
       "favorite_weapon_kills": 1,
@@ -35699,10 +35807,10 @@
       },
       "weapon_master_kills": 167,
       "is_admin": false,
-      "aris_score": 320,
+      "aris_score": 310,
       "aris_score_breakdown": {
         "ai_hunter": 60,
-        "trader_king": 20,
+        "trader_king": 10,
         "road_warrior": 100,
         "weapon_master": 40,
         "salesman": 100
@@ -35744,17 +35852,17 @@
       },
       "weapon_master_kills": 133,
       "is_admin": false,
-      "aris_score": 290,
+      "aris_score": 280,
       "aris_score_breakdown": {
         "ai_hunter": 40,
         "longest_shot": 20,
-        "trader_king": 70,
+        "trader_king": 60,
         "road_warrior": 70,
         "salesman": 90
       }
     },
     {
-      "ai_kills": 471,
+      "ai_kills": 475,
       "deaths": 5,
       "favorite_weapon": "LMT M900 DMR",
       "favorite_weapon_kills": 263,
@@ -35762,16 +35870,16 @@
       "ids": [
         "V1omU0_4XkQb_sLMUMdiCi10WWj1cDSvy_Axn1XUTmw="
       ],
-      "last_seen": "2026-12-05T00:58:47.581",
+      "last_seen": "2026-12-05T09:01:27.962",
       "longest_ai_kill_m": 620,
       "longest_ai_kill_weapon": "MDT TAC21",
-      "market_income": 4263877,
-      "market_sales": 2132,
+      "market_income": 4283041,
+      "market_sales": 2151,
       "name": "Sproly",
-      "vehicle_driver_entries": 229,
+      "vehicle_driver_entries": 239,
       "vehicle_passenger_entries": 78,
-      "vehicle_trip_straightline_m": 292203.6,
-      "vehicle_trips": 164,
+      "vehicle_trip_straightline_m": 301811.9,
+      "vehicle_trips": 170,
       "weapons": {
         "AK-105": 2,
         "AKMN": 8,
@@ -35785,16 +35893,16 @@
         "DMR": 3,
         "LMT M900 DMR": 263,
         "M70 Tundra": 8,
-        "MDT TAC21": 25,
+        "MDT TAC21": 29,
         "RK 62 M2 (Multikaliberní)": 23,
         "Remington MSR": 61
       },
       "weapon_master_kills": 263,
       "is_admin": false,
-      "aris_score": 240,
+      "aris_score": 230,
       "aris_score_breakdown": {
         "ai_hunter": 50,
-        "trader_king": 40,
+        "trader_king": 30,
         "weapon_master": 70,
         "salesman": 80
       }
@@ -35838,11 +35946,11 @@
       },
       "weapon_master_kills": 356,
       "is_admin": false,
-      "aris_score": 430,
+      "aris_score": 420,
       "aris_score_breakdown": {
         "ai_hunter": 70,
         "longest_shot": 100,
-        "trader_king": 30,
+        "trader_king": 20,
         "road_warrior": 60,
         "weapon_master": 100,
         "salesman": 70
@@ -36046,10 +36154,10 @@
       },
       "weapon_master_kills": 156,
       "is_admin": false,
-      "aris_score": 250,
+      "aris_score": 240,
       "aris_score_breakdown": {
         "ai_hunter": 90,
-        "trader_king": 80,
+        "trader_king": 70,
         "road_warrior": 40,
         "weapon_master": 20,
         "salesman": 20
@@ -36274,7 +36382,7 @@
       "ids": [
         "bNuP43bseIfTd3loqPvBsteJPwjF8NPuX3EmOxE94qw="
       ],
-      "last_seen": "2026-12-05T08:26:13.905",
+      "last_seen": "2026-12-05T08:33:18.824",
       "longest_ai_kill_m": 453,
       "longest_ai_kill_weapon": "CR-527",
       "market_income": 1285887,
@@ -36282,8 +36390,8 @@
       "name": "Slayer",
       "vehicle_driver_entries": 120,
       "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 182841.5,
-      "vehicle_trips": 111,
+      "vehicle_trip_straightline_m": 182842.3,
+      "vehicle_trips": 112,
       "weapons": {
         "B&T APC223 PRO": 1,
         "BK-18": 1,
@@ -36940,11 +37048,11 @@
       },
       "weapon_master_kills": 154,
       "is_admin": false,
-      "aris_score": 240,
+      "aris_score": 230,
       "aris_score_breakdown": {
         "ai_hunter": 20,
         "longest_shot": 90,
-        "trader_king": 90,
+        "trader_king": 80,
         "road_warrior": 30,
         "weapon_master": 10
       }
@@ -37061,9 +37169,9 @@
       },
       "weapon_master_kills": 13,
       "is_admin": false,
-      "aris_score": 50,
+      "aris_score": 40,
       "aris_score_breakdown": {
-        "trader_king": 50
+        "trader_king": 40
       }
     },
     {
@@ -37131,15 +37239,15 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 232,
+      "ai_kills": 236,
       "deaths": 7,
       "favorite_weapon": "LMT M900 DMR",
-      "favorite_weapon_kills": 135,
+      "favorite_weapon_kills": 139,
       "first_seen": "2026-11-03T20:18:56.451",
       "ids": [
         "U_ygQ_7hKs1GpDhTerStQAaU4vkTyt1XMyTL24g-G2k="
       ],
-      "last_seen": "2026-12-04T21:23:23.032",
+      "last_seen": "2026-12-05T08:55:38.764",
       "longest_ai_kill_m": 519,
       "longest_ai_kill_weapon": "LMT M900 DMR",
       "market_income": 166750,
@@ -37157,13 +37265,13 @@
         "KAS-74U": 1,
         "L15 Defense TAN": 8,
         "LE-MAS": 2,
-        "LMT M900 DMR": 135,
+        "LMT M900 DMR": 139,
         "Lee Enfield": 3,
         "M4-A1": 12,
         "Mosin 91/30": 1,
         "SK 59/66": 2
       },
-      "weapon_master_kills": 135,
+      "weapon_master_kills": 139,
       "is_admin": false,
       "aris_score": 0,
       "aris_score_breakdown": {}
@@ -37296,10 +37404,8 @@
       },
       "weapon_master_kills": 6,
       "is_admin": false,
-      "aris_score": 10,
-      "aris_score_breakdown": {
-        "trader_king": 10
-      }
+      "aris_score": 0,
+      "aris_score_breakdown": {}
     },
     {
       "ai_kills": 150,
@@ -37339,6 +37445,35 @@
       "is_admin": false,
       "aris_score": 0,
       "aris_score_breakdown": {}
+    },
+    {
+      "ai_kills": 1,
+      "deaths": 0,
+      "favorite_weapon": "M70 Tundra",
+      "favorite_weapon_kills": 1,
+      "first_seen": "2026-12-05T08:12:24.352",
+      "ids": [
+        "v7AbqzjY8ZKWu2D778qPcCDyiy3qaVM3sIrwhIP5R1o="
+      ],
+      "last_seen": "2026-12-05T09:00:28.022",
+      "longest_ai_kill_m": 66,
+      "longest_ai_kill_weapon": "M70 Tundra",
+      "market_income": 19802414,
+      "market_sales": 261,
+      "name": "CentairlyNotGhost",
+      "vehicle_driver_entries": 14,
+      "vehicle_passenger_entries": 0,
+      "vehicle_trip_straightline_m": 16020.0,
+      "vehicle_trips": 13,
+      "weapons": {
+        "M70 Tundra": 1
+      },
+      "weapon_master_kills": 1,
+      "is_admin": false,
+      "aris_score": 90,
+      "aris_score_breakdown": {
+        "trader_king": 90
+      }
     },
     {
       "ai_kills": 27,
@@ -38081,16 +38216,16 @@
       "ids": [
         "LInp708bqYCzoN_h5fetQdq2gfKYsXbzY_2lku1PTs8="
       ],
-      "last_seen": "2026-12-04T15:07:34.657",
+      "last_seen": "2026-12-05T08:58:06.338",
       "longest_ai_kill_m": 418,
       "longest_ai_kill_weapon": "Desert Tech MDRX",
       "market_income": 6371300,
       "market_sales": 101,
       "name": "Ugurty 8,90",
-      "vehicle_driver_entries": 144,
+      "vehicle_driver_entries": 148,
       "vehicle_passenger_entries": 31,
-      "vehicle_trip_straightline_m": 244372.1,
-      "vehicle_trips": 139,
+      "vehicle_trip_straightline_m": 251750.7,
+      "vehicle_trips": 143,
       "weapons": {
         "AKML": 11,
         "BRN-180": 13,
@@ -38101,9 +38236,9 @@
       },
       "weapon_master_kills": 31,
       "is_admin": false,
-      "aris_score": 60,
+      "aris_score": 50,
       "aris_score_breakdown": {
-        "trader_king": 60
+        "trader_king": 50
       }
     },
     {
@@ -39905,11 +40040,11 @@
       },
       "weapon_master_kills": 356,
       "is_admin": false,
-      "aris_score": 430,
+      "aris_score": 420,
       "aris_score_breakdown": {
         "ai_hunter": 70,
         "longest_shot": 100,
-        "trader_king": 30,
+        "trader_king": 20,
         "road_warrior": 60,
         "weapon_master": 100,
         "salesman": 70
@@ -39960,10 +40095,10 @@
       },
       "weapon_master_kills": 167,
       "is_admin": false,
-      "aris_score": 320,
+      "aris_score": 310,
       "aris_score_breakdown": {
         "ai_hunter": 60,
-        "trader_king": 20,
+        "trader_king": 10,
         "road_warrior": 100,
         "weapon_master": 40,
         "salesman": 100
@@ -40005,11 +40140,11 @@
       },
       "weapon_master_kills": 133,
       "is_admin": false,
-      "aris_score": 290,
+      "aris_score": 280,
       "aris_score_breakdown": {
         "ai_hunter": 40,
         "longest_shot": 20,
-        "trader_king": 70,
+        "trader_king": 60,
         "road_warrior": 70,
         "salesman": 90
       }
@@ -40052,10 +40187,10 @@
       },
       "weapon_master_kills": 156,
       "is_admin": false,
-      "aris_score": 250,
+      "aris_score": 240,
       "aris_score_breakdown": {
         "ai_hunter": 90,
-        "trader_king": 80,
+        "trader_king": 70,
         "road_warrior": 40,
         "weapon_master": 20,
         "salesman": 20
@@ -40111,7 +40246,7 @@
       }
     },
     {
-      "ai_kills": 471,
+      "ai_kills": 475,
       "deaths": 5,
       "favorite_weapon": "LMT M900 DMR",
       "favorite_weapon_kills": 263,
@@ -40119,16 +40254,16 @@
       "ids": [
         "V1omU0_4XkQb_sLMUMdiCi10WWj1cDSvy_Axn1XUTmw="
       ],
-      "last_seen": "2026-12-05T00:58:47.581",
+      "last_seen": "2026-12-05T09:01:27.962",
       "longest_ai_kill_m": 620,
       "longest_ai_kill_weapon": "MDT TAC21",
-      "market_income": 4263877,
-      "market_sales": 2132,
+      "market_income": 4283041,
+      "market_sales": 2151,
       "name": "Sproly",
-      "vehicle_driver_entries": 229,
+      "vehicle_driver_entries": 239,
       "vehicle_passenger_entries": 78,
-      "vehicle_trip_straightline_m": 292203.6,
-      "vehicle_trips": 164,
+      "vehicle_trip_straightline_m": 301811.9,
+      "vehicle_trips": 170,
       "weapons": {
         "AK-105": 2,
         "AKMN": 8,
@@ -40142,16 +40277,16 @@
         "DMR": 3,
         "LMT M900 DMR": 263,
         "M70 Tundra": 8,
-        "MDT TAC21": 25,
+        "MDT TAC21": 29,
         "RK 62 M2 (Multikaliberní)": 23,
         "Remington MSR": 61
       },
       "weapon_master_kills": 263,
       "is_admin": false,
-      "aris_score": 240,
+      "aris_score": 230,
       "aris_score_breakdown": {
         "ai_hunter": 50,
-        "trader_king": 40,
+        "trader_king": 30,
         "weapon_master": 70,
         "salesman": 80
       }
@@ -40196,11 +40331,11 @@
       },
       "weapon_master_kills": 154,
       "is_admin": false,
-      "aris_score": 240,
+      "aris_score": 230,
       "aris_score_breakdown": {
         "ai_hunter": 20,
         "longest_shot": 90,
-        "trader_king": 90,
+        "trader_king": 80,
         "road_warrior": 30,
         "weapon_master": 10
       }
@@ -40422,6 +40557,35 @@
       }
     },
     {
+      "ai_kills": 1,
+      "deaths": 0,
+      "favorite_weapon": "M70 Tundra",
+      "favorite_weapon_kills": 1,
+      "first_seen": "2026-12-05T08:12:24.352",
+      "ids": [
+        "v7AbqzjY8ZKWu2D778qPcCDyiy3qaVM3sIrwhIP5R1o="
+      ],
+      "last_seen": "2026-12-05T09:00:28.022",
+      "longest_ai_kill_m": 66,
+      "longest_ai_kill_weapon": "M70 Tundra",
+      "market_income": 19802414,
+      "market_sales": 261,
+      "name": "CentairlyNotGhost",
+      "vehicle_driver_entries": 14,
+      "vehicle_passenger_entries": 0,
+      "vehicle_trip_straightline_m": 16020.0,
+      "vehicle_trips": 13,
+      "weapons": {
+        "M70 Tundra": 1
+      },
+      "weapon_master_kills": 1,
+      "is_admin": false,
+      "aris_score": 90,
+      "aris_score_breakdown": {
+        "trader_king": 90
+      }
+    },
+    {
       "ai_kills": 183,
       "deaths": 0,
       "favorite_weapon": "M70 Tundra",
@@ -40571,82 +40735,6 @@
       }
     },
     {
-      "ai_kills": 81,
-      "deaths": 0,
-      "favorite_weapon": "STEYR AUG A3",
-      "favorite_weapon_kills": 31,
-      "first_seen": "2026-11-27T18:07:42.257",
-      "ids": [
-        "LInp708bqYCzoN_h5fetQdq2gfKYsXbzY_2lku1PTs8="
-      ],
-      "last_seen": "2026-12-04T15:07:34.657",
-      "longest_ai_kill_m": 418,
-      "longest_ai_kill_weapon": "Desert Tech MDRX",
-      "market_income": 6371300,
-      "market_sales": 101,
-      "name": "Ugurty 8,90",
-      "vehicle_driver_entries": 144,
-      "vehicle_passenger_entries": 31,
-      "vehicle_trip_straightline_m": 244372.1,
-      "vehicle_trips": 139,
-      "weapons": {
-        "AKML": 11,
-        "BRN-180": 13,
-        "Desert Tech MDRX": 7,
-        "Kimber 8400 Advanced Tactical SOC II": 13,
-        "M110 SASS": 6,
-        "STEYR AUG A3": 31
-      },
-      "weapon_master_kills": 31,
-      "is_admin": false,
-      "aris_score": 60,
-      "aris_score_breakdown": {
-        "trader_king": 60
-      }
-    },
-    {
-      "ai_kills": 68,
-      "deaths": 10,
-      "favorite_weapon": "M70 Tundra",
-      "favorite_weapon_kills": 13,
-      "first_seen": "2026-11-06T21:39:15.848",
-      "ids": [
-        "vlfsXslZHVsne6KDBXus_QHOzfAtfnQ4HRfWiG8z8Hs="
-      ],
-      "last_seen": "2026-11-27T16:29:56.510",
-      "longest_ai_kill_m": 732,
-      "longest_ai_kill_weapon": "M70 Tundra",
-      "market_income": 4472277,
-      "market_sales": 468,
-      "name": "JackieMustangCZ",
-      "vehicle_driver_entries": 0,
-      "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 0.0,
-      "vehicle_trips": 0,
-      "weapons": {
-        "Blaze": 2,
-        "CR-527": 12,
-        "Crossbow": 2,
-        "Deagle": 3,
-        "FX-45": 1,
-        "KAS-74U": 1,
-        "L15 Defense TAN": 8,
-        "LAR": 1,
-        "Lee Enfield": 9,
-        "M70 Tundra": 13,
-        "Mosin 91/30": 1,
-        "R12": 1,
-        "Revolver": 1,
-        "SK 59/66": 13
-      },
-      "weapon_master_kills": 13,
-      "is_admin": false,
-      "aris_score": 50,
-      "aris_score_breakdown": {
-        "trader_king": 50
-      }
-    },
-    {
       "ai_kills": 191,
       "deaths": 0,
       "favorite_weapon": "MK 14 Enhanced Battle Rifle",
@@ -40719,6 +40807,82 @@
       "aris_score": 50,
       "aris_score_breakdown": {
         "longest_shot": 50
+      }
+    },
+    {
+      "ai_kills": 81,
+      "deaths": 0,
+      "favorite_weapon": "STEYR AUG A3",
+      "favorite_weapon_kills": 31,
+      "first_seen": "2026-11-27T18:07:42.257",
+      "ids": [
+        "LInp708bqYCzoN_h5fetQdq2gfKYsXbzY_2lku1PTs8="
+      ],
+      "last_seen": "2026-12-05T08:58:06.338",
+      "longest_ai_kill_m": 418,
+      "longest_ai_kill_weapon": "Desert Tech MDRX",
+      "market_income": 6371300,
+      "market_sales": 101,
+      "name": "Ugurty 8,90",
+      "vehicle_driver_entries": 148,
+      "vehicle_passenger_entries": 31,
+      "vehicle_trip_straightline_m": 251750.7,
+      "vehicle_trips": 143,
+      "weapons": {
+        "AKML": 11,
+        "BRN-180": 13,
+        "Desert Tech MDRX": 7,
+        "Kimber 8400 Advanced Tactical SOC II": 13,
+        "M110 SASS": 6,
+        "STEYR AUG A3": 31
+      },
+      "weapon_master_kills": 31,
+      "is_admin": false,
+      "aris_score": 50,
+      "aris_score_breakdown": {
+        "trader_king": 50
+      }
+    },
+    {
+      "ai_kills": 68,
+      "deaths": 10,
+      "favorite_weapon": "M70 Tundra",
+      "favorite_weapon_kills": 13,
+      "first_seen": "2026-11-06T21:39:15.848",
+      "ids": [
+        "vlfsXslZHVsne6KDBXus_QHOzfAtfnQ4HRfWiG8z8Hs="
+      ],
+      "last_seen": "2026-11-27T16:29:56.510",
+      "longest_ai_kill_m": 732,
+      "longest_ai_kill_weapon": "M70 Tundra",
+      "market_income": 4472277,
+      "market_sales": 468,
+      "name": "JackieMustangCZ",
+      "vehicle_driver_entries": 0,
+      "vehicle_passenger_entries": 0,
+      "vehicle_trip_straightline_m": 0.0,
+      "vehicle_trips": 0,
+      "weapons": {
+        "Blaze": 2,
+        "CR-527": 12,
+        "Crossbow": 2,
+        "Deagle": 3,
+        "FX-45": 1,
+        "KAS-74U": 1,
+        "L15 Defense TAN": 8,
+        "LAR": 1,
+        "Lee Enfield": 9,
+        "M70 Tundra": 13,
+        "Mosin 91/30": 1,
+        "R12": 1,
+        "Revolver": 1,
+        "SK 59/66": 13
+      },
+      "weapon_master_kills": 13,
+      "is_admin": false,
+      "aris_score": 40,
+      "aris_score_breakdown": {
+        "trader_king": 40
       }
     },
     {
@@ -40925,36 +41089,6 @@
       "aris_score": 10,
       "aris_score_breakdown": {
         "road_warrior": 10
-      }
-    },
-    {
-      "ai_kills": 11,
-      "deaths": 1,
-      "favorite_weapon": "Barrett Model 98B",
-      "favorite_weapon_kills": 6,
-      "first_seen": "2026-11-29T18:14:12.133",
-      "ids": [
-        "RLaVzA14gG0oRniqqhWKz8BVcqMQ_BVm5OhdfFD8Jsc="
-      ],
-      "last_seen": "2026-12-02T22:46:42.526",
-      "longest_ai_kill_m": 394,
-      "longest_ai_kill_weapon": "Barrett Model 98B",
-      "market_income": 3595321,
-      "market_sales": 327,
-      "name": "CentainlyNotGhost",
-      "vehicle_driver_entries": 66,
-      "vehicle_passenger_entries": 2,
-      "vehicle_trip_straightline_m": 93280.2,
-      "vehicle_trips": 65,
-      "weapons": {
-        "Barrett Model 98B": 6,
-        "M110 SASS": 5
-      },
-      "weapon_master_kills": 6,
-      "is_admin": false,
-      "aris_score": 10,
-      "aris_score_breakdown": {
-        "trader_king": 10
       }
     }
   ]
