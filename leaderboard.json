@@ -2,7 +2,7 @@
   "season_start": "2026-11-03",
   "player_count": 384,
   "staff_count": 7,
-  "updated_at_local": "06.12.2026 05:14",
+  "updated_at_local": "06.12.2026 05:31",
   "staff": [
     {
       "ai_kills": 14,
@@ -1322,16 +1322,16 @@
       "ids": [
         "-qVVmVrE6fmdKVoCd1rGwLFBdMkguNYcHRWKvcipyVE="
       ],
-      "last_seen": "2026-12-06T05:02:18.446",
+      "last_seen": "2026-12-06T05:25:01.544",
       "longest_ai_kill_m": 241,
       "longest_ai_kill_weapon": "CR-527",
       "market_income": 516709,
       "market_sales": 328,
       "name": "Lister",
-      "vehicle_driver_entries": 7,
+      "vehicle_driver_entries": 8,
       "vehicle_passenger_entries": 1,
-      "vehicle_trip_straightline_m": 0.0,
-      "vehicle_trips": 0,
+      "vehicle_trip_straightline_m": 2300.1,
+      "vehicle_trips": 1,
       "weapons": {
         "AUR AX": 3,
         "BK-133": 2,
@@ -1884,6 +1884,49 @@
     },
     {
       "ai_kills": 97,
+      "deaths": 3,
+      "favorite_weapon": "CR-550 Savanna",
+      "favorite_weapon_kills": 27,
+      "first_seen": "2026-11-18T07:13:33.456",
+      "ids": [
+        "bvPSP7NqJ7NHusqLi6Zd_Chqn-lCc4buGoJ4Di_0zAQ="
+      ],
+      "last_seen": "2026-12-06T05:15:09.764",
+      "longest_ai_kill_m": 690,
+      "longest_ai_kill_weapon": "B&T APR338",
+      "market_income": 108046,
+      "market_sales": 94,
+      "name": "BOT",
+      "vehicle_driver_entries": 0,
+      "vehicle_passenger_entries": 0,
+      "vehicle_trip_straightline_m": 0.0,
+      "vehicle_trips": 0,
+      "weapons": {
+        "AUR A1": 1,
+        "B&T APR338": 6,
+        "Blaze": 6,
+        "CR-527": 2,
+        "CR-550 Savanna": 27,
+        "CR-61 Skorpion": 2,
+        "Crossbow": 1,
+        "IJ-70": 1,
+        "K14": 2,
+        "KA-101": 1,
+        "Kolt 1911": 1,
+        "M110 SASS": 15,
+        "M4-A1": 5,
+        "Repeater Carbine": 5,
+        "SCR 16": 1,
+        "SK 59/66": 20,
+        "SVAL": 1
+      },
+      "weapon_master_kills": 27,
+      "is_admin": false,
+      "aris_score": 0,
+      "aris_score_breakdown": {}
+    },
+    {
+      "ai_kills": 97,
       "deaths": 1,
       "favorite_weapon": "LMT M900 DMR",
       "favorite_weapon_kills": 51,
@@ -1911,49 +1954,6 @@
         "VSD": 6
       },
       "weapon_master_kills": 51,
-      "is_admin": false,
-      "aris_score": 0,
-      "aris_score_breakdown": {}
-    },
-    {
-      "ai_kills": 94,
-      "deaths": 3,
-      "favorite_weapon": "CR-550 Savanna",
-      "favorite_weapon_kills": 27,
-      "first_seen": "2026-11-18T07:13:33.456",
-      "ids": [
-        "bvPSP7NqJ7NHusqLi6Zd_Chqn-lCc4buGoJ4Di_0zAQ="
-      ],
-      "last_seen": "2026-12-05T19:46:21.998",
-      "longest_ai_kill_m": 690,
-      "longest_ai_kill_weapon": "B&T APR338",
-      "market_income": 108046,
-      "market_sales": 94,
-      "name": "BOT",
-      "vehicle_driver_entries": 0,
-      "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 0.0,
-      "vehicle_trips": 0,
-      "weapons": {
-        "AUR A1": 1,
-        "B&T APR338": 6,
-        "Blaze": 6,
-        "CR-527": 2,
-        "CR-550 Savanna": 27,
-        "CR-61 Skorpion": 2,
-        "Crossbow": 1,
-        "IJ-70": 1,
-        "K14": 2,
-        "KA-101": 1,
-        "Kolt 1911": 1,
-        "M110 SASS": 12,
-        "M4-A1": 5,
-        "Repeater Carbine": 5,
-        "SCR 16": 1,
-        "SK 59/66": 20,
-        "SVAL": 1
-      },
-      "weapon_master_kills": 27,
       "is_admin": false,
       "aris_score": 0,
       "aris_score_breakdown": {}
@@ -4585,6 +4585,38 @@
     },
     {
       "ai_kills": 13,
+      "deaths": 2,
+      "favorite_weapon": "BK-18",
+      "favorite_weapon_kills": 4,
+      "first_seen": "2026-11-06T23:03:24.986",
+      "ids": [
+        "wiGTFL_Gj2Nv3E6z3tld3w-abdhdsTcYnBPFw0garQ4="
+      ],
+      "last_seen": "2026-12-06T05:25:39.825",
+      "longest_ai_kill_m": 145,
+      "longest_ai_kill_weapon": "Pioneer",
+      "market_income": 11002,
+      "market_sales": 13,
+      "name": "Attashi",
+      "vehicle_driver_entries": 0,
+      "vehicle_passenger_entries": 3,
+      "vehicle_trip_straightline_m": 0.0,
+      "vehicle_trips": 0,
+      "weapons": {
+        "BK-18": 4,
+        "Blaze": 2,
+        "IJ-70": 1,
+        "Mosin 91/30": 1,
+        "Pioneer": 4,
+        "CR-527": 1
+      },
+      "weapon_master_kills": 4,
+      "is_admin": false,
+      "aris_score": 0,
+      "aris_score_breakdown": {}
+    },
+    {
+      "ai_kills": 13,
       "deaths": 4,
       "favorite_weapon": "Deagle",
       "favorite_weapon_kills": 4,
@@ -4850,37 +4882,6 @@
         "IJ-70": 2,
         "Sawed-off BK-12": 2,
         "Sawed-off BK-43": 1
-      },
-      "weapon_master_kills": 4,
-      "is_admin": false,
-      "aris_score": 0,
-      "aris_score_breakdown": {}
-    },
-    {
-      "ai_kills": 10,
-      "deaths": 2,
-      "favorite_weapon": "BK-18",
-      "favorite_weapon_kills": 4,
-      "first_seen": "2026-11-06T23:03:24.986",
-      "ids": [
-        "wiGTFL_Gj2Nv3E6z3tld3w-abdhdsTcYnBPFw0garQ4="
-      ],
-      "last_seen": "2026-12-06T04:26:41.235",
-      "longest_ai_kill_m": 55,
-      "longest_ai_kill_weapon": "BK-18",
-      "market_income": 11002,
-      "market_sales": 13,
-      "name": "Attashi",
-      "vehicle_driver_entries": 0,
-      "vehicle_passenger_entries": 3,
-      "vehicle_trip_straightline_m": 0.0,
-      "vehicle_trips": 0,
-      "weapons": {
-        "BK-18": 4,
-        "Blaze": 2,
-        "IJ-70": 1,
-        "Mosin 91/30": 1,
-        "Pioneer": 2
       },
       "weapon_master_kills": 4,
       "is_admin": false,
@@ -7816,7 +7817,7 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 94,
+      "ai_kills": 97,
       "deaths": 3,
       "favorite_weapon": "CR-550 Savanna",
       "favorite_weapon_kills": 27,
@@ -7824,7 +7825,7 @@
       "ids": [
         "bvPSP7NqJ7NHusqLi6Zd_Chqn-lCc4buGoJ4Di_0zAQ="
       ],
-      "last_seen": "2026-12-05T19:46:21.998",
+      "last_seen": "2026-12-06T05:15:09.764",
       "longest_ai_kill_m": 690,
       "longest_ai_kill_weapon": "B&T APR338",
       "market_income": 108046,
@@ -7846,7 +7847,7 @@
         "K14": 2,
         "KA-101": 1,
         "Kolt 1911": 1,
-        "M110 SASS": 12,
+        "M110 SASS": 15,
         "M4-A1": 5,
         "Repeater Carbine": 5,
         "SCR 16": 1,
@@ -10943,16 +10944,16 @@
       "ids": [
         "-qVVmVrE6fmdKVoCd1rGwLFBdMkguNYcHRWKvcipyVE="
       ],
-      "last_seen": "2026-12-06T05:02:18.446",
+      "last_seen": "2026-12-06T05:25:01.544",
       "longest_ai_kill_m": 241,
       "longest_ai_kill_weapon": "CR-527",
       "market_income": 516709,
       "market_sales": 328,
       "name": "Lister",
-      "vehicle_driver_entries": 7,
+      "vehicle_driver_entries": 8,
       "vehicle_passenger_entries": 1,
-      "vehicle_trip_straightline_m": 0.0,
-      "vehicle_trips": 0,
+      "vehicle_trip_straightline_m": 2300.1,
+      "vehicle_trips": 1,
       "weapons": {
         "AUR AX": 3,
         "BK-133": 2,
@@ -11839,6 +11840,38 @@
       "aris_score_breakdown": {}
     },
     {
+      "ai_kills": 13,
+      "deaths": 2,
+      "favorite_weapon": "BK-18",
+      "favorite_weapon_kills": 4,
+      "first_seen": "2026-11-06T23:03:24.986",
+      "ids": [
+        "wiGTFL_Gj2Nv3E6z3tld3w-abdhdsTcYnBPFw0garQ4="
+      ],
+      "last_seen": "2026-12-06T05:25:39.825",
+      "longest_ai_kill_m": 145,
+      "longest_ai_kill_weapon": "Pioneer",
+      "market_income": 11002,
+      "market_sales": 13,
+      "name": "Attashi",
+      "vehicle_driver_entries": 0,
+      "vehicle_passenger_entries": 3,
+      "vehicle_trip_straightline_m": 0.0,
+      "vehicle_trips": 0,
+      "weapons": {
+        "BK-18": 4,
+        "Blaze": 2,
+        "IJ-70": 1,
+        "Mosin 91/30": 1,
+        "Pioneer": 4,
+        "CR-527": 1
+      },
+      "weapon_master_kills": 4,
+      "is_admin": false,
+      "aris_score": 0,
+      "aris_score_breakdown": {}
+    },
+    {
       "ai_kills": 8,
       "deaths": 2,
       "favorite_weapon": "SK 59/66",
@@ -12449,37 +12482,6 @@
         "CR-61 Skorpion": 3
       },
       "weapon_master_kills": 3,
-      "is_admin": false,
-      "aris_score": 0,
-      "aris_score_breakdown": {}
-    },
-    {
-      "ai_kills": 10,
-      "deaths": 2,
-      "favorite_weapon": "BK-18",
-      "favorite_weapon_kills": 4,
-      "first_seen": "2026-11-06T23:03:24.986",
-      "ids": [
-        "wiGTFL_Gj2Nv3E6z3tld3w-abdhdsTcYnBPFw0garQ4="
-      ],
-      "last_seen": "2026-12-06T04:26:41.235",
-      "longest_ai_kill_m": 55,
-      "longest_ai_kill_weapon": "BK-18",
-      "market_income": 11002,
-      "market_sales": 13,
-      "name": "Attashi",
-      "vehicle_driver_entries": 0,
-      "vehicle_passenger_entries": 3,
-      "vehicle_trip_straightline_m": 0.0,
-      "vehicle_trips": 0,
-      "weapons": {
-        "BK-18": 4,
-        "Blaze": 2,
-        "IJ-70": 1,
-        "Mosin 91/30": 1,
-        "Pioneer": 2
-      },
-      "weapon_master_kills": 4,
       "is_admin": false,
       "aris_score": 0,
       "aris_score_breakdown": {}
@@ -14357,16 +14359,16 @@
       "ids": [
         "-qVVmVrE6fmdKVoCd1rGwLFBdMkguNYcHRWKvcipyVE="
       ],
-      "last_seen": "2026-12-06T05:02:18.446",
+      "last_seen": "2026-12-06T05:25:01.544",
       "longest_ai_kill_m": 241,
       "longest_ai_kill_weapon": "CR-527",
       "market_income": 516709,
       "market_sales": 328,
       "name": "Lister",
-      "vehicle_driver_entries": 7,
+      "vehicle_driver_entries": 8,
       "vehicle_passenger_entries": 1,
-      "vehicle_trip_straightline_m": 0.0,
-      "vehicle_trips": 0,
+      "vehicle_trip_straightline_m": 2300.1,
+      "vehicle_trips": 1,
       "weapons": {
         "AUR AX": 3,
         "BK-133": 2,
@@ -15677,7 +15679,7 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 94,
+      "ai_kills": 97,
       "deaths": 3,
       "favorite_weapon": "CR-550 Savanna",
       "favorite_weapon_kills": 27,
@@ -15685,7 +15687,7 @@
       "ids": [
         "bvPSP7NqJ7NHusqLi6Zd_Chqn-lCc4buGoJ4Di_0zAQ="
       ],
-      "last_seen": "2026-12-05T19:46:21.998",
+      "last_seen": "2026-12-06T05:15:09.764",
       "longest_ai_kill_m": 690,
       "longest_ai_kill_weapon": "B&T APR338",
       "market_income": 108046,
@@ -15707,7 +15709,7 @@
         "K14": 2,
         "KA-101": 1,
         "Kolt 1911": 1,
-        "M110 SASS": 12,
+        "M110 SASS": 15,
         "M4-A1": 5,
         "Repeater Carbine": 5,
         "SCR 16": 1,
@@ -16528,7 +16530,7 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 10,
+      "ai_kills": 13,
       "deaths": 2,
       "favorite_weapon": "BK-18",
       "favorite_weapon_kills": 4,
@@ -16536,9 +16538,9 @@
       "ids": [
         "wiGTFL_Gj2Nv3E6z3tld3w-abdhdsTcYnBPFw0garQ4="
       ],
-      "last_seen": "2026-12-06T04:26:41.235",
-      "longest_ai_kill_m": 55,
-      "longest_ai_kill_weapon": "BK-18",
+      "last_seen": "2026-12-06T05:25:39.825",
+      "longest_ai_kill_m": 145,
+      "longest_ai_kill_weapon": "Pioneer",
       "market_income": 11002,
       "market_sales": 13,
       "name": "Attashi",
@@ -16551,7 +16553,8 @@
         "Blaze": 2,
         "IJ-70": 1,
         "Mosin 91/30": 1,
-        "Pioneer": 2
+        "Pioneer": 4,
+        "CR-527": 1
       },
       "weapon_master_kills": 4,
       "is_admin": false,
@@ -23909,16 +23912,16 @@
       "ids": [
         "-qVVmVrE6fmdKVoCd1rGwLFBdMkguNYcHRWKvcipyVE="
       ],
-      "last_seen": "2026-12-06T05:02:18.446",
+      "last_seen": "2026-12-06T05:25:01.544",
       "longest_ai_kill_m": 241,
       "longest_ai_kill_weapon": "CR-527",
       "market_income": 516709,
       "market_sales": 328,
       "name": "Lister",
-      "vehicle_driver_entries": 7,
+      "vehicle_driver_entries": 8,
       "vehicle_passenger_entries": 1,
-      "vehicle_trip_straightline_m": 0.0,
-      "vehicle_trips": 0,
+      "vehicle_trip_straightline_m": 2300.1,
+      "vehicle_trips": 1,
       "weapons": {
         "AUR AX": 3,
         "BK-133": 2,
@@ -24875,7 +24878,7 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 94,
+      "ai_kills": 97,
       "deaths": 3,
       "favorite_weapon": "CR-550 Savanna",
       "favorite_weapon_kills": 27,
@@ -24883,7 +24886,7 @@
       "ids": [
         "bvPSP7NqJ7NHusqLi6Zd_Chqn-lCc4buGoJ4Di_0zAQ="
       ],
-      "last_seen": "2026-12-05T19:46:21.998",
+      "last_seen": "2026-12-06T05:15:09.764",
       "longest_ai_kill_m": 690,
       "longest_ai_kill_weapon": "B&T APR338",
       "market_income": 108046,
@@ -24905,7 +24908,7 @@
         "K14": 2,
         "KA-101": 1,
         "Kolt 1911": 1,
-        "M110 SASS": 12,
+        "M110 SASS": 15,
         "M4-A1": 5,
         "Repeater Carbine": 5,
         "SCR 16": 1,
@@ -25933,7 +25936,7 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 10,
+      "ai_kills": 13,
       "deaths": 2,
       "favorite_weapon": "BK-18",
       "favorite_weapon_kills": 4,
@@ -25941,9 +25944,9 @@
       "ids": [
         "wiGTFL_Gj2Nv3E6z3tld3w-abdhdsTcYnBPFw0garQ4="
       ],
-      "last_seen": "2026-12-06T04:26:41.235",
-      "longest_ai_kill_m": 55,
-      "longest_ai_kill_weapon": "BK-18",
+      "last_seen": "2026-12-06T05:25:39.825",
+      "longest_ai_kill_m": 145,
+      "longest_ai_kill_weapon": "Pioneer",
       "market_income": 11002,
       "market_sales": 13,
       "name": "Attashi",
@@ -25956,7 +25959,8 @@
         "Blaze": 2,
         "IJ-70": 1,
         "Mosin 91/30": 1,
-        "Pioneer": 2
+        "Pioneer": 4,
+        "CR-527": 1
       },
       "weapon_master_kills": 4,
       "is_admin": false,
@@ -29885,6 +29889,45 @@
       "aris_score_breakdown": {}
     },
     {
+      "ai_kills": 160,
+      "deaths": 7,
+      "favorite_weapon": "Blaze",
+      "favorite_weapon_kills": 73,
+      "first_seen": "2026-11-18T20:35:47.434",
+      "ids": [
+        "-qVVmVrE6fmdKVoCd1rGwLFBdMkguNYcHRWKvcipyVE="
+      ],
+      "last_seen": "2026-12-06T05:25:01.544",
+      "longest_ai_kill_m": 241,
+      "longest_ai_kill_weapon": "CR-527",
+      "market_income": 516709,
+      "market_sales": 328,
+      "name": "Lister",
+      "vehicle_driver_entries": 8,
+      "vehicle_passenger_entries": 1,
+      "vehicle_trip_straightline_m": 2300.1,
+      "vehicle_trips": 1,
+      "weapons": {
+        "AUR AX": 3,
+        "BK-133": 2,
+        "BK-18": 14,
+        "BK-43": 3,
+        "Blaze": 73,
+        "COLT M4A1 CUSTOM": 3,
+        "CR-527": 18,
+        "Crossbow": 1,
+        "IJ-70": 1,
+        "K14": 10,
+        "Mosin 91/30": 19,
+        "SK 59/66": 3,
+        "VSD": 10
+      },
+      "weapon_master_kills": 73,
+      "is_admin": false,
+      "aris_score": 0,
+      "aris_score_breakdown": {}
+    },
+    {
       "ai_kills": 9,
       "deaths": 1,
       "favorite_weapon": "CR-527",
@@ -31149,16 +31192,16 @@
       "ids": [
         "-qVVmVrE6fmdKVoCd1rGwLFBdMkguNYcHRWKvcipyVE="
       ],
-      "last_seen": "2026-12-06T05:02:18.446",
+      "last_seen": "2026-12-06T05:25:01.544",
       "longest_ai_kill_m": 241,
       "longest_ai_kill_weapon": "CR-527",
       "market_income": 516709,
       "market_sales": 328,
       "name": "Lister",
-      "vehicle_driver_entries": 7,
+      "vehicle_driver_entries": 8,
       "vehicle_passenger_entries": 1,
-      "vehicle_trip_straightline_m": 0.0,
-      "vehicle_trips": 0,
+      "vehicle_trip_straightline_m": 2300.1,
+      "vehicle_trips": 1,
       "weapons": {
         "AUR AX": 3,
         "BK-133": 2,
@@ -32267,7 +32310,7 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 94,
+      "ai_kills": 97,
       "deaths": 3,
       "favorite_weapon": "CR-550 Savanna",
       "favorite_weapon_kills": 27,
@@ -32275,7 +32318,7 @@
       "ids": [
         "bvPSP7NqJ7NHusqLi6Zd_Chqn-lCc4buGoJ4Di_0zAQ="
       ],
-      "last_seen": "2026-12-05T19:46:21.998",
+      "last_seen": "2026-12-06T05:15:09.764",
       "longest_ai_kill_m": 690,
       "longest_ai_kill_weapon": "B&T APR338",
       "market_income": 108046,
@@ -32297,7 +32340,7 @@
         "K14": 2,
         "KA-101": 1,
         "Kolt 1911": 1,
-        "M110 SASS": 12,
+        "M110 SASS": 15,
         "M4-A1": 5,
         "Repeater Carbine": 5,
         "SCR 16": 1,
@@ -34996,7 +35039,7 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 10,
+      "ai_kills": 13,
       "deaths": 2,
       "favorite_weapon": "BK-18",
       "favorite_weapon_kills": 4,
@@ -35004,9 +35047,9 @@
       "ids": [
         "wiGTFL_Gj2Nv3E6z3tld3w-abdhdsTcYnBPFw0garQ4="
       ],
-      "last_seen": "2026-12-06T04:26:41.235",
-      "longest_ai_kill_m": 55,
-      "longest_ai_kill_weapon": "BK-18",
+      "last_seen": "2026-12-06T05:25:39.825",
+      "longest_ai_kill_m": 145,
+      "longest_ai_kill_weapon": "Pioneer",
       "market_income": 11002,
       "market_sales": 13,
       "name": "Attashi",
@@ -35019,7 +35062,8 @@
         "Blaze": 2,
         "IJ-70": 1,
         "Mosin 91/30": 1,
-        "Pioneer": 2
+        "Pioneer": 4,
+        "CR-527": 1
       },
       "weapon_master_kills": 4,
       "is_admin": false,
@@ -38499,16 +38543,16 @@
       "ids": [
         "-qVVmVrE6fmdKVoCd1rGwLFBdMkguNYcHRWKvcipyVE="
       ],
-      "last_seen": "2026-12-06T05:02:18.446",
+      "last_seen": "2026-12-06T05:25:01.544",
       "longest_ai_kill_m": 241,
       "longest_ai_kill_weapon": "CR-527",
       "market_income": 516709,
       "market_sales": 328,
       "name": "Lister",
-      "vehicle_driver_entries": 7,
+      "vehicle_driver_entries": 8,
       "vehicle_passenger_entries": 1,
-      "vehicle_trip_straightline_m": 0.0,
-      "vehicle_trips": 0,
+      "vehicle_trip_straightline_m": 2300.1,
+      "vehicle_trips": 1,
       "weapons": {
         "AUR AX": 3,
         "BK-133": 2,
@@ -39423,7 +39467,7 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 94,
+      "ai_kills": 97,
       "deaths": 3,
       "favorite_weapon": "CR-550 Savanna",
       "favorite_weapon_kills": 27,
@@ -39431,7 +39475,7 @@
       "ids": [
         "bvPSP7NqJ7NHusqLi6Zd_Chqn-lCc4buGoJ4Di_0zAQ="
       ],
-      "last_seen": "2026-12-05T19:46:21.998",
+      "last_seen": "2026-12-06T05:15:09.764",
       "longest_ai_kill_m": 690,
       "longest_ai_kill_weapon": "B&T APR338",
       "market_income": 108046,
@@ -39453,7 +39497,7 @@
         "K14": 2,
         "KA-101": 1,
         "Kolt 1911": 1,
-        "M110 SASS": 12,
+        "M110 SASS": 15,
         "M4-A1": 5,
         "Repeater Carbine": 5,
         "SCR 16": 1,
@@ -40458,7 +40502,7 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 10,
+      "ai_kills": 13,
       "deaths": 2,
       "favorite_weapon": "BK-18",
       "favorite_weapon_kills": 4,
@@ -40466,9 +40510,9 @@
       "ids": [
         "wiGTFL_Gj2Nv3E6z3tld3w-abdhdsTcYnBPFw0garQ4="
       ],
-      "last_seen": "2026-12-06T04:26:41.235",
-      "longest_ai_kill_m": 55,
-      "longest_ai_kill_weapon": "BK-18",
+      "last_seen": "2026-12-06T05:25:39.825",
+      "longest_ai_kill_m": 145,
+      "longest_ai_kill_weapon": "Pioneer",
       "market_income": 11002,
       "market_sales": 13,
       "name": "Attashi",
@@ -40481,7 +40525,8 @@
         "Blaze": 2,
         "IJ-70": 1,
         "Mosin 91/30": 1,
-        "Pioneer": 2
+        "Pioneer": 4,
+        "CR-527": 1
       },
       "weapon_master_kills": 4,
       "is_admin": false,
