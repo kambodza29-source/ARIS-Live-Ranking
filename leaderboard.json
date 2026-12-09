@@ -2,7 +2,7 @@
   "season_start": "2026-11-03",
   "player_count": 398,
   "staff_count": 7,
-  "updated_at_local": "09.12.2026 03:01",
+  "updated_at_local": "09.12.2026 03:31",
   "staff": [
     {
       "ai_kills": 14,
@@ -418,16 +418,16 @@
       "ids": [
         "D30THmNziltET7_qC95mkj5NyKYPGjASw4l8d1ClbN8="
       ],
-      "last_seen": "2026-12-09T02:25:46.743",
+      "last_seen": "2026-12-09T03:08:22.978",
       "longest_ai_kill_m": 808,
       "longest_ai_kill_weapon": "B&T APR338",
       "market_income": 7430052,
       "market_sales": 3353,
       "name": "siedma",
-      "vehicle_driver_entries": 491,
+      "vehicle_driver_entries": 493,
       "vehicle_passenger_entries": 195,
-      "vehicle_trip_straightline_m": 1025700.1,
-      "vehicle_trips": 486,
+      "vehicle_trip_straightline_m": 1027776.7,
+      "vehicle_trips": 488,
       "weapons": {
         "B&T APR338": 145,
         "COLT M4A1 CUSTOM TAN": 4,
@@ -1097,6 +1097,43 @@
       }
     },
     {
+      "ai_kills": 224,
+      "deaths": 0,
+      "favorite_weapon": "HK G28",
+      "favorite_weapon_kills": 107,
+      "first_seen": "2026-11-03T21:20:01.409",
+      "ids": [
+        "szjdEwQPtH8m20AGJOpOoCJ_TUh5quFZfwCQcgVi8lE="
+      ],
+      "last_seen": "2026-12-09T03:09:48.099",
+      "longest_ai_kill_m": 932,
+      "longest_ai_kill_weapon": "VS-89",
+      "market_income": 1395088,
+      "market_sales": 798,
+      "name": "JENDA",
+      "vehicle_driver_entries": 76,
+      "vehicle_passenger_entries": 42,
+      "vehicle_trip_straightline_m": 187936.7,
+      "vehicle_trips": 72,
+      "weapons": {
+        "AKML": 3,
+        "CR-527": 14,
+        "CheyTac Intervention M200": 12,
+        "DMR": 3,
+        "HK G28": 107,
+        "M70 Tundra": 40,
+        "Remington MSR": 4,
+        "SG5-K": 1,
+        "VS-89": 40
+      },
+      "weapon_master_kills": 107,
+      "is_admin": false,
+      "aris_score": 60,
+      "aris_score_breakdown": {
+        "longest_shot": 60
+      }
+    },
+    {
       "ai_kills": 221,
       "deaths": 4,
       "favorite_weapon": "VS-89",
@@ -1134,43 +1171,6 @@
         "longest_shot": 10,
         "road_warrior": 20,
         "salesman": 50
-      }
-    },
-    {
-      "ai_kills": 220,
-      "deaths": 0,
-      "favorite_weapon": "HK G28",
-      "favorite_weapon_kills": 103,
-      "first_seen": "2026-11-03T21:20:01.409",
-      "ids": [
-        "szjdEwQPtH8m20AGJOpOoCJ_TUh5quFZfwCQcgVi8lE="
-      ],
-      "last_seen": "2026-12-09T02:37:45.481",
-      "longest_ai_kill_m": 932,
-      "longest_ai_kill_weapon": "VS-89",
-      "market_income": 1395088,
-      "market_sales": 798,
-      "name": "JENDA",
-      "vehicle_driver_entries": 76,
-      "vehicle_passenger_entries": 42,
-      "vehicle_trip_straightline_m": 187936.7,
-      "vehicle_trips": 72,
-      "weapons": {
-        "AKML": 3,
-        "CR-527": 14,
-        "CheyTac Intervention M200": 12,
-        "DMR": 3,
-        "HK G28": 103,
-        "M70 Tundra": 40,
-        "Remington MSR": 4,
-        "SG5-K": 1,
-        "VS-89": 40
-      },
-      "weapon_master_kills": 103,
-      "is_admin": false,
-      "aris_score": 60,
-      "aris_score_breakdown": {
-        "longest_shot": 60
       }
     },
     {
@@ -1811,6 +1811,39 @@
     },
     {
       "ai_kills": 113,
+      "deaths": 1,
+      "favorite_weapon": "LMT M900 DMR",
+      "favorite_weapon_kills": 58,
+      "first_seen": "2026-11-04T02:31:58.474",
+      "ids": [
+        "FFfE2W3EHAdMww7Tu0xny3PQovWAZ9L7DUYQrx-XgkQ="
+      ],
+      "last_seen": "2026-12-09T03:25:13.893",
+      "longest_ai_kill_m": 663,
+      "longest_ai_kill_weapon": "LMT M900 DMR",
+      "market_income": 470148,
+      "market_sales": 447,
+      "name": "Festr",
+      "vehicle_driver_entries": 175,
+      "vehicle_passenger_entries": 0,
+      "vehicle_trip_straightline_m": 208591.1,
+      "vehicle_trips": 172,
+      "weapons": {
+        "AKMS": 9,
+        "Blaze": 1,
+        "CR-527": 5,
+        "L15 Defense TAN": 22,
+        "LMT M900 DMR": 58,
+        "SK 59/66": 12,
+        "VSD": 6
+      },
+      "weapon_master_kills": 58,
+      "is_admin": false,
+      "aris_score": 0,
+      "aris_score_breakdown": {}
+    },
+    {
+      "ai_kills": 113,
       "deaths": 2,
       "favorite_weapon": "Desert Tech MDRX",
       "favorite_weapon_kills": 69,
@@ -1840,39 +1873,6 @@
         "Repeater Carbine": 4
       },
       "weapon_master_kills": 69,
-      "is_admin": false,
-      "aris_score": 0,
-      "aris_score_breakdown": {}
-    },
-    {
-      "ai_kills": 112,
-      "deaths": 1,
-      "favorite_weapon": "LMT M900 DMR",
-      "favorite_weapon_kills": 57,
-      "first_seen": "2026-11-04T02:31:58.474",
-      "ids": [
-        "FFfE2W3EHAdMww7Tu0xny3PQovWAZ9L7DUYQrx-XgkQ="
-      ],
-      "last_seen": "2026-12-09T02:54:51.124",
-      "longest_ai_kill_m": 663,
-      "longest_ai_kill_weapon": "LMT M900 DMR",
-      "market_income": 463715,
-      "market_sales": 441,
-      "name": "Festr",
-      "vehicle_driver_entries": 170,
-      "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 206371.2,
-      "vehicle_trips": 168,
-      "weapons": {
-        "AKMS": 9,
-        "Blaze": 1,
-        "CR-527": 5,
-        "L15 Defense TAN": 22,
-        "LMT M900 DMR": 57,
-        "SK 59/66": 12,
-        "VSD": 6
-      },
-      "weapon_master_kills": 57,
       "is_admin": false,
       "aris_score": 0,
       "aris_score_breakdown": {}
@@ -2878,14 +2878,14 @@
       "ids": [
         "av0DwFZ9We1mHHBITehwsphBbcd1GCc7Cp4n5dSUEcM="
       ],
-      "last_seen": "2026-12-09T01:46:32.776",
+      "last_seen": "2026-12-09T03:08:11.446",
       "longest_ai_kill_m": 842,
       "longest_ai_kill_weapon": "M70 Tundra",
       "market_income": 9278,
       "market_sales": 19,
       "name": "Berezino_Master",
       "vehicle_driver_entries": 0,
-      "vehicle_passenger_entries": 8,
+      "vehicle_passenger_entries": 9,
       "vehicle_trip_straightline_m": 0.0,
       "vehicle_trips": 0,
       "weapons": {
@@ -2945,16 +2945,16 @@
       "ids": [
         "15wEMAm1pqCt_0woYmECLM_KC1i1R5bd0kw_aNSfSLU="
       ],
-      "last_seen": "2026-12-09T02:02:05.722",
+      "last_seen": "2026-12-09T03:09:16.740",
       "longest_ai_kill_m": 368,
       "longest_ai_kill_weapon": "MK 14 Enhanced Battle Rifle",
-      "market_income": 514162,
-      "market_sales": 500,
+      "market_income": 516574,
+      "market_sales": 504,
       "name": "WoCasCZ",
-      "vehicle_driver_entries": 228,
+      "vehicle_driver_entries": 229,
       "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 404232.1,
-      "vehicle_trips": 228,
+      "vehicle_trip_straightline_m": 405778.2,
+      "vehicle_trips": 229,
       "weapons": {
         "CR-527": 13,
         "Daniel Defense MK18 CQBR": 13,
@@ -7294,15 +7294,15 @@
       }
     },
     {
-      "ai_kills": 220,
+      "ai_kills": 224,
       "deaths": 0,
       "favorite_weapon": "HK G28",
-      "favorite_weapon_kills": 103,
+      "favorite_weapon_kills": 107,
       "first_seen": "2026-11-03T21:20:01.409",
       "ids": [
         "szjdEwQPtH8m20AGJOpOoCJ_TUh5quFZfwCQcgVi8lE="
       ],
-      "last_seen": "2026-12-09T02:37:45.481",
+      "last_seen": "2026-12-09T03:09:48.099",
       "longest_ai_kill_m": 932,
       "longest_ai_kill_weapon": "VS-89",
       "market_income": 1395088,
@@ -7317,13 +7317,13 @@
         "CR-527": 14,
         "CheyTac Intervention M200": 12,
         "DMR": 3,
-        "HK G28": 103,
+        "HK G28": 107,
         "M70 Tundra": 40,
         "Remington MSR": 4,
         "SG5-K": 1,
         "VS-89": 40
       },
-      "weapon_master_kills": 103,
+      "weapon_master_kills": 107,
       "is_admin": false,
       "aris_score": 60,
       "aris_score_breakdown": {
@@ -7470,14 +7470,14 @@
       "ids": [
         "av0DwFZ9We1mHHBITehwsphBbcd1GCc7Cp4n5dSUEcM="
       ],
-      "last_seen": "2026-12-09T01:46:32.776",
+      "last_seen": "2026-12-09T03:08:11.446",
       "longest_ai_kill_m": 842,
       "longest_ai_kill_weapon": "M70 Tundra",
       "market_income": 9278,
       "market_sales": 19,
       "name": "Berezino_Master",
       "vehicle_driver_entries": 0,
-      "vehicle_passenger_entries": 8,
+      "vehicle_passenger_entries": 9,
       "vehicle_trip_straightline_m": 0.0,
       "vehicle_trips": 0,
       "weapons": {
@@ -7588,16 +7588,16 @@
       "ids": [
         "D30THmNziltET7_qC95mkj5NyKYPGjASw4l8d1ClbN8="
       ],
-      "last_seen": "2026-12-09T02:25:46.743",
+      "last_seen": "2026-12-09T03:08:22.978",
       "longest_ai_kill_m": 808,
       "longest_ai_kill_weapon": "B&T APR338",
       "market_income": 7430052,
       "market_sales": 3353,
       "name": "siedma",
-      "vehicle_driver_entries": 491,
+      "vehicle_driver_entries": 493,
       "vehicle_passenger_entries": 195,
-      "vehicle_trip_straightline_m": 1025700.1,
-      "vehicle_trips": 486,
+      "vehicle_trip_straightline_m": 1027776.7,
+      "vehicle_trips": 488,
       "weapons": {
         "B&T APR338": 145,
         "COLT M4A1 CUSTOM TAN": 4,
@@ -8250,34 +8250,34 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 112,
+      "ai_kills": 113,
       "deaths": 1,
       "favorite_weapon": "LMT M900 DMR",
-      "favorite_weapon_kills": 57,
+      "favorite_weapon_kills": 58,
       "first_seen": "2026-11-04T02:31:58.474",
       "ids": [
         "FFfE2W3EHAdMww7Tu0xny3PQovWAZ9L7DUYQrx-XgkQ="
       ],
-      "last_seen": "2026-12-09T02:54:51.124",
+      "last_seen": "2026-12-09T03:25:13.893",
       "longest_ai_kill_m": 663,
       "longest_ai_kill_weapon": "LMT M900 DMR",
-      "market_income": 463715,
-      "market_sales": 441,
+      "market_income": 470148,
+      "market_sales": 447,
       "name": "Festr",
-      "vehicle_driver_entries": 170,
+      "vehicle_driver_entries": 175,
       "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 206371.2,
-      "vehicle_trips": 168,
+      "vehicle_trip_straightline_m": 208591.1,
+      "vehicle_trips": 172,
       "weapons": {
         "AKMS": 9,
         "Blaze": 1,
         "CR-527": 5,
         "L15 Defense TAN": 22,
-        "LMT M900 DMR": 57,
+        "LMT M900 DMR": 58,
         "SK 59/66": 12,
         "VSD": 6
       },
-      "weapon_master_kills": 57,
+      "weapon_master_kills": 58,
       "is_admin": false,
       "aris_score": 0,
       "aris_score_breakdown": {}
@@ -10261,16 +10261,16 @@
       "ids": [
         "15wEMAm1pqCt_0woYmECLM_KC1i1R5bd0kw_aNSfSLU="
       ],
-      "last_seen": "2026-12-09T02:02:05.722",
+      "last_seen": "2026-12-09T03:09:16.740",
       "longest_ai_kill_m": 368,
       "longest_ai_kill_weapon": "MK 14 Enhanced Battle Rifle",
-      "market_income": 514162,
-      "market_sales": 500,
+      "market_income": 516574,
+      "market_sales": 504,
       "name": "WoCasCZ",
-      "vehicle_driver_entries": 228,
+      "vehicle_driver_entries": 229,
       "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 404232.1,
-      "vehicle_trips": 228,
+      "vehicle_trip_straightline_m": 405778.2,
+      "vehicle_trips": 229,
       "weapons": {
         "CR-527": 13,
         "Daniel Defense MK18 CQBR": 13,
@@ -19043,16 +19043,16 @@
       "ids": [
         "15wEMAm1pqCt_0woYmECLM_KC1i1R5bd0kw_aNSfSLU="
       ],
-      "last_seen": "2026-12-09T02:02:05.722",
+      "last_seen": "2026-12-09T03:09:16.740",
       "longest_ai_kill_m": 368,
       "longest_ai_kill_weapon": "MK 14 Enhanced Battle Rifle",
-      "market_income": 514162,
-      "market_sales": 500,
+      "market_income": 516574,
+      "market_sales": 504,
       "name": "WoCasCZ",
-      "vehicle_driver_entries": 228,
+      "vehicle_driver_entries": 229,
       "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 404232.1,
-      "vehicle_trips": 228,
+      "vehicle_trip_straightline_m": 405778.2,
+      "vehicle_trips": 229,
       "weapons": {
         "CR-527": 13,
         "Daniel Defense MK18 CQBR": 13,
@@ -19371,14 +19371,14 @@
       "ids": [
         "av0DwFZ9We1mHHBITehwsphBbcd1GCc7Cp4n5dSUEcM="
       ],
-      "last_seen": "2026-12-09T01:46:32.776",
+      "last_seen": "2026-12-09T03:08:11.446",
       "longest_ai_kill_m": 842,
       "longest_ai_kill_weapon": "M70 Tundra",
       "market_income": 9278,
       "market_sales": 19,
       "name": "Berezino_Master",
       "vehicle_driver_entries": 0,
-      "vehicle_passenger_entries": 8,
+      "vehicle_passenger_entries": 9,
       "vehicle_trip_straightline_m": 0.0,
       "vehicle_trips": 0,
       "weapons": {
@@ -20058,34 +20058,34 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 112,
+      "ai_kills": 113,
       "deaths": 1,
       "favorite_weapon": "LMT M900 DMR",
-      "favorite_weapon_kills": 57,
+      "favorite_weapon_kills": 58,
       "first_seen": "2026-11-04T02:31:58.474",
       "ids": [
         "FFfE2W3EHAdMww7Tu0xny3PQovWAZ9L7DUYQrx-XgkQ="
       ],
-      "last_seen": "2026-12-09T02:54:51.124",
+      "last_seen": "2026-12-09T03:25:13.893",
       "longest_ai_kill_m": 663,
       "longest_ai_kill_weapon": "LMT M900 DMR",
-      "market_income": 463715,
-      "market_sales": 441,
+      "market_income": 470148,
+      "market_sales": 447,
       "name": "Festr",
-      "vehicle_driver_entries": 170,
+      "vehicle_driver_entries": 175,
       "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 206371.2,
-      "vehicle_trips": 168,
+      "vehicle_trip_straightline_m": 208591.1,
+      "vehicle_trips": 172,
       "weapons": {
         "AKMS": 9,
         "Blaze": 1,
         "CR-527": 5,
         "L15 Defense TAN": 22,
-        "LMT M900 DMR": 57,
+        "LMT M900 DMR": 58,
         "SK 59/66": 12,
         "VSD": 6
       },
-      "weapon_master_kills": 57,
+      "weapon_master_kills": 58,
       "is_admin": false,
       "aris_score": 0,
       "aris_score_breakdown": {}
@@ -22110,16 +22110,16 @@
       "ids": [
         "D30THmNziltET7_qC95mkj5NyKYPGjASw4l8d1ClbN8="
       ],
-      "last_seen": "2026-12-09T02:25:46.743",
+      "last_seen": "2026-12-09T03:08:22.978",
       "longest_ai_kill_m": 808,
       "longest_ai_kill_weapon": "B&T APR338",
       "market_income": 7430052,
       "market_sales": 3353,
       "name": "siedma",
-      "vehicle_driver_entries": 491,
+      "vehicle_driver_entries": 493,
       "vehicle_passenger_entries": 195,
-      "vehicle_trip_straightline_m": 1025700.1,
-      "vehicle_trips": 486,
+      "vehicle_trip_straightline_m": 1027776.7,
+      "vehicle_trips": 488,
       "weapons": {
         "B&T APR338": 145,
         "COLT M4A1 CUSTOM TAN": 4,
@@ -23310,16 +23310,16 @@
       "ids": [
         "D30THmNziltET7_qC95mkj5NyKYPGjASw4l8d1ClbN8="
       ],
-      "last_seen": "2026-12-09T02:25:46.743",
+      "last_seen": "2026-12-09T03:08:22.978",
       "longest_ai_kill_m": 808,
       "longest_ai_kill_weapon": "B&T APR338",
       "market_income": 7430052,
       "market_sales": 3353,
       "name": "siedma",
-      "vehicle_driver_entries": 491,
+      "vehicle_driver_entries": 493,
       "vehicle_passenger_entries": 195,
-      "vehicle_trip_straightline_m": 1025700.1,
-      "vehicle_trips": 486,
+      "vehicle_trip_straightline_m": 1027776.7,
+      "vehicle_trips": 488,
       "weapons": {
         "B&T APR338": 145,
         "COLT M4A1 CUSTOM TAN": 4,
@@ -24217,15 +24217,15 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 220,
+      "ai_kills": 224,
       "deaths": 0,
       "favorite_weapon": "HK G28",
-      "favorite_weapon_kills": 103,
+      "favorite_weapon_kills": 107,
       "first_seen": "2026-11-03T21:20:01.409",
       "ids": [
         "szjdEwQPtH8m20AGJOpOoCJ_TUh5quFZfwCQcgVi8lE="
       ],
-      "last_seen": "2026-12-09T02:37:45.481",
+      "last_seen": "2026-12-09T03:09:48.099",
       "longest_ai_kill_m": 932,
       "longest_ai_kill_weapon": "VS-89",
       "market_income": 1395088,
@@ -24240,13 +24240,13 @@
         "CR-527": 14,
         "CheyTac Intervention M200": 12,
         "DMR": 3,
-        "HK G28": 103,
+        "HK G28": 107,
         "M70 Tundra": 40,
         "Remington MSR": 4,
         "SG5-K": 1,
         "VS-89": 40
       },
-      "weapon_master_kills": 103,
+      "weapon_master_kills": 107,
       "is_admin": false,
       "aris_score": 60,
       "aris_score_breakdown": {
@@ -24890,16 +24890,16 @@
       "ids": [
         "15wEMAm1pqCt_0woYmECLM_KC1i1R5bd0kw_aNSfSLU="
       ],
-      "last_seen": "2026-12-09T02:02:05.722",
+      "last_seen": "2026-12-09T03:09:16.740",
       "longest_ai_kill_m": 368,
       "longest_ai_kill_weapon": "MK 14 Enhanced Battle Rifle",
-      "market_income": 514162,
-      "market_sales": 500,
+      "market_income": 516574,
+      "market_sales": 504,
       "name": "WoCasCZ",
-      "vehicle_driver_entries": 228,
+      "vehicle_driver_entries": 229,
       "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 404232.1,
-      "vehicle_trips": 228,
+      "vehicle_trip_straightline_m": 405778.2,
+      "vehicle_trips": 229,
       "weapons": {
         "CR-527": 13,
         "Daniel Defense MK18 CQBR": 13,
@@ -24952,34 +24952,34 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 112,
+      "ai_kills": 113,
       "deaths": 1,
       "favorite_weapon": "LMT M900 DMR",
-      "favorite_weapon_kills": 57,
+      "favorite_weapon_kills": 58,
       "first_seen": "2026-11-04T02:31:58.474",
       "ids": [
         "FFfE2W3EHAdMww7Tu0xny3PQovWAZ9L7DUYQrx-XgkQ="
       ],
-      "last_seen": "2026-12-09T02:54:51.124",
+      "last_seen": "2026-12-09T03:25:13.893",
       "longest_ai_kill_m": 663,
       "longest_ai_kill_weapon": "LMT M900 DMR",
-      "market_income": 463715,
-      "market_sales": 441,
+      "market_income": 470148,
+      "market_sales": 447,
       "name": "Festr",
-      "vehicle_driver_entries": 170,
+      "vehicle_driver_entries": 175,
       "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 206371.2,
-      "vehicle_trips": 168,
+      "vehicle_trip_straightline_m": 208591.1,
+      "vehicle_trips": 172,
       "weapons": {
         "AKMS": 9,
         "Blaze": 1,
         "CR-527": 5,
         "L15 Defense TAN": 22,
-        "LMT M900 DMR": 57,
+        "LMT M900 DMR": 58,
         "SK 59/66": 12,
         "VSD": 6
       },
-      "weapon_master_kills": 57,
+      "weapon_master_kills": 58,
       "is_admin": false,
       "aris_score": 0,
       "aris_score_breakdown": {}
@@ -27040,14 +27040,14 @@
       "ids": [
         "av0DwFZ9We1mHHBITehwsphBbcd1GCc7Cp4n5dSUEcM="
       ],
-      "last_seen": "2026-12-09T01:46:32.776",
+      "last_seen": "2026-12-09T03:08:11.446",
       "longest_ai_kill_m": 842,
       "longest_ai_kill_weapon": "M70 Tundra",
       "market_income": 9278,
       "market_sales": 19,
       "name": "Berezino_Master",
       "vehicle_driver_entries": 0,
-      "vehicle_passenger_entries": 8,
+      "vehicle_passenger_entries": 9,
       "vehicle_trip_straightline_m": 0.0,
       "vehicle_trips": 0,
       "weapons": {
@@ -27800,16 +27800,16 @@
       "ids": [
         "D30THmNziltET7_qC95mkj5NyKYPGjASw4l8d1ClbN8="
       ],
-      "last_seen": "2026-12-09T02:25:46.743",
+      "last_seen": "2026-12-09T03:08:22.978",
       "longest_ai_kill_m": 808,
       "longest_ai_kill_weapon": "B&T APR338",
       "market_income": 7430052,
       "market_sales": 3353,
       "name": "siedma",
-      "vehicle_driver_entries": 491,
+      "vehicle_driver_entries": 493,
       "vehicle_passenger_entries": 195,
-      "vehicle_trip_straightline_m": 1025700.1,
-      "vehicle_trips": 486,
+      "vehicle_trip_straightline_m": 1027776.7,
+      "vehicle_trips": 488,
       "weapons": {
         "B&T APR338": 145,
         "COLT M4A1 CUSTOM TAN": 4,
@@ -28542,16 +28542,16 @@
       "ids": [
         "15wEMAm1pqCt_0woYmECLM_KC1i1R5bd0kw_aNSfSLU="
       ],
-      "last_seen": "2026-12-09T02:02:05.722",
+      "last_seen": "2026-12-09T03:09:16.740",
       "longest_ai_kill_m": 368,
       "longest_ai_kill_weapon": "MK 14 Enhanced Battle Rifle",
-      "market_income": 514162,
-      "market_sales": 500,
+      "market_income": 516574,
+      "market_sales": 504,
       "name": "WoCasCZ",
-      "vehicle_driver_entries": 228,
+      "vehicle_driver_entries": 229,
       "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 404232.1,
-      "vehicle_trips": 228,
+      "vehicle_trip_straightline_m": 405778.2,
+      "vehicle_trips": 229,
       "weapons": {
         "CR-527": 13,
         "Daniel Defense MK18 CQBR": 13,
@@ -29114,34 +29114,34 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 112,
+      "ai_kills": 113,
       "deaths": 1,
       "favorite_weapon": "LMT M900 DMR",
-      "favorite_weapon_kills": 57,
+      "favorite_weapon_kills": 58,
       "first_seen": "2026-11-04T02:31:58.474",
       "ids": [
         "FFfE2W3EHAdMww7Tu0xny3PQovWAZ9L7DUYQrx-XgkQ="
       ],
-      "last_seen": "2026-12-09T02:54:51.124",
+      "last_seen": "2026-12-09T03:25:13.893",
       "longest_ai_kill_m": 663,
       "longest_ai_kill_weapon": "LMT M900 DMR",
-      "market_income": 463715,
-      "market_sales": 441,
+      "market_income": 470148,
+      "market_sales": 447,
       "name": "Festr",
-      "vehicle_driver_entries": 170,
+      "vehicle_driver_entries": 175,
       "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 206371.2,
-      "vehicle_trips": 168,
+      "vehicle_trip_straightline_m": 208591.1,
+      "vehicle_trips": 172,
       "weapons": {
         "AKMS": 9,
         "Blaze": 1,
         "CR-527": 5,
         "L15 Defense TAN": 22,
-        "LMT M900 DMR": 57,
+        "LMT M900 DMR": 58,
         "SK 59/66": 12,
         "VSD": 6
       },
-      "weapon_master_kills": 57,
+      "weapon_master_kills": 58,
       "is_admin": false,
       "aris_score": 0,
       "aris_score_breakdown": {}
@@ -29261,15 +29261,15 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 220,
+      "ai_kills": 224,
       "deaths": 0,
       "favorite_weapon": "HK G28",
-      "favorite_weapon_kills": 103,
+      "favorite_weapon_kills": 107,
       "first_seen": "2026-11-03T21:20:01.409",
       "ids": [
         "szjdEwQPtH8m20AGJOpOoCJ_TUh5quFZfwCQcgVi8lE="
       ],
-      "last_seen": "2026-12-09T02:37:45.481",
+      "last_seen": "2026-12-09T03:09:48.099",
       "longest_ai_kill_m": 932,
       "longest_ai_kill_weapon": "VS-89",
       "market_income": 1395088,
@@ -29284,13 +29284,13 @@
         "CR-527": 14,
         "CheyTac Intervention M200": 12,
         "DMR": 3,
-        "HK G28": 103,
+        "HK G28": 107,
         "M70 Tundra": 40,
         "Remington MSR": 4,
         "SG5-K": 1,
         "VS-89": 40
       },
-      "weapon_master_kills": 103,
+      "weapon_master_kills": 107,
       "is_admin": false,
       "aris_score": 60,
       "aris_score_breakdown": {
@@ -32266,16 +32266,16 @@
       "ids": [
         "D30THmNziltET7_qC95mkj5NyKYPGjASw4l8d1ClbN8="
       ],
-      "last_seen": "2026-12-09T02:25:46.743",
+      "last_seen": "2026-12-09T03:08:22.978",
       "longest_ai_kill_m": 808,
       "longest_ai_kill_weapon": "B&T APR338",
       "market_income": 7430052,
       "market_sales": 3353,
       "name": "siedma",
-      "vehicle_driver_entries": 491,
+      "vehicle_driver_entries": 493,
       "vehicle_passenger_entries": 195,
-      "vehicle_trip_straightline_m": 1025700.1,
-      "vehicle_trips": 486,
+      "vehicle_trip_straightline_m": 1027776.7,
+      "vehicle_trips": 488,
       "weapons": {
         "B&T APR338": 145,
         "COLT M4A1 CUSTOM TAN": 4,
@@ -32425,6 +32425,43 @@
       "aris_score_breakdown": {}
     },
     {
+      "ai_kills": 224,
+      "deaths": 0,
+      "favorite_weapon": "HK G28",
+      "favorite_weapon_kills": 107,
+      "first_seen": "2026-11-03T21:20:01.409",
+      "ids": [
+        "szjdEwQPtH8m20AGJOpOoCJ_TUh5quFZfwCQcgVi8lE="
+      ],
+      "last_seen": "2026-12-09T03:09:48.099",
+      "longest_ai_kill_m": 932,
+      "longest_ai_kill_weapon": "VS-89",
+      "market_income": 1395088,
+      "market_sales": 798,
+      "name": "JENDA",
+      "vehicle_driver_entries": 76,
+      "vehicle_passenger_entries": 42,
+      "vehicle_trip_straightline_m": 187936.7,
+      "vehicle_trips": 72,
+      "weapons": {
+        "AKML": 3,
+        "CR-527": 14,
+        "CheyTac Intervention M200": 12,
+        "DMR": 3,
+        "HK G28": 107,
+        "M70 Tundra": 40,
+        "Remington MSR": 4,
+        "SG5-K": 1,
+        "VS-89": 40
+      },
+      "weapon_master_kills": 107,
+      "is_admin": false,
+      "aris_score": 60,
+      "aris_score_breakdown": {
+        "longest_shot": 60
+      }
+    },
+    {
       "ai_kills": 174,
       "deaths": 0,
       "favorite_weapon": "DMR",
@@ -32457,43 +32494,6 @@
       "aris_score": 80,
       "aris_score_breakdown": {
         "longest_shot": 80
-      }
-    },
-    {
-      "ai_kills": 220,
-      "deaths": 0,
-      "favorite_weapon": "HK G28",
-      "favorite_weapon_kills": 103,
-      "first_seen": "2026-11-03T21:20:01.409",
-      "ids": [
-        "szjdEwQPtH8m20AGJOpOoCJ_TUh5quFZfwCQcgVi8lE="
-      ],
-      "last_seen": "2026-12-09T02:37:45.481",
-      "longest_ai_kill_m": 932,
-      "longest_ai_kill_weapon": "VS-89",
-      "market_income": 1395088,
-      "market_sales": 798,
-      "name": "JENDA",
-      "vehicle_driver_entries": 76,
-      "vehicle_passenger_entries": 42,
-      "vehicle_trip_straightline_m": 187936.7,
-      "vehicle_trips": 72,
-      "weapons": {
-        "AKML": 3,
-        "CR-527": 14,
-        "CheyTac Intervention M200": 12,
-        "DMR": 3,
-        "HK G28": 103,
-        "M70 Tundra": 40,
-        "Remington MSR": 4,
-        "SG5-K": 1,
-        "VS-89": 40
-      },
-      "weapon_master_kills": 103,
-      "is_admin": false,
-      "aris_score": 60,
-      "aris_score_breakdown": {
-        "longest_shot": 60
       }
     },
     {
@@ -32887,34 +32887,34 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 112,
+      "ai_kills": 113,
       "deaths": 1,
       "favorite_weapon": "LMT M900 DMR",
-      "favorite_weapon_kills": 57,
+      "favorite_weapon_kills": 58,
       "first_seen": "2026-11-04T02:31:58.474",
       "ids": [
         "FFfE2W3EHAdMww7Tu0xny3PQovWAZ9L7DUYQrx-XgkQ="
       ],
-      "last_seen": "2026-12-09T02:54:51.124",
+      "last_seen": "2026-12-09T03:25:13.893",
       "longest_ai_kill_m": 663,
       "longest_ai_kill_weapon": "LMT M900 DMR",
-      "market_income": 463715,
-      "market_sales": 441,
+      "market_income": 470148,
+      "market_sales": 447,
       "name": "Festr",
-      "vehicle_driver_entries": 170,
+      "vehicle_driver_entries": 175,
       "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 206371.2,
-      "vehicle_trips": 168,
+      "vehicle_trip_straightline_m": 208591.1,
+      "vehicle_trips": 172,
       "weapons": {
         "AKMS": 9,
         "Blaze": 1,
         "CR-527": 5,
         "L15 Defense TAN": 22,
-        "LMT M900 DMR": 57,
+        "LMT M900 DMR": 58,
         "SK 59/66": 12,
         "VSD": 6
       },
-      "weapon_master_kills": 57,
+      "weapon_master_kills": 58,
       "is_admin": false,
       "aris_score": 0,
       "aris_score_breakdown": {}
@@ -33687,14 +33687,14 @@
       "ids": [
         "av0DwFZ9We1mHHBITehwsphBbcd1GCc7Cp4n5dSUEcM="
       ],
-      "last_seen": "2026-12-09T01:46:32.776",
+      "last_seen": "2026-12-09T03:08:11.446",
       "longest_ai_kill_m": 842,
       "longest_ai_kill_weapon": "M70 Tundra",
       "market_income": 9278,
       "market_sales": 19,
       "name": "Berezino_Master",
       "vehicle_driver_entries": 0,
-      "vehicle_passenger_entries": 8,
+      "vehicle_passenger_entries": 9,
       "vehicle_trip_straightline_m": 0.0,
       "vehicle_trips": 0,
       "weapons": {
@@ -34177,16 +34177,16 @@
       "ids": [
         "15wEMAm1pqCt_0woYmECLM_KC1i1R5bd0kw_aNSfSLU="
       ],
-      "last_seen": "2026-12-09T02:02:05.722",
+      "last_seen": "2026-12-09T03:09:16.740",
       "longest_ai_kill_m": 368,
       "longest_ai_kill_weapon": "MK 14 Enhanced Battle Rifle",
-      "market_income": 514162,
-      "market_sales": 500,
+      "market_income": 516574,
+      "market_sales": 504,
       "name": "WoCasCZ",
-      "vehicle_driver_entries": 228,
+      "vehicle_driver_entries": 229,
       "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 404232.1,
-      "vehicle_trips": 228,
+      "vehicle_trip_straightline_m": 405778.2,
+      "vehicle_trips": 229,
       "weapons": {
         "CR-527": 13,
         "Daniel Defense MK18 CQBR": 13,
@@ -38533,16 +38533,16 @@
       "ids": [
         "D30THmNziltET7_qC95mkj5NyKYPGjASw4l8d1ClbN8="
       ],
-      "last_seen": "2026-12-09T02:25:46.743",
+      "last_seen": "2026-12-09T03:08:22.978",
       "longest_ai_kill_m": 808,
       "longest_ai_kill_weapon": "B&T APR338",
       "market_income": 7430052,
       "market_sales": 3353,
       "name": "siedma",
-      "vehicle_driver_entries": 491,
+      "vehicle_driver_entries": 493,
       "vehicle_passenger_entries": 195,
-      "vehicle_trip_straightline_m": 1025700.1,
-      "vehicle_trips": 486,
+      "vehicle_trip_straightline_m": 1027776.7,
+      "vehicle_trips": 488,
       "weapons": {
         "B&T APR338": 145,
         "COLT M4A1 CUSTOM TAN": 4,
@@ -39536,15 +39536,15 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 220,
+      "ai_kills": 224,
       "deaths": 0,
       "favorite_weapon": "HK G28",
-      "favorite_weapon_kills": 103,
+      "favorite_weapon_kills": 107,
       "first_seen": "2026-11-03T21:20:01.409",
       "ids": [
         "szjdEwQPtH8m20AGJOpOoCJ_TUh5quFZfwCQcgVi8lE="
       ],
-      "last_seen": "2026-12-09T02:37:45.481",
+      "last_seen": "2026-12-09T03:09:48.099",
       "longest_ai_kill_m": 932,
       "longest_ai_kill_weapon": "VS-89",
       "market_income": 1395088,
@@ -39559,13 +39559,13 @@
         "CR-527": 14,
         "CheyTac Intervention M200": 12,
         "DMR": 3,
-        "HK G28": 103,
+        "HK G28": 107,
         "M70 Tundra": 40,
         "Remington MSR": 4,
         "SG5-K": 1,
         "VS-89": 40
       },
-      "weapon_master_kills": 103,
+      "weapon_master_kills": 107,
       "is_admin": false,
       "aris_score": 60,
       "aris_score_breakdown": {
@@ -39999,16 +39999,16 @@
       "ids": [
         "15wEMAm1pqCt_0woYmECLM_KC1i1R5bd0kw_aNSfSLU="
       ],
-      "last_seen": "2026-12-09T02:02:05.722",
+      "last_seen": "2026-12-09T03:09:16.740",
       "longest_ai_kill_m": 368,
       "longest_ai_kill_weapon": "MK 14 Enhanced Battle Rifle",
-      "market_income": 514162,
-      "market_sales": 500,
+      "market_income": 516574,
+      "market_sales": 504,
       "name": "WoCasCZ",
-      "vehicle_driver_entries": 228,
+      "vehicle_driver_entries": 229,
       "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 404232.1,
-      "vehicle_trips": 228,
+      "vehicle_trip_straightline_m": 405778.2,
+      "vehicle_trips": 229,
       "weapons": {
         "CR-527": 13,
         "Daniel Defense MK18 CQBR": 13,
@@ -40101,34 +40101,34 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 112,
+      "ai_kills": 113,
       "deaths": 1,
       "favorite_weapon": "LMT M900 DMR",
-      "favorite_weapon_kills": 57,
+      "favorite_weapon_kills": 58,
       "first_seen": "2026-11-04T02:31:58.474",
       "ids": [
         "FFfE2W3EHAdMww7Tu0xny3PQovWAZ9L7DUYQrx-XgkQ="
       ],
-      "last_seen": "2026-12-09T02:54:51.124",
+      "last_seen": "2026-12-09T03:25:13.893",
       "longest_ai_kill_m": 663,
       "longest_ai_kill_weapon": "LMT M900 DMR",
-      "market_income": 463715,
-      "market_sales": 441,
+      "market_income": 470148,
+      "market_sales": 447,
       "name": "Festr",
-      "vehicle_driver_entries": 170,
+      "vehicle_driver_entries": 175,
       "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 206371.2,
-      "vehicle_trips": 168,
+      "vehicle_trip_straightline_m": 208591.1,
+      "vehicle_trips": 172,
       "weapons": {
         "AKMS": 9,
         "Blaze": 1,
         "CR-527": 5,
         "L15 Defense TAN": 22,
-        "LMT M900 DMR": 57,
+        "LMT M900 DMR": 58,
         "SK 59/66": 12,
         "VSD": 6
       },
-      "weapon_master_kills": 57,
+      "weapon_master_kills": 58,
       "is_admin": false,
       "aris_score": 0,
       "aris_score_breakdown": {}
@@ -42190,14 +42190,14 @@
       "ids": [
         "av0DwFZ9We1mHHBITehwsphBbcd1GCc7Cp4n5dSUEcM="
       ],
-      "last_seen": "2026-12-09T01:46:32.776",
+      "last_seen": "2026-12-09T03:08:11.446",
       "longest_ai_kill_m": 842,
       "longest_ai_kill_weapon": "M70 Tundra",
       "market_income": 9278,
       "market_sales": 19,
       "name": "Berezino_Master",
       "vehicle_driver_entries": 0,
-      "vehicle_passenger_entries": 8,
+      "vehicle_passenger_entries": 9,
       "vehicle_trip_straightline_m": 0.0,
       "vehicle_trips": 0,
       "weapons": {
@@ -43258,16 +43258,16 @@
       "ids": [
         "D30THmNziltET7_qC95mkj5NyKYPGjASw4l8d1ClbN8="
       ],
-      "last_seen": "2026-12-09T02:25:46.743",
+      "last_seen": "2026-12-09T03:08:22.978",
       "longest_ai_kill_m": 808,
       "longest_ai_kill_weapon": "B&T APR338",
       "market_income": 7430052,
       "market_sales": 3353,
       "name": "siedma",
-      "vehicle_driver_entries": 491,
+      "vehicle_driver_entries": 493,
       "vehicle_passenger_entries": 195,
-      "vehicle_trip_straightline_m": 1025700.1,
-      "vehicle_trips": 486,
+      "vehicle_trip_straightline_m": 1027776.7,
+      "vehicle_trips": 488,
       "weapons": {
         "B&T APR338": 145,
         "COLT M4A1 CUSTOM TAN": 4,
@@ -43927,15 +43927,15 @@
       }
     },
     {
-      "ai_kills": 220,
+      "ai_kills": 224,
       "deaths": 0,
       "favorite_weapon": "HK G28",
-      "favorite_weapon_kills": 103,
+      "favorite_weapon_kills": 107,
       "first_seen": "2026-11-03T21:20:01.409",
       "ids": [
         "szjdEwQPtH8m20AGJOpOoCJ_TUh5quFZfwCQcgVi8lE="
       ],
-      "last_seen": "2026-12-09T02:37:45.481",
+      "last_seen": "2026-12-09T03:09:48.099",
       "longest_ai_kill_m": 932,
       "longest_ai_kill_weapon": "VS-89",
       "market_income": 1395088,
@@ -43950,13 +43950,13 @@
         "CR-527": 14,
         "CheyTac Intervention M200": 12,
         "DMR": 3,
-        "HK G28": 103,
+        "HK G28": 107,
         "M70 Tundra": 40,
         "Remington MSR": 4,
         "SG5-K": 1,
         "VS-89": 40
       },
-      "weapon_master_kills": 103,
+      "weapon_master_kills": 107,
       "is_admin": false,
       "aris_score": 60,
       "aris_score_breakdown": {
@@ -44158,14 +44158,14 @@
       "ids": [
         "av0DwFZ9We1mHHBITehwsphBbcd1GCc7Cp4n5dSUEcM="
       ],
-      "last_seen": "2026-12-09T01:46:32.776",
+      "last_seen": "2026-12-09T03:08:11.446",
       "longest_ai_kill_m": 842,
       "longest_ai_kill_weapon": "M70 Tundra",
       "market_income": 9278,
       "market_sales": 19,
       "name": "Berezino_Master",
       "vehicle_driver_entries": 0,
-      "vehicle_passenger_entries": 8,
+      "vehicle_passenger_entries": 9,
       "vehicle_trip_straightline_m": 0.0,
       "vehicle_trips": 0,
       "weapons": {
