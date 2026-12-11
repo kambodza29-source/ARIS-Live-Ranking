@@ -2,7 +2,7 @@
   "season_start": "2026-11-03",
   "player_count": 413,
   "staff_count": 7,
-  "updated_at_local": "11.12.2026 02:01",
+  "updated_at_local": "11.12.2026 02:31",
   "staff": [
     {
       "ai_kills": 14,
@@ -410,7 +410,7 @@
       }
     },
     {
-      "ai_kills": 568,
+      "ai_kills": 570,
       "deaths": 1,
       "favorite_weapon": "B&T APR338",
       "favorite_weapon_kills": 175,
@@ -418,7 +418,7 @@
       "ids": [
         "D30THmNziltET7_qC95mkj5NyKYPGjASw4l8d1ClbN8="
       ],
-      "last_seen": "2026-12-11T01:54:44.765",
+      "last_seen": "2026-12-11T02:02:24.680",
       "longest_ai_kill_m": 808,
       "longest_ai_kill_weapon": "B&T APR338",
       "market_income": 7594284,
@@ -430,7 +430,7 @@
       "vehicle_trips": 575,
       "weapons": {
         "B&T APR338": 175,
-        "COLT M4A1 CUSTOM TAN": 6,
+        "COLT M4A1 CUSTOM TAN": 8,
         "CR-527": 1,
         "Cobalt Kinetics 27 Expert": 17,
         "Daniel Defense MK18 CQBR": 3,
@@ -618,6 +618,7 @@
       "vehicle_trip_straightline_m": 586085.0,
       "vehicle_trips": 308,
       "weapons": {
+        "B&T APR338": 2,
         "Barrett Model 98B": 40,
         "CR-527": 35,
         "DMR": 1,
@@ -625,8 +626,7 @@
         "M110 SASS TAN": 38,
         "M16A4E": 18,
         "M4A1 CARBINE CQR": 9,
-        "M70 Tundra": 6,
-        "B&T APR338": 2
+        "M70 Tundra": 6
       },
       "weapon_master_kills": 275,
       "is_admin": false,
@@ -1346,16 +1346,16 @@
       "ids": [
         "-qVVmVrE6fmdKVoCd1rGwLFBdMkguNYcHRWKvcipyVE="
       ],
-      "last_seen": "2026-12-11T01:59:46.505",
+      "last_seen": "2026-12-11T02:14:41.913",
       "longest_ai_kill_m": 390,
       "longest_ai_kill_weapon": "DVL-10 M1 Saboteur",
-      "market_income": 817964,
-      "market_sales": 509,
+      "market_income": 865682,
+      "market_sales": 546,
       "name": "Lister",
-      "vehicle_driver_entries": 171,
+      "vehicle_driver_entries": 172,
       "vehicle_passenger_entries": 1,
-      "vehicle_trip_straightline_m": 140800.2,
-      "vehicle_trips": 90,
+      "vehicle_trip_straightline_m": 145125.6,
+      "vehicle_trips": 91,
       "weapons": {
         "AAC Honey Badger": 5,
         "AUR AX": 3,
@@ -1620,7 +1620,7 @@
       }
     },
     {
-      "ai_kills": 157,
+      "ai_kills": 159,
       "deaths": 1,
       "favorite_weapon": "DMR",
       "favorite_weapon_kills": 80,
@@ -1628,30 +1628,31 @@
       "ids": [
         "eRJy-IpSoVlpv1_lDjM5wcgyzP5tFGGfTbnD9MEaT4E="
       ],
-      "last_seen": "2026-12-11T01:52:24.443",
+      "last_seen": "2026-12-11T02:22:52.418",
       "longest_ai_kill_m": 436,
       "longest_ai_kill_weapon": "DMR",
       "market_income": 336164,
       "market_sales": 398,
       "name": "Hanka",
-      "vehicle_driver_entries": 191,
+      "vehicle_driver_entries": 196,
       "vehicle_passenger_entries": 15,
-      "vehicle_trip_straightline_m": 247521.0,
-      "vehicle_trips": 137,
+      "vehicle_trip_straightline_m": 249209.4,
+      "vehicle_trips": 140,
       "weapons": {
         "BK-18": 1,
         "Bizon": 3,
         "CR-527": 22,
         "Crossbow": 1,
         "DMR": 80,
-        "FN SCAR-H MK17 MOD O TAN": 12,
+        "FN SCAR-H MK17 MOD O TAN": 13,
         "HK416 TAN": 1,
         "M70 Tundra": 11,
         "Mosin 91/30": 14,
         "Pioneer": 7,
         "RAK-37": 1,
         "SG5-K": 3,
-        "USG-45": 1
+        "USG-45": 1,
+        "SIG SAUER MCX RAPTOR": 1
       },
       "weapon_master_kills": 80,
       "is_admin": false,
@@ -2510,6 +2511,41 @@
       "aris_score_breakdown": {}
     },
     {
+      "ai_kills": 72,
+      "deaths": 0,
+      "favorite_weapon": "M70 Tundra",
+      "favorite_weapon_kills": 23,
+      "first_seen": "2026-11-08T04:58:27.295",
+      "ids": [
+        "5hEVksxs0jFOPbULJLojg5vSCnKVj0RpRKtDbl5qL6c="
+      ],
+      "last_seen": "2026-12-11T02:30:13.534",
+      "longest_ai_kill_m": 498,
+      "longest_ai_kill_weapon": "Blaze",
+      "market_income": 718433,
+      "market_sales": 852,
+      "name": "El Gattito",
+      "vehicle_driver_entries": 116,
+      "vehicle_passenger_entries": 1,
+      "vehicle_trip_straightline_m": 186767.5,
+      "vehicle_trips": 94,
+      "weapons": {
+        "BK-18": 2,
+        "Blaze": 18,
+        "CR-527": 15,
+        "HK416": 3,
+        "HK433 TAN": 5,
+        "Lee Enfield": 4,
+        "M70 Tundra": 23,
+        "Repeater Carbine": 1,
+        "Revolver": 1
+      },
+      "weapon_master_kills": 23,
+      "is_admin": false,
+      "aris_score": 0,
+      "aris_score_breakdown": {}
+    },
+    {
       "ai_kills": 71,
       "deaths": 0,
       "favorite_weapon": "DMR",
@@ -2676,41 +2712,6 @@
         "VSD": 3
       },
       "weapon_master_kills": 17,
-      "is_admin": false,
-      "aris_score": 0,
-      "aris_score_breakdown": {}
-    },
-    {
-      "ai_kills": 68,
-      "deaths": 0,
-      "favorite_weapon": "M70 Tundra",
-      "favorite_weapon_kills": 20,
-      "first_seen": "2026-11-08T04:58:27.295",
-      "ids": [
-        "5hEVksxs0jFOPbULJLojg5vSCnKVj0RpRKtDbl5qL6c="
-      ],
-      "last_seen": "2026-12-11T02:00:33.039",
-      "longest_ai_kill_m": 498,
-      "longest_ai_kill_weapon": "Blaze",
-      "market_income": 670123,
-      "market_sales": 812,
-      "name": "El Gattito",
-      "vehicle_driver_entries": 114,
-      "vehicle_passenger_entries": 1,
-      "vehicle_trip_straightline_m": 177225.1,
-      "vehicle_trips": 91,
-      "weapons": {
-        "BK-18": 2,
-        "Blaze": 18,
-        "CR-527": 15,
-        "HK416": 3,
-        "HK433 TAN": 4,
-        "Lee Enfield": 4,
-        "M70 Tundra": 20,
-        "Repeater Carbine": 1,
-        "Revolver": 1
-      },
-      "weapon_master_kills": 20,
       "is_admin": false,
       "aris_score": 0,
       "aris_score_breakdown": {}
@@ -4952,14 +4953,14 @@
       "ids": [
         "cbbFo5NVe-3nvjKiVWreWBfjwfUyxB84v1EwGuttC_k="
       ],
-      "last_seen": "2026-12-11T02:00:55.653",
+      "last_seen": "2026-12-11T02:26:43.125",
       "longest_ai_kill_m": 251,
       "longest_ai_kill_weapon": "SK 59/66",
       "market_income": 12335,
       "market_sales": 11,
       "name": "monkey",
       "vehicle_driver_entries": 15,
-      "vehicle_passenger_entries": 20,
+      "vehicle_passenger_entries": 22,
       "vehicle_trip_straightline_m": 10387.2,
       "vehicle_trips": 12,
       "weapons": {
@@ -5121,6 +5122,36 @@
       "aris_score_breakdown": {}
     },
     {
+      "ai_kills": 11,
+      "deaths": 6,
+      "favorite_weapon": "Pioneer",
+      "favorite_weapon_kills": 5,
+      "first_seen": "2026-11-20T21:45:12.672",
+      "ids": [
+        "u_DdGXqdUFliDGTRQGFotnnP1-8XwCZsdryELXet20c="
+      ],
+      "last_seen": "2026-12-11T02:29:21.576",
+      "longest_ai_kill_m": 48,
+      "longest_ai_kill_weapon": "Pioneer",
+      "market_income": 0,
+      "market_sales": 0,
+      "name": "PURGECZ",
+      "vehicle_driver_entries": 0,
+      "vehicle_passenger_entries": 0,
+      "vehicle_trip_straightline_m": 0.0,
+      "vehicle_trips": 0,
+      "weapons": {
+        "BK-18": 2,
+        "Crossbow": 1,
+        "Pioneer": 5,
+        "Sawed-off BK-12": 3
+      },
+      "weapon_master_kills": 5,
+      "is_admin": false,
+      "aris_score": 0,
+      "aris_score_breakdown": {}
+    },
+    {
       "ai_kills": 10,
       "deaths": 0,
       "favorite_weapon": "McMillan CS5",
@@ -5232,36 +5263,6 @@
         "DMR": 4
       },
       "weapon_master_kills": 4,
-      "is_admin": false,
-      "aris_score": 0,
-      "aris_score_breakdown": {}
-    },
-    {
-      "ai_kills": 10,
-      "deaths": 6,
-      "favorite_weapon": "Pioneer",
-      "favorite_weapon_kills": 5,
-      "first_seen": "2026-11-20T21:45:12.672",
-      "ids": [
-        "u_DdGXqdUFliDGTRQGFotnnP1-8XwCZsdryELXet20c="
-      ],
-      "last_seen": "2026-12-06T23:48:00.570",
-      "longest_ai_kill_m": 48,
-      "longest_ai_kill_weapon": "Pioneer",
-      "market_income": 0,
-      "market_sales": 0,
-      "name": "PURGECZ",
-      "vehicle_driver_entries": 0,
-      "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 0.0,
-      "vehicle_trips": 0,
-      "weapons": {
-        "BK-18": 2,
-        "Crossbow": 1,
-        "Pioneer": 5,
-        "Sawed-off BK-12": 2
-      },
-      "weapon_master_kills": 5,
       "is_admin": false,
       "aris_score": 0,
       "aris_score_breakdown": {}
@@ -7557,6 +7558,7 @@
       "vehicle_trip_straightline_m": 586085.0,
       "vehicle_trips": 308,
       "weapons": {
+        "B&T APR338": 2,
         "Barrett Model 98B": 40,
         "CR-527": 35,
         "DMR": 1,
@@ -7564,8 +7566,7 @@
         "M110 SASS TAN": 38,
         "M16A4E": 18,
         "M4A1 CARBINE CQR": 9,
-        "M70 Tundra": 6,
-        "B&T APR338": 2
+        "M70 Tundra": 6
       },
       "weapon_master_kills": 275,
       "is_admin": false,
@@ -7700,7 +7701,7 @@
       }
     },
     {
-      "ai_kills": 568,
+      "ai_kills": 570,
       "deaths": 1,
       "favorite_weapon": "B&T APR338",
       "favorite_weapon_kills": 175,
@@ -7708,7 +7709,7 @@
       "ids": [
         "D30THmNziltET7_qC95mkj5NyKYPGjASw4l8d1ClbN8="
       ],
-      "last_seen": "2026-12-11T01:54:44.765",
+      "last_seen": "2026-12-11T02:02:24.680",
       "longest_ai_kill_m": 808,
       "longest_ai_kill_weapon": "B&T APR338",
       "market_income": 7594284,
@@ -7720,7 +7721,7 @@
       "vehicle_trips": 575,
       "weapons": {
         "B&T APR338": 175,
-        "COLT M4A1 CUSTOM TAN": 6,
+        "COLT M4A1 CUSTOM TAN": 8,
         "CR-527": 1,
         "Cobalt Kinetics 27 Expert": 17,
         "Daniel Defense MK18 CQBR": 3,
@@ -9238,36 +9239,36 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 68,
+      "ai_kills": 72,
       "deaths": 0,
       "favorite_weapon": "M70 Tundra",
-      "favorite_weapon_kills": 20,
+      "favorite_weapon_kills": 23,
       "first_seen": "2026-11-08T04:58:27.295",
       "ids": [
         "5hEVksxs0jFOPbULJLojg5vSCnKVj0RpRKtDbl5qL6c="
       ],
-      "last_seen": "2026-12-11T02:00:33.039",
+      "last_seen": "2026-12-11T02:30:13.534",
       "longest_ai_kill_m": 498,
       "longest_ai_kill_weapon": "Blaze",
-      "market_income": 670123,
-      "market_sales": 812,
+      "market_income": 718433,
+      "market_sales": 852,
       "name": "El Gattito",
-      "vehicle_driver_entries": 114,
+      "vehicle_driver_entries": 116,
       "vehicle_passenger_entries": 1,
-      "vehicle_trip_straightline_m": 177225.1,
-      "vehicle_trips": 91,
+      "vehicle_trip_straightline_m": 186767.5,
+      "vehicle_trips": 94,
       "weapons": {
         "BK-18": 2,
         "Blaze": 18,
         "CR-527": 15,
         "HK416": 3,
-        "HK433 TAN": 4,
+        "HK433 TAN": 5,
         "Lee Enfield": 4,
-        "M70 Tundra": 20,
+        "M70 Tundra": 23,
         "Repeater Carbine": 1,
         "Revolver": 1
       },
-      "weapon_master_kills": 20,
+      "weapon_master_kills": 23,
       "is_admin": false,
       "aris_score": 0,
       "aris_score_breakdown": {}
@@ -9791,7 +9792,7 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 157,
+      "ai_kills": 159,
       "deaths": 1,
       "favorite_weapon": "DMR",
       "favorite_weapon_kills": 80,
@@ -9799,30 +9800,31 @@
       "ids": [
         "eRJy-IpSoVlpv1_lDjM5wcgyzP5tFGGfTbnD9MEaT4E="
       ],
-      "last_seen": "2026-12-11T01:52:24.443",
+      "last_seen": "2026-12-11T02:22:52.418",
       "longest_ai_kill_m": 436,
       "longest_ai_kill_weapon": "DMR",
       "market_income": 336164,
       "market_sales": 398,
       "name": "Hanka",
-      "vehicle_driver_entries": 191,
+      "vehicle_driver_entries": 196,
       "vehicle_passenger_entries": 15,
-      "vehicle_trip_straightline_m": 247521.0,
-      "vehicle_trips": 137,
+      "vehicle_trip_straightline_m": 249209.4,
+      "vehicle_trips": 140,
       "weapons": {
         "BK-18": 1,
         "Bizon": 3,
         "CR-527": 22,
         "Crossbow": 1,
         "DMR": 80,
-        "FN SCAR-H MK17 MOD O TAN": 12,
+        "FN SCAR-H MK17 MOD O TAN": 13,
         "HK416 TAN": 1,
         "M70 Tundra": 11,
         "Mosin 91/30": 14,
         "Pioneer": 7,
         "RAK-37": 1,
         "SG5-K": 3,
-        "USG-45": 1
+        "USG-45": 1,
+        "SIG SAUER MCX RAPTOR": 1
       },
       "weapon_master_kills": 80,
       "is_admin": false,
@@ -10189,16 +10191,16 @@
       "ids": [
         "-qVVmVrE6fmdKVoCd1rGwLFBdMkguNYcHRWKvcipyVE="
       ],
-      "last_seen": "2026-12-11T01:59:46.505",
+      "last_seen": "2026-12-11T02:14:41.913",
       "longest_ai_kill_m": 390,
       "longest_ai_kill_weapon": "DVL-10 M1 Saboteur",
-      "market_income": 817964,
-      "market_sales": 509,
+      "market_income": 865682,
+      "market_sales": 546,
       "name": "Lister",
-      "vehicle_driver_entries": 171,
+      "vehicle_driver_entries": 172,
       "vehicle_passenger_entries": 1,
-      "vehicle_trip_straightline_m": 140800.2,
-      "vehicle_trips": 90,
+      "vehicle_trip_straightline_m": 145125.6,
+      "vehicle_trips": 91,
       "weapons": {
         "AAC Honey Badger": 5,
         "AUR AX": 3,
@@ -11500,14 +11502,14 @@
       "ids": [
         "cbbFo5NVe-3nvjKiVWreWBfjwfUyxB84v1EwGuttC_k="
       ],
-      "last_seen": "2026-12-11T02:00:55.653",
+      "last_seen": "2026-12-11T02:26:43.125",
       "longest_ai_kill_m": 251,
       "longest_ai_kill_weapon": "SK 59/66",
       "market_income": 12335,
       "market_sales": 11,
       "name": "monkey",
       "vehicle_driver_entries": 15,
-      "vehicle_passenger_entries": 20,
+      "vehicle_passenger_entries": 22,
       "vehicle_trip_straightline_m": 10387.2,
       "vehicle_trips": 12,
       "weapons": {
@@ -13431,7 +13433,7 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 10,
+      "ai_kills": 11,
       "deaths": 6,
       "favorite_weapon": "Pioneer",
       "favorite_weapon_kills": 5,
@@ -13439,7 +13441,7 @@
       "ids": [
         "u_DdGXqdUFliDGTRQGFotnnP1-8XwCZsdryELXet20c="
       ],
-      "last_seen": "2026-12-06T23:48:00.570",
+      "last_seen": "2026-12-11T02:29:21.576",
       "longest_ai_kill_m": 48,
       "longest_ai_kill_weapon": "Pioneer",
       "market_income": 0,
@@ -13453,7 +13455,7 @@
         "BK-18": 2,
         "Crossbow": 1,
         "Pioneer": 5,
-        "Sawed-off BK-12": 2
+        "Sawed-off BK-12": 3
       },
       "weapon_master_kills": 5,
       "is_admin": false,
@@ -14912,16 +14914,16 @@
       "ids": [
         "-qVVmVrE6fmdKVoCd1rGwLFBdMkguNYcHRWKvcipyVE="
       ],
-      "last_seen": "2026-12-11T01:59:46.505",
+      "last_seen": "2026-12-11T02:14:41.913",
       "longest_ai_kill_m": 390,
       "longest_ai_kill_weapon": "DVL-10 M1 Saboteur",
-      "market_income": 817964,
-      "market_sales": 509,
+      "market_income": 865682,
+      "market_sales": 546,
       "name": "Lister",
-      "vehicle_driver_entries": 171,
+      "vehicle_driver_entries": 172,
       "vehicle_passenger_entries": 1,
-      "vehicle_trip_straightline_m": 140800.2,
-      "vehicle_trips": 90,
+      "vehicle_trip_straightline_m": 145125.6,
+      "vehicle_trips": 91,
       "weapons": {
         "AAC Honey Badger": 5,
         "AUR AX": 3,
@@ -15494,7 +15496,7 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 10,
+      "ai_kills": 11,
       "deaths": 6,
       "favorite_weapon": "Pioneer",
       "favorite_weapon_kills": 5,
@@ -15502,7 +15504,7 @@
       "ids": [
         "u_DdGXqdUFliDGTRQGFotnnP1-8XwCZsdryELXet20c="
       ],
-      "last_seen": "2026-12-06T23:48:00.570",
+      "last_seen": "2026-12-11T02:29:21.576",
       "longest_ai_kill_m": 48,
       "longest_ai_kill_weapon": "Pioneer",
       "market_income": 0,
@@ -15516,7 +15518,7 @@
         "BK-18": 2,
         "Crossbow": 1,
         "Pioneer": 5,
-        "Sawed-off BK-12": 2
+        "Sawed-off BK-12": 3
       },
       "weapon_master_kills": 5,
       "is_admin": false,
@@ -20793,7 +20795,7 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 157,
+      "ai_kills": 159,
       "deaths": 1,
       "favorite_weapon": "DMR",
       "favorite_weapon_kills": 80,
@@ -20801,30 +20803,31 @@
       "ids": [
         "eRJy-IpSoVlpv1_lDjM5wcgyzP5tFGGfTbnD9MEaT4E="
       ],
-      "last_seen": "2026-12-11T01:52:24.443",
+      "last_seen": "2026-12-11T02:22:52.418",
       "longest_ai_kill_m": 436,
       "longest_ai_kill_weapon": "DMR",
       "market_income": 336164,
       "market_sales": 398,
       "name": "Hanka",
-      "vehicle_driver_entries": 191,
+      "vehicle_driver_entries": 196,
       "vehicle_passenger_entries": 15,
-      "vehicle_trip_straightline_m": 247521.0,
-      "vehicle_trips": 137,
+      "vehicle_trip_straightline_m": 249209.4,
+      "vehicle_trips": 140,
       "weapons": {
         "BK-18": 1,
         "Bizon": 3,
         "CR-527": 22,
         "Crossbow": 1,
         "DMR": 80,
-        "FN SCAR-H MK17 MOD O TAN": 12,
+        "FN SCAR-H MK17 MOD O TAN": 13,
         "HK416 TAN": 1,
         "M70 Tundra": 11,
         "Mosin 91/30": 14,
         "Pioneer": 7,
         "RAK-37": 1,
         "SG5-K": 3,
-        "USG-45": 1
+        "USG-45": 1,
+        "SIG SAUER MCX RAPTOR": 1
       },
       "weapon_master_kills": 80,
       "is_admin": false,
@@ -22440,6 +22443,7 @@
       "vehicle_trip_straightline_m": 586085.0,
       "vehicle_trips": 308,
       "weapons": {
+        "B&T APR338": 2,
         "Barrett Model 98B": 40,
         "CR-527": 35,
         "DMR": 1,
@@ -22447,8 +22451,7 @@
         "M110 SASS TAN": 38,
         "M16A4E": 18,
         "M4A1 CARBINE CQR": 9,
-        "M70 Tundra": 6,
-        "B&T APR338": 2
+        "M70 Tundra": 6
       },
       "weapon_master_kills": 275,
       "is_admin": false,
@@ -22705,7 +22708,7 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 568,
+      "ai_kills": 570,
       "deaths": 1,
       "favorite_weapon": "B&T APR338",
       "favorite_weapon_kills": 175,
@@ -22713,7 +22716,7 @@
       "ids": [
         "D30THmNziltET7_qC95mkj5NyKYPGjASw4l8d1ClbN8="
       ],
-      "last_seen": "2026-12-11T01:54:44.765",
+      "last_seen": "2026-12-11T02:02:24.680",
       "longest_ai_kill_m": 808,
       "longest_ai_kill_weapon": "B&T APR338",
       "market_income": 7594284,
@@ -22725,7 +22728,7 @@
       "vehicle_trips": 575,
       "weapons": {
         "B&T APR338": 175,
-        "COLT M4A1 CUSTOM TAN": 6,
+        "COLT M4A1 CUSTOM TAN": 8,
         "CR-527": 1,
         "Cobalt Kinetics 27 Expert": 17,
         "Daniel Defense MK18 CQBR": 3,
@@ -24028,7 +24031,7 @@
       }
     },
     {
-      "ai_kills": 568,
+      "ai_kills": 570,
       "deaths": 1,
       "favorite_weapon": "B&T APR338",
       "favorite_weapon_kills": 175,
@@ -24036,7 +24039,7 @@
       "ids": [
         "D30THmNziltET7_qC95mkj5NyKYPGjASw4l8d1ClbN8="
       ],
-      "last_seen": "2026-12-11T01:54:44.765",
+      "last_seen": "2026-12-11T02:02:24.680",
       "longest_ai_kill_m": 808,
       "longest_ai_kill_weapon": "B&T APR338",
       "market_income": 7594284,
@@ -24048,7 +24051,7 @@
       "vehicle_trips": 575,
       "weapons": {
         "B&T APR338": 175,
-        "COLT M4A1 CUSTOM TAN": 6,
+        "COLT M4A1 CUSTOM TAN": 8,
         "CR-527": 1,
         "Cobalt Kinetics 27 Expert": 17,
         "Daniel Defense MK18 CQBR": 3,
@@ -24771,6 +24774,7 @@
       "vehicle_trip_straightline_m": 586085.0,
       "vehicle_trips": 308,
       "weapons": {
+        "B&T APR338": 2,
         "Barrett Model 98B": 40,
         "CR-527": 35,
         "DMR": 1,
@@ -24778,8 +24782,7 @@
         "M110 SASS TAN": 38,
         "M16A4E": 18,
         "M4A1 CARBINE CQR": 9,
-        "M70 Tundra": 6,
-        "B&T APR338": 2
+        "M70 Tundra": 6
       },
       "weapon_master_kills": 275,
       "is_admin": false,
@@ -25173,6 +25176,48 @@
       "aris_score_breakdown": {}
     },
     {
+      "ai_kills": 189,
+      "deaths": 8,
+      "favorite_weapon": "Blaze",
+      "favorite_weapon_kills": 73,
+      "first_seen": "2026-11-18T20:35:47.434",
+      "ids": [
+        "-qVVmVrE6fmdKVoCd1rGwLFBdMkguNYcHRWKvcipyVE="
+      ],
+      "last_seen": "2026-12-11T02:14:41.913",
+      "longest_ai_kill_m": 390,
+      "longest_ai_kill_weapon": "DVL-10 M1 Saboteur",
+      "market_income": 865682,
+      "market_sales": 546,
+      "name": "Lister",
+      "vehicle_driver_entries": 172,
+      "vehicle_passenger_entries": 1,
+      "vehicle_trip_straightline_m": 145125.6,
+      "vehicle_trips": 91,
+      "weapons": {
+        "AAC Honey Badger": 5,
+        "AUR AX": 3,
+        "BK-133": 2,
+        "BK-18": 14,
+        "BK-43": 3,
+        "Blaze": 73,
+        "COLT M4A1 CUSTOM": 4,
+        "CR-527": 18,
+        "Crossbow": 1,
+        "DVL-10 M1 Saboteur": 1,
+        "IJ-70": 1,
+        "K14": 27,
+        "Mosin 91/30": 19,
+        "R12": 2,
+        "SK 59/66": 3,
+        "VSD": 13
+      },
+      "weapon_master_kills": 73,
+      "is_admin": false,
+      "aris_score": 0,
+      "aris_score_breakdown": {}
+    },
+    {
       "ai_kills": 212,
       "deaths": 8,
       "favorite_weapon": "COLT M4A1 CUSTOM",
@@ -25247,48 +25292,6 @@
         "XRK M4": 11
       },
       "weapon_master_kills": 55,
-      "is_admin": false,
-      "aris_score": 0,
-      "aris_score_breakdown": {}
-    },
-    {
-      "ai_kills": 189,
-      "deaths": 8,
-      "favorite_weapon": "Blaze",
-      "favorite_weapon_kills": 73,
-      "first_seen": "2026-11-18T20:35:47.434",
-      "ids": [
-        "-qVVmVrE6fmdKVoCd1rGwLFBdMkguNYcHRWKvcipyVE="
-      ],
-      "last_seen": "2026-12-11T01:59:46.505",
-      "longest_ai_kill_m": 390,
-      "longest_ai_kill_weapon": "DVL-10 M1 Saboteur",
-      "market_income": 817964,
-      "market_sales": 509,
-      "name": "Lister",
-      "vehicle_driver_entries": 171,
-      "vehicle_passenger_entries": 1,
-      "vehicle_trip_straightline_m": 140800.2,
-      "vehicle_trips": 90,
-      "weapons": {
-        "AAC Honey Badger": 5,
-        "AUR AX": 3,
-        "BK-133": 2,
-        "BK-18": 14,
-        "BK-43": 3,
-        "Blaze": 73,
-        "COLT M4A1 CUSTOM": 4,
-        "CR-527": 18,
-        "Crossbow": 1,
-        "DVL-10 M1 Saboteur": 1,
-        "IJ-70": 1,
-        "K14": 27,
-        "Mosin 91/30": 19,
-        "R12": 2,
-        "SK 59/66": 3,
-        "VSD": 13
-      },
-      "weapon_master_kills": 73,
       "is_admin": false,
       "aris_score": 0,
       "aris_score_breakdown": {}
@@ -25418,6 +25421,41 @@
       "aris_score_breakdown": {}
     },
     {
+      "ai_kills": 72,
+      "deaths": 0,
+      "favorite_weapon": "M70 Tundra",
+      "favorite_weapon_kills": 23,
+      "first_seen": "2026-11-08T04:58:27.295",
+      "ids": [
+        "5hEVksxs0jFOPbULJLojg5vSCnKVj0RpRKtDbl5qL6c="
+      ],
+      "last_seen": "2026-12-11T02:30:13.534",
+      "longest_ai_kill_m": 498,
+      "longest_ai_kill_weapon": "Blaze",
+      "market_income": 718433,
+      "market_sales": 852,
+      "name": "El Gattito",
+      "vehicle_driver_entries": 116,
+      "vehicle_passenger_entries": 1,
+      "vehicle_trip_straightline_m": 186767.5,
+      "vehicle_trips": 94,
+      "weapons": {
+        "BK-18": 2,
+        "Blaze": 18,
+        "CR-527": 15,
+        "HK416": 3,
+        "HK433 TAN": 5,
+        "Lee Enfield": 4,
+        "M70 Tundra": 23,
+        "Repeater Carbine": 1,
+        "Revolver": 1
+      },
+      "weapon_master_kills": 23,
+      "is_admin": false,
+      "aris_score": 0,
+      "aris_score_breakdown": {}
+    },
+    {
       "ai_kills": 112,
       "deaths": 1,
       "favorite_weapon": "HK G28",
@@ -25476,41 +25514,6 @@
         "Singularity Cannon": 1
       },
       "weapon_master_kills": 69,
-      "is_admin": false,
-      "aris_score": 0,
-      "aris_score_breakdown": {}
-    },
-    {
-      "ai_kills": 68,
-      "deaths": 0,
-      "favorite_weapon": "M70 Tundra",
-      "favorite_weapon_kills": 20,
-      "first_seen": "2026-11-08T04:58:27.295",
-      "ids": [
-        "5hEVksxs0jFOPbULJLojg5vSCnKVj0RpRKtDbl5qL6c="
-      ],
-      "last_seen": "2026-12-11T02:00:33.039",
-      "longest_ai_kill_m": 498,
-      "longest_ai_kill_weapon": "Blaze",
-      "market_income": 670123,
-      "market_sales": 812,
-      "name": "El Gattito",
-      "vehicle_driver_entries": 114,
-      "vehicle_passenger_entries": 1,
-      "vehicle_trip_straightline_m": 177225.1,
-      "vehicle_trips": 91,
-      "weapons": {
-        "BK-18": 2,
-        "Blaze": 18,
-        "CR-527": 15,
-        "HK416": 3,
-        "HK433 TAN": 4,
-        "Lee Enfield": 4,
-        "M70 Tundra": 20,
-        "Repeater Carbine": 1,
-        "Revolver": 1
-      },
-      "weapon_master_kills": 20,
       "is_admin": false,
       "aris_score": 0,
       "aris_score_breakdown": {}
@@ -25966,7 +25969,7 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 157,
+      "ai_kills": 159,
       "deaths": 1,
       "favorite_weapon": "DMR",
       "favorite_weapon_kills": 80,
@@ -25974,30 +25977,31 @@
       "ids": [
         "eRJy-IpSoVlpv1_lDjM5wcgyzP5tFGGfTbnD9MEaT4E="
       ],
-      "last_seen": "2026-12-11T01:52:24.443",
+      "last_seen": "2026-12-11T02:22:52.418",
       "longest_ai_kill_m": 436,
       "longest_ai_kill_weapon": "DMR",
       "market_income": 336164,
       "market_sales": 398,
       "name": "Hanka",
-      "vehicle_driver_entries": 191,
+      "vehicle_driver_entries": 196,
       "vehicle_passenger_entries": 15,
-      "vehicle_trip_straightline_m": 247521.0,
-      "vehicle_trips": 137,
+      "vehicle_trip_straightline_m": 249209.4,
+      "vehicle_trips": 140,
       "weapons": {
         "BK-18": 1,
         "Bizon": 3,
         "CR-527": 22,
         "Crossbow": 1,
         "DMR": 80,
-        "FN SCAR-H MK17 MOD O TAN": 12,
+        "FN SCAR-H MK17 MOD O TAN": 13,
         "HK416 TAN": 1,
         "M70 Tundra": 11,
         "Mosin 91/30": 14,
         "Pioneer": 7,
         "RAK-37": 1,
         "SG5-K": 3,
-        "USG-45": 1
+        "USG-45": 1,
+        "SIG SAUER MCX RAPTOR": 1
       },
       "weapon_master_kills": 80,
       "is_admin": false,
@@ -27622,14 +27626,14 @@
       "ids": [
         "cbbFo5NVe-3nvjKiVWreWBfjwfUyxB84v1EwGuttC_k="
       ],
-      "last_seen": "2026-12-11T02:00:55.653",
+      "last_seen": "2026-12-11T02:26:43.125",
       "longest_ai_kill_m": 251,
       "longest_ai_kill_weapon": "SK 59/66",
       "market_income": 12335,
       "market_sales": 11,
       "name": "monkey",
       "vehicle_driver_entries": 15,
-      "vehicle_passenger_entries": 20,
+      "vehicle_passenger_entries": 22,
       "vehicle_trip_straightline_m": 10387.2,
       "vehicle_trips": 12,
       "weapons": {
@@ -28601,7 +28605,7 @@
       }
     },
     {
-      "ai_kills": 568,
+      "ai_kills": 570,
       "deaths": 1,
       "favorite_weapon": "B&T APR338",
       "favorite_weapon_kills": 175,
@@ -28609,7 +28613,7 @@
       "ids": [
         "D30THmNziltET7_qC95mkj5NyKYPGjASw4l8d1ClbN8="
       ],
-      "last_seen": "2026-12-11T01:54:44.765",
+      "last_seen": "2026-12-11T02:02:24.680",
       "longest_ai_kill_m": 808,
       "longest_ai_kill_weapon": "B&T APR338",
       "market_income": 7594284,
@@ -28621,7 +28625,7 @@
       "vehicle_trips": 575,
       "weapons": {
         "B&T APR338": 175,
-        "COLT M4A1 CUSTOM TAN": 6,
+        "COLT M4A1 CUSTOM TAN": 8,
         "CR-527": 1,
         "Cobalt Kinetics 27 Expert": 17,
         "Daniel Defense MK18 CQBR": 3,
@@ -29068,6 +29072,7 @@
       "vehicle_trip_straightline_m": 586085.0,
       "vehicle_trips": 308,
       "weapons": {
+        "B&T APR338": 2,
         "Barrett Model 98B": 40,
         "CR-527": 35,
         "DMR": 1,
@@ -29075,8 +29080,7 @@
         "M110 SASS TAN": 38,
         "M16A4E": 18,
         "M4A1 CARBINE CQR": 9,
-        "M70 Tundra": 6,
-        "B&T APR338": 2
+        "M70 Tundra": 6
       },
       "weapon_master_kills": 275,
       "is_admin": false,
@@ -29871,7 +29875,7 @@
       }
     },
     {
-      "ai_kills": 157,
+      "ai_kills": 159,
       "deaths": 1,
       "favorite_weapon": "DMR",
       "favorite_weapon_kills": 80,
@@ -29879,30 +29883,31 @@
       "ids": [
         "eRJy-IpSoVlpv1_lDjM5wcgyzP5tFGGfTbnD9MEaT4E="
       ],
-      "last_seen": "2026-12-11T01:52:24.443",
+      "last_seen": "2026-12-11T02:22:52.418",
       "longest_ai_kill_m": 436,
       "longest_ai_kill_weapon": "DMR",
       "market_income": 336164,
       "market_sales": 398,
       "name": "Hanka",
-      "vehicle_driver_entries": 191,
+      "vehicle_driver_entries": 196,
       "vehicle_passenger_entries": 15,
-      "vehicle_trip_straightline_m": 247521.0,
-      "vehicle_trips": 137,
+      "vehicle_trip_straightline_m": 249209.4,
+      "vehicle_trips": 140,
       "weapons": {
         "BK-18": 1,
         "Bizon": 3,
         "CR-527": 22,
         "Crossbow": 1,
         "DMR": 80,
-        "FN SCAR-H MK17 MOD O TAN": 12,
+        "FN SCAR-H MK17 MOD O TAN": 13,
         "HK416 TAN": 1,
         "M70 Tundra": 11,
         "Mosin 91/30": 14,
         "Pioneer": 7,
         "RAK-37": 1,
         "SG5-K": 3,
-        "USG-45": 1
+        "USG-45": 1,
+        "SIG SAUER MCX RAPTOR": 1
       },
       "weapon_master_kills": 80,
       "is_admin": false,
@@ -30212,6 +30217,41 @@
       "aris_score_breakdown": {}
     },
     {
+      "ai_kills": 72,
+      "deaths": 0,
+      "favorite_weapon": "M70 Tundra",
+      "favorite_weapon_kills": 23,
+      "first_seen": "2026-11-08T04:58:27.295",
+      "ids": [
+        "5hEVksxs0jFOPbULJLojg5vSCnKVj0RpRKtDbl5qL6c="
+      ],
+      "last_seen": "2026-12-11T02:30:13.534",
+      "longest_ai_kill_m": 498,
+      "longest_ai_kill_weapon": "Blaze",
+      "market_income": 718433,
+      "market_sales": 852,
+      "name": "El Gattito",
+      "vehicle_driver_entries": 116,
+      "vehicle_passenger_entries": 1,
+      "vehicle_trip_straightline_m": 186767.5,
+      "vehicle_trips": 94,
+      "weapons": {
+        "BK-18": 2,
+        "Blaze": 18,
+        "CR-527": 15,
+        "HK416": 3,
+        "HK433 TAN": 5,
+        "Lee Enfield": 4,
+        "M70 Tundra": 23,
+        "Repeater Carbine": 1,
+        "Revolver": 1
+      },
+      "weapon_master_kills": 23,
+      "is_admin": false,
+      "aris_score": 0,
+      "aris_score_breakdown": {}
+    },
+    {
       "ai_kills": 73,
       "deaths": 0,
       "favorite_weapon": "MDT TAC21",
@@ -30269,41 +30309,6 @@
       "aris_score_breakdown": {
         "trader_king": 30
       }
-    },
-    {
-      "ai_kills": 68,
-      "deaths": 0,
-      "favorite_weapon": "M70 Tundra",
-      "favorite_weapon_kills": 20,
-      "first_seen": "2026-11-08T04:58:27.295",
-      "ids": [
-        "5hEVksxs0jFOPbULJLojg5vSCnKVj0RpRKtDbl5qL6c="
-      ],
-      "last_seen": "2026-12-11T02:00:33.039",
-      "longest_ai_kill_m": 498,
-      "longest_ai_kill_weapon": "Blaze",
-      "market_income": 670123,
-      "market_sales": 812,
-      "name": "El Gattito",
-      "vehicle_driver_entries": 114,
-      "vehicle_passenger_entries": 1,
-      "vehicle_trip_straightline_m": 177225.1,
-      "vehicle_trips": 91,
-      "weapons": {
-        "BK-18": 2,
-        "Blaze": 18,
-        "CR-527": 15,
-        "HK416": 3,
-        "HK433 TAN": 4,
-        "Lee Enfield": 4,
-        "M70 Tundra": 20,
-        "Repeater Carbine": 1,
-        "Revolver": 1
-      },
-      "weapon_master_kills": 20,
-      "is_admin": false,
-      "aris_score": 0,
-      "aris_score_breakdown": {}
     },
     {
       "ai_kills": 62,
@@ -30620,16 +30625,16 @@
       "ids": [
         "-qVVmVrE6fmdKVoCd1rGwLFBdMkguNYcHRWKvcipyVE="
       ],
-      "last_seen": "2026-12-11T01:59:46.505",
+      "last_seen": "2026-12-11T02:14:41.913",
       "longest_ai_kill_m": 390,
       "longest_ai_kill_weapon": "DVL-10 M1 Saboteur",
-      "market_income": 817964,
-      "market_sales": 509,
+      "market_income": 865682,
+      "market_sales": 546,
       "name": "Lister",
-      "vehicle_driver_entries": 171,
+      "vehicle_driver_entries": 172,
       "vehicle_passenger_entries": 1,
-      "vehicle_trip_straightline_m": 140800.2,
-      "vehicle_trips": 90,
+      "vehicle_trip_straightline_m": 145125.6,
+      "vehicle_trips": 91,
       "weapons": {
         "AAC Honey Badger": 5,
         "AUR AX": 3,
@@ -31870,14 +31875,14 @@
       "ids": [
         "cbbFo5NVe-3nvjKiVWreWBfjwfUyxB84v1EwGuttC_k="
       ],
-      "last_seen": "2026-12-11T02:00:55.653",
+      "last_seen": "2026-12-11T02:26:43.125",
       "longest_ai_kill_m": 251,
       "longest_ai_kill_weapon": "SK 59/66",
       "market_income": 12335,
       "market_sales": 11,
       "name": "monkey",
       "vehicle_driver_entries": 15,
-      "vehicle_passenger_entries": 20,
+      "vehicle_passenger_entries": 22,
       "vehicle_trip_straightline_m": 10387.2,
       "vehicle_trips": 12,
       "weapons": {
@@ -32815,6 +32820,7 @@
       "vehicle_trip_straightline_m": 586085.0,
       "vehicle_trips": 308,
       "weapons": {
+        "B&T APR338": 2,
         "Barrett Model 98B": 40,
         "CR-527": 35,
         "DMR": 1,
@@ -32822,8 +32828,7 @@
         "M110 SASS TAN": 38,
         "M16A4E": 18,
         "M4A1 CARBINE CQR": 9,
-        "M70 Tundra": 6,
-        "B&T APR338": 2
+        "M70 Tundra": 6
       },
       "weapon_master_kills": 275,
       "is_admin": false,
@@ -32972,7 +32977,7 @@
       }
     },
     {
-      "ai_kills": 568,
+      "ai_kills": 570,
       "deaths": 1,
       "favorite_weapon": "B&T APR338",
       "favorite_weapon_kills": 175,
@@ -32980,7 +32985,7 @@
       "ids": [
         "D30THmNziltET7_qC95mkj5NyKYPGjASw4l8d1ClbN8="
       ],
-      "last_seen": "2026-12-11T01:54:44.765",
+      "last_seen": "2026-12-11T02:02:24.680",
       "longest_ai_kill_m": 808,
       "longest_ai_kill_weapon": "B&T APR338",
       "market_income": 7594284,
@@ -32992,7 +32997,7 @@
       "vehicle_trips": 575,
       "weapons": {
         "B&T APR338": 175,
-        "COLT M4A1 CUSTOM TAN": 6,
+        "COLT M4A1 CUSTOM TAN": 8,
         "CR-527": 1,
         "Cobalt Kinetics 27 Expert": 17,
         "Daniel Defense MK18 CQBR": 3,
@@ -33520,7 +33525,7 @@
       }
     },
     {
-      "ai_kills": 157,
+      "ai_kills": 159,
       "deaths": 1,
       "favorite_weapon": "DMR",
       "favorite_weapon_kills": 80,
@@ -33528,30 +33533,31 @@
       "ids": [
         "eRJy-IpSoVlpv1_lDjM5wcgyzP5tFGGfTbnD9MEaT4E="
       ],
-      "last_seen": "2026-12-11T01:52:24.443",
+      "last_seen": "2026-12-11T02:22:52.418",
       "longest_ai_kill_m": 436,
       "longest_ai_kill_weapon": "DMR",
       "market_income": 336164,
       "market_sales": 398,
       "name": "Hanka",
-      "vehicle_driver_entries": 191,
+      "vehicle_driver_entries": 196,
       "vehicle_passenger_entries": 15,
-      "vehicle_trip_straightline_m": 247521.0,
-      "vehicle_trips": 137,
+      "vehicle_trip_straightline_m": 249209.4,
+      "vehicle_trips": 140,
       "weapons": {
         "BK-18": 1,
         "Bizon": 3,
         "CR-527": 22,
         "Crossbow": 1,
         "DMR": 80,
-        "FN SCAR-H MK17 MOD O TAN": 12,
+        "FN SCAR-H MK17 MOD O TAN": 13,
         "HK416 TAN": 1,
         "M70 Tundra": 11,
         "Mosin 91/30": 14,
         "Pioneer": 7,
         "RAK-37": 1,
         "SG5-K": 3,
-        "USG-45": 1
+        "USG-45": 1,
+        "SIG SAUER MCX RAPTOR": 1
       },
       "weapon_master_kills": 80,
       "is_admin": false,
@@ -33763,16 +33769,16 @@
       "ids": [
         "-qVVmVrE6fmdKVoCd1rGwLFBdMkguNYcHRWKvcipyVE="
       ],
-      "last_seen": "2026-12-11T01:59:46.505",
+      "last_seen": "2026-12-11T02:14:41.913",
       "longest_ai_kill_m": 390,
       "longest_ai_kill_weapon": "DVL-10 M1 Saboteur",
-      "market_income": 817964,
-      "market_sales": 509,
+      "market_income": 865682,
+      "market_sales": 546,
       "name": "Lister",
-      "vehicle_driver_entries": 171,
+      "vehicle_driver_entries": 172,
       "vehicle_passenger_entries": 1,
-      "vehicle_trip_straightline_m": 140800.2,
-      "vehicle_trips": 90,
+      "vehicle_trip_straightline_m": 145125.6,
+      "vehicle_trips": 91,
       "weapons": {
         "AAC Honey Badger": 5,
         "AUR AX": 3,
@@ -35195,6 +35201,41 @@
       "aris_score_breakdown": {}
     },
     {
+      "ai_kills": 72,
+      "deaths": 0,
+      "favorite_weapon": "M70 Tundra",
+      "favorite_weapon_kills": 23,
+      "first_seen": "2026-11-08T04:58:27.295",
+      "ids": [
+        "5hEVksxs0jFOPbULJLojg5vSCnKVj0RpRKtDbl5qL6c="
+      ],
+      "last_seen": "2026-12-11T02:30:13.534",
+      "longest_ai_kill_m": 498,
+      "longest_ai_kill_weapon": "Blaze",
+      "market_income": 718433,
+      "market_sales": 852,
+      "name": "El Gattito",
+      "vehicle_driver_entries": 116,
+      "vehicle_passenger_entries": 1,
+      "vehicle_trip_straightline_m": 186767.5,
+      "vehicle_trips": 94,
+      "weapons": {
+        "BK-18": 2,
+        "Blaze": 18,
+        "CR-527": 15,
+        "HK416": 3,
+        "HK433 TAN": 5,
+        "Lee Enfield": 4,
+        "M70 Tundra": 23,
+        "Repeater Carbine": 1,
+        "Revolver": 1
+      },
+      "weapon_master_kills": 23,
+      "is_admin": false,
+      "aris_score": 0,
+      "aris_score_breakdown": {}
+    },
+    {
       "ai_kills": 44,
       "deaths": 3,
       "favorite_weapon": "CR-527",
@@ -35581,41 +35622,6 @@
         "IJ-70": 2,
         "Pioneer": 5,
         "Sawed-off BK-12": 1
-      },
-      "weapon_master_kills": 20,
-      "is_admin": false,
-      "aris_score": 0,
-      "aris_score_breakdown": {}
-    },
-    {
-      "ai_kills": 68,
-      "deaths": 0,
-      "favorite_weapon": "M70 Tundra",
-      "favorite_weapon_kills": 20,
-      "first_seen": "2026-11-08T04:58:27.295",
-      "ids": [
-        "5hEVksxs0jFOPbULJLojg5vSCnKVj0RpRKtDbl5qL6c="
-      ],
-      "last_seen": "2026-12-11T02:00:33.039",
-      "longest_ai_kill_m": 498,
-      "longest_ai_kill_weapon": "Blaze",
-      "market_income": 670123,
-      "market_sales": 812,
-      "name": "El Gattito",
-      "vehicle_driver_entries": 114,
-      "vehicle_passenger_entries": 1,
-      "vehicle_trip_straightline_m": 177225.1,
-      "vehicle_trips": 91,
-      "weapons": {
-        "BK-18": 2,
-        "Blaze": 18,
-        "CR-527": 15,
-        "HK416": 3,
-        "HK433 TAN": 4,
-        "Lee Enfield": 4,
-        "M70 Tundra": 20,
-        "Repeater Carbine": 1,
-        "Revolver": 1
       },
       "weapon_master_kills": 20,
       "is_admin": false,
@@ -37014,14 +37020,14 @@
       "ids": [
         "cbbFo5NVe-3nvjKiVWreWBfjwfUyxB84v1EwGuttC_k="
       ],
-      "last_seen": "2026-12-11T02:00:55.653",
+      "last_seen": "2026-12-11T02:26:43.125",
       "longest_ai_kill_m": 251,
       "longest_ai_kill_weapon": "SK 59/66",
       "market_income": 12335,
       "market_sales": 11,
       "name": "monkey",
       "vehicle_driver_entries": 15,
-      "vehicle_passenger_entries": 20,
+      "vehicle_passenger_entries": 22,
       "vehicle_trip_straightline_m": 10387.2,
       "vehicle_trips": 12,
       "weapons": {
@@ -37629,7 +37635,7 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 10,
+      "ai_kills": 11,
       "deaths": 6,
       "favorite_weapon": "Pioneer",
       "favorite_weapon_kills": 5,
@@ -37637,7 +37643,7 @@
       "ids": [
         "u_DdGXqdUFliDGTRQGFotnnP1-8XwCZsdryELXet20c="
       ],
-      "last_seen": "2026-12-06T23:48:00.570",
+      "last_seen": "2026-12-11T02:29:21.576",
       "longest_ai_kill_m": 48,
       "longest_ai_kill_weapon": "Pioneer",
       "market_income": 0,
@@ -37651,7 +37657,7 @@
         "BK-18": 2,
         "Crossbow": 1,
         "Pioneer": 5,
-        "Sawed-off BK-12": 2
+        "Sawed-off BK-12": 3
       },
       "weapon_master_kills": 5,
       "is_admin": false,
@@ -39619,7 +39625,7 @@
   ],
   "salesman": [
     {
-      "ai_kills": 568,
+      "ai_kills": 570,
       "deaths": 1,
       "favorite_weapon": "B&T APR338",
       "favorite_weapon_kills": 175,
@@ -39627,7 +39633,7 @@
       "ids": [
         "D30THmNziltET7_qC95mkj5NyKYPGjASw4l8d1ClbN8="
       ],
-      "last_seen": "2026-12-11T01:54:44.765",
+      "last_seen": "2026-12-11T02:02:24.680",
       "longest_ai_kill_m": 808,
       "longest_ai_kill_weapon": "B&T APR338",
       "market_income": 7594284,
@@ -39639,7 +39645,7 @@
       "vehicle_trips": 575,
       "weapons": {
         "B&T APR338": 175,
-        "COLT M4A1 CUSTOM TAN": 6,
+        "COLT M4A1 CUSTOM TAN": 8,
         "CR-527": 1,
         "Cobalt Kinetics 27 Expert": 17,
         "Daniel Defense MK18 CQBR": 3,
@@ -39960,6 +39966,7 @@
       "vehicle_trip_straightline_m": 586085.0,
       "vehicle_trips": 308,
       "weapons": {
+        "B&T APR338": 2,
         "Barrett Model 98B": 40,
         "CR-527": 35,
         "DMR": 1,
@@ -39967,8 +39974,7 @@
         "M110 SASS TAN": 38,
         "M16A4E": 18,
         "M4A1 CARBINE CQR": 9,
-        "M70 Tundra": 6,
-        "B&T APR338": 2
+        "M70 Tundra": 6
       },
       "weapon_master_kills": 275,
       "is_admin": false,
@@ -40583,6 +40589,41 @@
       "aris_score_breakdown": {}
     },
     {
+      "ai_kills": 72,
+      "deaths": 0,
+      "favorite_weapon": "M70 Tundra",
+      "favorite_weapon_kills": 23,
+      "first_seen": "2026-11-08T04:58:27.295",
+      "ids": [
+        "5hEVksxs0jFOPbULJLojg5vSCnKVj0RpRKtDbl5qL6c="
+      ],
+      "last_seen": "2026-12-11T02:30:13.534",
+      "longest_ai_kill_m": 498,
+      "longest_ai_kill_weapon": "Blaze",
+      "market_income": 718433,
+      "market_sales": 852,
+      "name": "El Gattito",
+      "vehicle_driver_entries": 116,
+      "vehicle_passenger_entries": 1,
+      "vehicle_trip_straightline_m": 186767.5,
+      "vehicle_trips": 94,
+      "weapons": {
+        "BK-18": 2,
+        "Blaze": 18,
+        "CR-527": 15,
+        "HK416": 3,
+        "HK433 TAN": 5,
+        "Lee Enfield": 4,
+        "M70 Tundra": 23,
+        "Repeater Carbine": 1,
+        "Revolver": 1
+      },
+      "weapon_master_kills": 23,
+      "is_admin": false,
+      "aris_score": 0,
+      "aris_score_breakdown": {}
+    },
+    {
       "ai_kills": 272,
       "deaths": 2,
       "favorite_weapon": "DMR",
@@ -40698,41 +40739,6 @@
       "aris_score_breakdown": {
         "trader_king": 100
       }
-    },
-    {
-      "ai_kills": 68,
-      "deaths": 0,
-      "favorite_weapon": "M70 Tundra",
-      "favorite_weapon_kills": 20,
-      "first_seen": "2026-11-08T04:58:27.295",
-      "ids": [
-        "5hEVksxs0jFOPbULJLojg5vSCnKVj0RpRKtDbl5qL6c="
-      ],
-      "last_seen": "2026-12-11T02:00:33.039",
-      "longest_ai_kill_m": 498,
-      "longest_ai_kill_weapon": "Blaze",
-      "market_income": 670123,
-      "market_sales": 812,
-      "name": "El Gattito",
-      "vehicle_driver_entries": 114,
-      "vehicle_passenger_entries": 1,
-      "vehicle_trip_straightline_m": 177225.1,
-      "vehicle_trips": 91,
-      "weapons": {
-        "BK-18": 2,
-        "Blaze": 18,
-        "CR-527": 15,
-        "HK416": 3,
-        "HK433 TAN": 4,
-        "Lee Enfield": 4,
-        "M70 Tundra": 20,
-        "Repeater Carbine": 1,
-        "Revolver": 1
-      },
-      "weapon_master_kills": 20,
-      "is_admin": false,
-      "aris_score": 0,
-      "aris_score_breakdown": {}
     },
     {
       "ai_kills": 163,
@@ -41133,6 +41139,48 @@
       }
     },
     {
+      "ai_kills": 189,
+      "deaths": 8,
+      "favorite_weapon": "Blaze",
+      "favorite_weapon_kills": 73,
+      "first_seen": "2026-11-18T20:35:47.434",
+      "ids": [
+        "-qVVmVrE6fmdKVoCd1rGwLFBdMkguNYcHRWKvcipyVE="
+      ],
+      "last_seen": "2026-12-11T02:14:41.913",
+      "longest_ai_kill_m": 390,
+      "longest_ai_kill_weapon": "DVL-10 M1 Saboteur",
+      "market_income": 865682,
+      "market_sales": 546,
+      "name": "Lister",
+      "vehicle_driver_entries": 172,
+      "vehicle_passenger_entries": 1,
+      "vehicle_trip_straightline_m": 145125.6,
+      "vehicle_trips": 91,
+      "weapons": {
+        "AAC Honey Badger": 5,
+        "AUR AX": 3,
+        "BK-133": 2,
+        "BK-18": 14,
+        "BK-43": 3,
+        "Blaze": 73,
+        "COLT M4A1 CUSTOM": 4,
+        "CR-527": 18,
+        "Crossbow": 1,
+        "DVL-10 M1 Saboteur": 1,
+        "IJ-70": 1,
+        "K14": 27,
+        "Mosin 91/30": 19,
+        "R12": 2,
+        "SK 59/66": 3,
+        "VSD": 13
+      },
+      "weapon_master_kills": 73,
+      "is_admin": false,
+      "aris_score": 0,
+      "aris_score_breakdown": {}
+    },
+    {
       "ai_kills": 53,
       "deaths": 2,
       "favorite_weapon": "MK 14 Enhanced Battle Rifle",
@@ -41196,48 +41244,6 @@
         "VSD": 19
       },
       "weapon_master_kills": 64,
-      "is_admin": false,
-      "aris_score": 0,
-      "aris_score_breakdown": {}
-    },
-    {
-      "ai_kills": 189,
-      "deaths": 8,
-      "favorite_weapon": "Blaze",
-      "favorite_weapon_kills": 73,
-      "first_seen": "2026-11-18T20:35:47.434",
-      "ids": [
-        "-qVVmVrE6fmdKVoCd1rGwLFBdMkguNYcHRWKvcipyVE="
-      ],
-      "last_seen": "2026-12-11T01:59:46.505",
-      "longest_ai_kill_m": 390,
-      "longest_ai_kill_weapon": "DVL-10 M1 Saboteur",
-      "market_income": 817964,
-      "market_sales": 509,
-      "name": "Lister",
-      "vehicle_driver_entries": 171,
-      "vehicle_passenger_entries": 1,
-      "vehicle_trip_straightline_m": 140800.2,
-      "vehicle_trips": 90,
-      "weapons": {
-        "AAC Honey Badger": 5,
-        "AUR AX": 3,
-        "BK-133": 2,
-        "BK-18": 14,
-        "BK-43": 3,
-        "Blaze": 73,
-        "COLT M4A1 CUSTOM": 4,
-        "CR-527": 18,
-        "Crossbow": 1,
-        "DVL-10 M1 Saboteur": 1,
-        "IJ-70": 1,
-        "K14": 27,
-        "Mosin 91/30": 19,
-        "R12": 2,
-        "SK 59/66": 3,
-        "VSD": 13
-      },
-      "weapon_master_kills": 73,
       "is_admin": false,
       "aris_score": 0,
       "aris_score_breakdown": {}
@@ -41382,7 +41388,7 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 157,
+      "ai_kills": 159,
       "deaths": 1,
       "favorite_weapon": "DMR",
       "favorite_weapon_kills": 80,
@@ -41390,30 +41396,31 @@
       "ids": [
         "eRJy-IpSoVlpv1_lDjM5wcgyzP5tFGGfTbnD9MEaT4E="
       ],
-      "last_seen": "2026-12-11T01:52:24.443",
+      "last_seen": "2026-12-11T02:22:52.418",
       "longest_ai_kill_m": 436,
       "longest_ai_kill_weapon": "DMR",
       "market_income": 336164,
       "market_sales": 398,
       "name": "Hanka",
-      "vehicle_driver_entries": 191,
+      "vehicle_driver_entries": 196,
       "vehicle_passenger_entries": 15,
-      "vehicle_trip_straightline_m": 247521.0,
-      "vehicle_trips": 137,
+      "vehicle_trip_straightline_m": 249209.4,
+      "vehicle_trips": 140,
       "weapons": {
         "BK-18": 1,
         "Bizon": 3,
         "CR-527": 22,
         "Crossbow": 1,
         "DMR": 80,
-        "FN SCAR-H MK17 MOD O TAN": 12,
+        "FN SCAR-H MK17 MOD O TAN": 13,
         "HK416 TAN": 1,
         "M70 Tundra": 11,
         "Mosin 91/30": 14,
         "Pioneer": 7,
         "RAK-37": 1,
         "SG5-K": 3,
-        "USG-45": 1
+        "USG-45": 1,
+        "SIG SAUER MCX RAPTOR": 1
       },
       "weapon_master_kills": 80,
       "is_admin": false,
@@ -43577,14 +43584,14 @@
       "ids": [
         "cbbFo5NVe-3nvjKiVWreWBfjwfUyxB84v1EwGuttC_k="
       ],
-      "last_seen": "2026-12-11T02:00:55.653",
+      "last_seen": "2026-12-11T02:26:43.125",
       "longest_ai_kill_m": 251,
       "longest_ai_kill_weapon": "SK 59/66",
       "market_income": 12335,
       "market_sales": 11,
       "name": "monkey",
       "vehicle_driver_entries": 15,
-      "vehicle_passenger_entries": 20,
+      "vehicle_passenger_entries": 22,
       "vehicle_trip_straightline_m": 10387.2,
       "vehicle_trips": 12,
       "weapons": {
@@ -44453,7 +44460,7 @@
       }
     },
     {
-      "ai_kills": 568,
+      "ai_kills": 570,
       "deaths": 1,
       "favorite_weapon": "B&T APR338",
       "favorite_weapon_kills": 175,
@@ -44461,7 +44468,7 @@
       "ids": [
         "D30THmNziltET7_qC95mkj5NyKYPGjASw4l8d1ClbN8="
       ],
-      "last_seen": "2026-12-11T01:54:44.765",
+      "last_seen": "2026-12-11T02:02:24.680",
       "longest_ai_kill_m": 808,
       "longest_ai_kill_weapon": "B&T APR338",
       "market_income": 7594284,
@@ -44473,7 +44480,7 @@
       "vehicle_trips": 575,
       "weapons": {
         "B&T APR338": 175,
-        "COLT M4A1 CUSTOM TAN": 6,
+        "COLT M4A1 CUSTOM TAN": 8,
         "CR-527": 1,
         "Cobalt Kinetics 27 Expert": 17,
         "Daniel Defense MK18 CQBR": 3,
@@ -44798,6 +44805,7 @@
       "vehicle_trip_straightline_m": 586085.0,
       "vehicle_trips": 308,
       "weapons": {
+        "B&T APR338": 2,
         "Barrett Model 98B": 40,
         "CR-527": 35,
         "DMR": 1,
@@ -44805,8 +44813,7 @@
         "M110 SASS TAN": 38,
         "M16A4E": 18,
         "M4A1 CARBINE CQR": 9,
-        "M70 Tundra": 6,
-        "B&T APR338": 2
+        "M70 Tundra": 6
       },
       "weapon_master_kills": 275,
       "is_admin": false,
