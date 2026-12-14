@@ -2,7 +2,7 @@
   "season_start": "2026-11-03",
   "player_count": 432,
   "staff_count": 7,
-  "updated_at_local": "14.12.2026 06:31",
+  "updated_at_local": "14.12.2026 07:01",
   "staff": [
     {
       "ai_kills": 14,
@@ -363,7 +363,7 @@
       }
     },
     {
-      "ai_kills": 731,
+      "ai_kills": 736,
       "deaths": 5,
       "favorite_weapon": "DMR",
       "favorite_weapon_kills": 357,
@@ -371,16 +371,16 @@
       "ids": [
         "MhKXaUXAYeMUc40z2SLqPw-rabe_Exa_nCbpeb4FuU8="
       ],
-      "last_seen": "2026-12-14T06:30:12.642",
+      "last_seen": "2026-12-14T06:59:19.484",
       "longest_ai_kill_m": 701,
       "longest_ai_kill_weapon": "DMR",
       "market_income": 3452664,
       "market_sales": 1421,
       "name": "Sisicek",
-      "vehicle_driver_entries": 897,
+      "vehicle_driver_entries": 902,
       "vehicle_passenger_entries": 2,
-      "vehicle_trip_straightline_m": 1456697.9,
-      "vehicle_trips": 594,
+      "vehicle_trip_straightline_m": 1459725.1,
+      "vehicle_trips": 597,
       "weapons": {
         ".50 Beowulf": 9,
         "AK-47 GHOUL": 1,
@@ -392,6 +392,7 @@
         "COLT M4A1 CUSTOM": 6,
         "CR-527": 22,
         "CR-550 Savanna": 64,
+        "Crossbow": 3,
         "DMR": 357,
         "Desert Tech MDRX": 2,
         "FX-45": 1,
@@ -402,10 +403,9 @@
         "Mlock-91": 1,
         "PKP Pecheneg SP": 12,
         "SG5-K": 3,
-        "SIG SAUER MCX VIRTUS": 96,
+        "SIG SAUER MCX VIRTUS": 101,
         "SK 59/66": 7,
-        "STEYR AUG A3": 38,
-        "Crossbow": 3
+        "STEYR AUG A3": 38
       },
       "weapon_master_kills": 357,
       "is_admin": false,
@@ -2026,11 +2026,11 @@
         "IFYKBgCxZJQ3hprTFzogUNIDUC6nkjgzny-7DtCxK2Y=",
         "2) (IFYKBgCxZJQ3hprTFzogUNIDUC6nkjgzny-7DtCxK2Y="
       ],
-      "last_seen": "2026-12-14T06:28:48.605",
+      "last_seen": "2026-12-14T06:33:57.990",
       "longest_ai_kill_m": 377,
       "longest_ai_kill_weapon": "Blaze",
-      "market_income": 1657798,
-      "market_sales": 982,
+      "market_income": 1657923,
+      "market_sales": 983,
       "name": "Vladomir Velik",
       "vehicle_driver_entries": 302,
       "vehicle_passenger_entries": 6,
@@ -4067,6 +4067,39 @@
     },
     {
       "ai_kills": 26,
+      "deaths": 0,
+      "favorite_weapon": "CR-527",
+      "favorite_weapon_kills": 10,
+      "first_seen": "2026-11-04T14:23:27.035",
+      "ids": [
+        "XGbv_363dwNvHTf-KlvDskJAw4eKt1DbotAbVYXKGSs="
+      ],
+      "last_seen": "2026-12-14T06:59:00.577",
+      "longest_ai_kill_m": 538,
+      "longest_ai_kill_weapon": "Accuracy International AWM",
+      "market_income": 1168553,
+      "market_sales": 974,
+      "name": "Erix",
+      "vehicle_driver_entries": 299,
+      "vehicle_passenger_entries": 7,
+      "vehicle_trip_straightline_m": 461545.8,
+      "vehicle_trips": 297,
+      "weapons": {
+        "Accuracy International AWM": 4,
+        "Blaze": 4,
+        "CR-527": 10,
+        "CR-550 Savanna": 4,
+        "L15 Defense TAN": 1,
+        "Pioneer": 2,
+        "SG5-K": 1
+      },
+      "weapon_master_kills": 10,
+      "is_admin": false,
+      "aris_score": 0,
+      "aris_score_breakdown": {}
+    },
+    {
+      "ai_kills": 26,
       "deaths": 1,
       "favorite_weapon": "VSD",
       "favorite_weapon_kills": 21,
@@ -4118,39 +4151,6 @@
         "M70 Tundra": 15
       },
       "weapon_master_kills": 15,
-      "is_admin": false,
-      "aris_score": 0,
-      "aris_score_breakdown": {}
-    },
-    {
-      "ai_kills": 25,
-      "deaths": 0,
-      "favorite_weapon": "CR-527",
-      "favorite_weapon_kills": 10,
-      "first_seen": "2026-11-04T14:23:27.035",
-      "ids": [
-        "XGbv_363dwNvHTf-KlvDskJAw4eKt1DbotAbVYXKGSs="
-      ],
-      "last_seen": "2026-12-13T22:14:41.887",
-      "longest_ai_kill_m": 538,
-      "longest_ai_kill_weapon": "Accuracy International AWM",
-      "market_income": 1165978,
-      "market_sales": 971,
-      "name": "Erix",
-      "vehicle_driver_entries": 295,
-      "vehicle_passenger_entries": 7,
-      "vehicle_trip_straightline_m": 454058.6,
-      "vehicle_trips": 293,
-      "weapons": {
-        "Accuracy International AWM": 3,
-        "Blaze": 4,
-        "CR-527": 10,
-        "CR-550 Savanna": 4,
-        "L15 Defense TAN": 1,
-        "Pioneer": 2,
-        "SG5-K": 1
-      },
-      "weapon_master_kills": 10,
       "is_admin": false,
       "aris_score": 0,
       "aris_score_breakdown": {}
@@ -8328,7 +8328,7 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 731,
+      "ai_kills": 736,
       "deaths": 5,
       "favorite_weapon": "DMR",
       "favorite_weapon_kills": 357,
@@ -8336,16 +8336,16 @@
       "ids": [
         "MhKXaUXAYeMUc40z2SLqPw-rabe_Exa_nCbpeb4FuU8="
       ],
-      "last_seen": "2026-12-14T06:30:12.642",
+      "last_seen": "2026-12-14T06:59:19.484",
       "longest_ai_kill_m": 701,
       "longest_ai_kill_weapon": "DMR",
       "market_income": 3452664,
       "market_sales": 1421,
       "name": "Sisicek",
-      "vehicle_driver_entries": 897,
+      "vehicle_driver_entries": 902,
       "vehicle_passenger_entries": 2,
-      "vehicle_trip_straightline_m": 1456697.9,
-      "vehicle_trips": 594,
+      "vehicle_trip_straightline_m": 1459725.1,
+      "vehicle_trips": 597,
       "weapons": {
         ".50 Beowulf": 9,
         "AK-47 GHOUL": 1,
@@ -8357,6 +8357,7 @@
         "COLT M4A1 CUSTOM": 6,
         "CR-527": 22,
         "CR-550 Savanna": 64,
+        "Crossbow": 3,
         "DMR": 357,
         "Desert Tech MDRX": 2,
         "FX-45": 1,
@@ -8367,10 +8368,9 @@
         "Mlock-91": 1,
         "PKP Pecheneg SP": 12,
         "SG5-K": 3,
-        "SIG SAUER MCX VIRTUS": 96,
+        "SIG SAUER MCX VIRTUS": 101,
         "SK 59/66": 7,
-        "STEYR AUG A3": 38,
-        "Crossbow": 3
+        "STEYR AUG A3": 38
       },
       "weapon_master_kills": 357,
       "is_admin": false,
@@ -9509,7 +9509,7 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 25,
+      "ai_kills": 26,
       "deaths": 0,
       "favorite_weapon": "CR-527",
       "favorite_weapon_kills": 10,
@@ -9517,18 +9517,18 @@
       "ids": [
         "XGbv_363dwNvHTf-KlvDskJAw4eKt1DbotAbVYXKGSs="
       ],
-      "last_seen": "2026-12-13T22:14:41.887",
+      "last_seen": "2026-12-14T06:59:00.577",
       "longest_ai_kill_m": 538,
       "longest_ai_kill_weapon": "Accuracy International AWM",
-      "market_income": 1165978,
-      "market_sales": 971,
+      "market_income": 1168553,
+      "market_sales": 974,
       "name": "Erix",
-      "vehicle_driver_entries": 295,
+      "vehicle_driver_entries": 299,
       "vehicle_passenger_entries": 7,
-      "vehicle_trip_straightline_m": 454058.6,
-      "vehicle_trips": 293,
+      "vehicle_trip_straightline_m": 461545.8,
+      "vehicle_trips": 297,
       "weapons": {
-        "Accuracy International AWM": 3,
+        "Accuracy International AWM": 4,
         "Blaze": 4,
         "CR-527": 10,
         "CR-550 Savanna": 4,
@@ -10743,11 +10743,11 @@
         "IFYKBgCxZJQ3hprTFzogUNIDUC6nkjgzny-7DtCxK2Y=",
         "2) (IFYKBgCxZJQ3hprTFzogUNIDUC6nkjgzny-7DtCxK2Y="
       ],
-      "last_seen": "2026-12-14T06:28:48.605",
+      "last_seen": "2026-12-14T06:33:57.990",
       "longest_ai_kill_m": 377,
       "longest_ai_kill_weapon": "Blaze",
-      "market_income": 1657798,
-      "market_sales": 982,
+      "market_income": 1657923,
+      "market_sales": 983,
       "name": "Vladomir Velik",
       "vehicle_driver_entries": 302,
       "vehicle_passenger_entries": 6,
@@ -15340,11 +15340,11 @@
         "IFYKBgCxZJQ3hprTFzogUNIDUC6nkjgzny-7DtCxK2Y=",
         "2) (IFYKBgCxZJQ3hprTFzogUNIDUC6nkjgzny-7DtCxK2Y="
       ],
-      "last_seen": "2026-12-14T06:28:48.605",
+      "last_seen": "2026-12-14T06:33:57.990",
       "longest_ai_kill_m": 377,
       "longest_ai_kill_weapon": "Blaze",
-      "market_income": 1657798,
-      "market_sales": 982,
+      "market_income": 1657923,
+      "market_sales": 983,
       "name": "Vladomir Velik",
       "vehicle_driver_entries": 302,
       "vehicle_passenger_entries": 6,
@@ -16478,7 +16478,7 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 731,
+      "ai_kills": 736,
       "deaths": 5,
       "favorite_weapon": "DMR",
       "favorite_weapon_kills": 357,
@@ -16486,16 +16486,16 @@
       "ids": [
         "MhKXaUXAYeMUc40z2SLqPw-rabe_Exa_nCbpeb4FuU8="
       ],
-      "last_seen": "2026-12-14T06:30:12.642",
+      "last_seen": "2026-12-14T06:59:19.484",
       "longest_ai_kill_m": 701,
       "longest_ai_kill_weapon": "DMR",
       "market_income": 3452664,
       "market_sales": 1421,
       "name": "Sisicek",
-      "vehicle_driver_entries": 897,
+      "vehicle_driver_entries": 902,
       "vehicle_passenger_entries": 2,
-      "vehicle_trip_straightline_m": 1456697.9,
-      "vehicle_trips": 594,
+      "vehicle_trip_straightline_m": 1459725.1,
+      "vehicle_trips": 597,
       "weapons": {
         ".50 Beowulf": 9,
         "AK-47 GHOUL": 1,
@@ -16507,6 +16507,7 @@
         "COLT M4A1 CUSTOM": 6,
         "CR-527": 22,
         "CR-550 Savanna": 64,
+        "Crossbow": 3,
         "DMR": 357,
         "Desert Tech MDRX": 2,
         "FX-45": 1,
@@ -16517,10 +16518,9 @@
         "Mlock-91": 1,
         "PKP Pecheneg SP": 12,
         "SG5-K": 3,
-        "SIG SAUER MCX VIRTUS": 96,
+        "SIG SAUER MCX VIRTUS": 101,
         "SK 59/66": 7,
-        "STEYR AUG A3": 38,
-        "Crossbow": 3
+        "STEYR AUG A3": 38
       },
       "weapon_master_kills": 357,
       "is_admin": false,
@@ -25345,7 +25345,7 @@
       }
     },
     {
-      "ai_kills": 731,
+      "ai_kills": 736,
       "deaths": 5,
       "favorite_weapon": "DMR",
       "favorite_weapon_kills": 357,
@@ -25353,16 +25353,16 @@
       "ids": [
         "MhKXaUXAYeMUc40z2SLqPw-rabe_Exa_nCbpeb4FuU8="
       ],
-      "last_seen": "2026-12-14T06:30:12.642",
+      "last_seen": "2026-12-14T06:59:19.484",
       "longest_ai_kill_m": 701,
       "longest_ai_kill_weapon": "DMR",
       "market_income": 3452664,
       "market_sales": 1421,
       "name": "Sisicek",
-      "vehicle_driver_entries": 897,
+      "vehicle_driver_entries": 902,
       "vehicle_passenger_entries": 2,
-      "vehicle_trip_straightline_m": 1456697.9,
-      "vehicle_trips": 594,
+      "vehicle_trip_straightline_m": 1459725.1,
+      "vehicle_trips": 597,
       "weapons": {
         ".50 Beowulf": 9,
         "AK-47 GHOUL": 1,
@@ -25374,6 +25374,7 @@
         "COLT M4A1 CUSTOM": 6,
         "CR-527": 22,
         "CR-550 Savanna": 64,
+        "Crossbow": 3,
         "DMR": 357,
         "Desert Tech MDRX": 2,
         "FX-45": 1,
@@ -25384,10 +25385,9 @@
         "Mlock-91": 1,
         "PKP Pecheneg SP": 12,
         "SG5-K": 3,
-        "SIG SAUER MCX VIRTUS": 96,
+        "SIG SAUER MCX VIRTUS": 101,
         "SK 59/66": 7,
-        "STEYR AUG A3": 38,
-        "Crossbow": 3
+        "STEYR AUG A3": 38
       },
       "weapon_master_kills": 357,
       "is_admin": false,
@@ -25887,11 +25887,11 @@
         "IFYKBgCxZJQ3hprTFzogUNIDUC6nkjgzny-7DtCxK2Y=",
         "2) (IFYKBgCxZJQ3hprTFzogUNIDUC6nkjgzny-7DtCxK2Y="
       ],
-      "last_seen": "2026-12-14T06:28:48.605",
+      "last_seen": "2026-12-14T06:33:57.990",
       "longest_ai_kill_m": 377,
       "longest_ai_kill_weapon": "Blaze",
-      "market_income": 1657798,
-      "market_sales": 982,
+      "market_income": 1657923,
+      "market_sales": 983,
       "name": "Vladomir Velik",
       "vehicle_driver_entries": 302,
       "vehicle_passenger_entries": 6,
@@ -26114,6 +26114,39 @@
       }
     },
     {
+      "ai_kills": 26,
+      "deaths": 0,
+      "favorite_weapon": "CR-527",
+      "favorite_weapon_kills": 10,
+      "first_seen": "2026-11-04T14:23:27.035",
+      "ids": [
+        "XGbv_363dwNvHTf-KlvDskJAw4eKt1DbotAbVYXKGSs="
+      ],
+      "last_seen": "2026-12-14T06:59:00.577",
+      "longest_ai_kill_m": 538,
+      "longest_ai_kill_weapon": "Accuracy International AWM",
+      "market_income": 1168553,
+      "market_sales": 974,
+      "name": "Erix",
+      "vehicle_driver_entries": 299,
+      "vehicle_passenger_entries": 7,
+      "vehicle_trip_straightline_m": 461545.8,
+      "vehicle_trips": 297,
+      "weapons": {
+        "Accuracy International AWM": 4,
+        "Blaze": 4,
+        "CR-527": 10,
+        "CR-550 Savanna": 4,
+        "L15 Defense TAN": 1,
+        "Pioneer": 2,
+        "SG5-K": 1
+      },
+      "weapon_master_kills": 10,
+      "is_admin": false,
+      "aris_score": 0,
+      "aris_score_breakdown": {}
+    },
+    {
       "ai_kills": 286,
       "deaths": 2,
       "favorite_weapon": "DMR",
@@ -26153,39 +26186,6 @@
       "aris_score_breakdown": {
         "longest_shot": 40
       }
-    },
-    {
-      "ai_kills": 25,
-      "deaths": 0,
-      "favorite_weapon": "CR-527",
-      "favorite_weapon_kills": 10,
-      "first_seen": "2026-11-04T14:23:27.035",
-      "ids": [
-        "XGbv_363dwNvHTf-KlvDskJAw4eKt1DbotAbVYXKGSs="
-      ],
-      "last_seen": "2026-12-13T22:14:41.887",
-      "longest_ai_kill_m": 538,
-      "longest_ai_kill_weapon": "Accuracy International AWM",
-      "market_income": 1165978,
-      "market_sales": 971,
-      "name": "Erix",
-      "vehicle_driver_entries": 295,
-      "vehicle_passenger_entries": 7,
-      "vehicle_trip_straightline_m": 454058.6,
-      "vehicle_trips": 293,
-      "weapons": {
-        "Accuracy International AWM": 3,
-        "Blaze": 4,
-        "CR-527": 10,
-        "CR-550 Savanna": 4,
-        "L15 Defense TAN": 1,
-        "Pioneer": 2,
-        "SG5-K": 1
-      },
-      "weapon_master_kills": 10,
-      "is_admin": false,
-      "aris_score": 0,
-      "aris_score_breakdown": {}
     },
     {
       "ai_kills": 177,
@@ -29656,7 +29656,7 @@
       }
     },
     {
-      "ai_kills": 731,
+      "ai_kills": 736,
       "deaths": 5,
       "favorite_weapon": "DMR",
       "favorite_weapon_kills": 357,
@@ -29664,16 +29664,16 @@
       "ids": [
         "MhKXaUXAYeMUc40z2SLqPw-rabe_Exa_nCbpeb4FuU8="
       ],
-      "last_seen": "2026-12-14T06:30:12.642",
+      "last_seen": "2026-12-14T06:59:19.484",
       "longest_ai_kill_m": 701,
       "longest_ai_kill_weapon": "DMR",
       "market_income": 3452664,
       "market_sales": 1421,
       "name": "Sisicek",
-      "vehicle_driver_entries": 897,
+      "vehicle_driver_entries": 902,
       "vehicle_passenger_entries": 2,
-      "vehicle_trip_straightline_m": 1456697.9,
-      "vehicle_trips": 594,
+      "vehicle_trip_straightline_m": 1459725.1,
+      "vehicle_trips": 597,
       "weapons": {
         ".50 Beowulf": 9,
         "AK-47 GHOUL": 1,
@@ -29685,6 +29685,7 @@
         "COLT M4A1 CUSTOM": 6,
         "CR-527": 22,
         "CR-550 Savanna": 64,
+        "Crossbow": 3,
         "DMR": 357,
         "Desert Tech MDRX": 2,
         "FX-45": 1,
@@ -29695,10 +29696,9 @@
         "Mlock-91": 1,
         "PKP Pecheneg SP": 12,
         "SG5-K": 3,
-        "SIG SAUER MCX VIRTUS": 96,
+        "SIG SAUER MCX VIRTUS": 101,
         "SK 59/66": 7,
-        "STEYR AUG A3": 38,
-        "Crossbow": 3
+        "STEYR AUG A3": 38
       },
       "weapon_master_kills": 357,
       "is_admin": false,
@@ -30504,11 +30504,11 @@
         "IFYKBgCxZJQ3hprTFzogUNIDUC6nkjgzny-7DtCxK2Y=",
         "2) (IFYKBgCxZJQ3hprTFzogUNIDUC6nkjgzny-7DtCxK2Y="
       ],
-      "last_seen": "2026-12-14T06:28:48.605",
+      "last_seen": "2026-12-14T06:33:57.990",
       "longest_ai_kill_m": 377,
       "longest_ai_kill_weapon": "Blaze",
-      "market_income": 1657798,
-      "market_sales": 982,
+      "market_income": 1657923,
+      "market_sales": 983,
       "name": "Vladomir Velik",
       "vehicle_driver_entries": 302,
       "vehicle_passenger_entries": 6,
@@ -30617,7 +30617,7 @@
       }
     },
     {
-      "ai_kills": 25,
+      "ai_kills": 26,
       "deaths": 0,
       "favorite_weapon": "CR-527",
       "favorite_weapon_kills": 10,
@@ -30625,18 +30625,18 @@
       "ids": [
         "XGbv_363dwNvHTf-KlvDskJAw4eKt1DbotAbVYXKGSs="
       ],
-      "last_seen": "2026-12-13T22:14:41.887",
+      "last_seen": "2026-12-14T06:59:00.577",
       "longest_ai_kill_m": 538,
       "longest_ai_kill_weapon": "Accuracy International AWM",
-      "market_income": 1165978,
-      "market_sales": 971,
+      "market_income": 1168553,
+      "market_sales": 974,
       "name": "Erix",
-      "vehicle_driver_entries": 295,
+      "vehicle_driver_entries": 299,
       "vehicle_passenger_entries": 7,
-      "vehicle_trip_straightline_m": 454058.6,
-      "vehicle_trips": 293,
+      "vehicle_trip_straightline_m": 461545.8,
+      "vehicle_trips": 297,
       "weapons": {
-        "Accuracy International AWM": 3,
+        "Accuracy International AWM": 4,
         "Blaze": 4,
         "CR-527": 10,
         "CR-550 Savanna": 4,
@@ -34006,7 +34006,7 @@
   ],
   "weapon_master": [
     {
-      "ai_kills": 731,
+      "ai_kills": 736,
       "deaths": 5,
       "favorite_weapon": "DMR",
       "favorite_weapon_kills": 357,
@@ -34014,16 +34014,16 @@
       "ids": [
         "MhKXaUXAYeMUc40z2SLqPw-rabe_Exa_nCbpeb4FuU8="
       ],
-      "last_seen": "2026-12-14T06:30:12.642",
+      "last_seen": "2026-12-14T06:59:19.484",
       "longest_ai_kill_m": 701,
       "longest_ai_kill_weapon": "DMR",
       "market_income": 3452664,
       "market_sales": 1421,
       "name": "Sisicek",
-      "vehicle_driver_entries": 897,
+      "vehicle_driver_entries": 902,
       "vehicle_passenger_entries": 2,
-      "vehicle_trip_straightline_m": 1456697.9,
-      "vehicle_trips": 594,
+      "vehicle_trip_straightline_m": 1459725.1,
+      "vehicle_trips": 597,
       "weapons": {
         ".50 Beowulf": 9,
         "AK-47 GHOUL": 1,
@@ -34035,6 +34035,7 @@
         "COLT M4A1 CUSTOM": 6,
         "CR-527": 22,
         "CR-550 Savanna": 64,
+        "Crossbow": 3,
         "DMR": 357,
         "Desert Tech MDRX": 2,
         "FX-45": 1,
@@ -34045,10 +34046,9 @@
         "Mlock-91": 1,
         "PKP Pecheneg SP": 12,
         "SG5-K": 3,
-        "SIG SAUER MCX VIRTUS": 96,
+        "SIG SAUER MCX VIRTUS": 101,
         "SK 59/66": 7,
-        "STEYR AUG A3": 38,
-        "Crossbow": 3
+        "STEYR AUG A3": 38
       },
       "weapon_master_kills": 357,
       "is_admin": false,
@@ -36068,11 +36068,11 @@
         "IFYKBgCxZJQ3hprTFzogUNIDUC6nkjgzny-7DtCxK2Y=",
         "2) (IFYKBgCxZJQ3hprTFzogUNIDUC6nkjgzny-7DtCxK2Y="
       ],
-      "last_seen": "2026-12-14T06:28:48.605",
+      "last_seen": "2026-12-14T06:33:57.990",
       "longest_ai_kill_m": 377,
       "longest_ai_kill_weapon": "Blaze",
-      "market_income": 1657798,
-      "market_sales": 982,
+      "market_income": 1657923,
+      "market_sales": 983,
       "name": "Vladomir Velik",
       "vehicle_driver_entries": 302,
       "vehicle_passenger_entries": 6,
@@ -38342,7 +38342,7 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 25,
+      "ai_kills": 26,
       "deaths": 0,
       "favorite_weapon": "CR-527",
       "favorite_weapon_kills": 10,
@@ -38350,18 +38350,18 @@
       "ids": [
         "XGbv_363dwNvHTf-KlvDskJAw4eKt1DbotAbVYXKGSs="
       ],
-      "last_seen": "2026-12-13T22:14:41.887",
+      "last_seen": "2026-12-14T06:59:00.577",
       "longest_ai_kill_m": 538,
       "longest_ai_kill_weapon": "Accuracy International AWM",
-      "market_income": 1165978,
-      "market_sales": 971,
+      "market_income": 1168553,
+      "market_sales": 974,
       "name": "Erix",
-      "vehicle_driver_entries": 295,
+      "vehicle_driver_entries": 299,
       "vehicle_passenger_entries": 7,
-      "vehicle_trip_straightline_m": 454058.6,
-      "vehicle_trips": 293,
+      "vehicle_trip_straightline_m": 461545.8,
+      "vehicle_trips": 297,
       "weapons": {
-        "Accuracy International AWM": 3,
+        "Accuracy International AWM": 4,
         "Blaze": 4,
         "CR-527": 10,
         "CR-550 Savanna": 4,
@@ -41844,7 +41844,7 @@
       }
     },
     {
-      "ai_kills": 731,
+      "ai_kills": 736,
       "deaths": 5,
       "favorite_weapon": "DMR",
       "favorite_weapon_kills": 357,
@@ -41852,16 +41852,16 @@
       "ids": [
         "MhKXaUXAYeMUc40z2SLqPw-rabe_Exa_nCbpeb4FuU8="
       ],
-      "last_seen": "2026-12-14T06:30:12.642",
+      "last_seen": "2026-12-14T06:59:19.484",
       "longest_ai_kill_m": 701,
       "longest_ai_kill_weapon": "DMR",
       "market_income": 3452664,
       "market_sales": 1421,
       "name": "Sisicek",
-      "vehicle_driver_entries": 897,
+      "vehicle_driver_entries": 902,
       "vehicle_passenger_entries": 2,
-      "vehicle_trip_straightline_m": 1456697.9,
-      "vehicle_trips": 594,
+      "vehicle_trip_straightline_m": 1459725.1,
+      "vehicle_trips": 597,
       "weapons": {
         ".50 Beowulf": 9,
         "AK-47 GHOUL": 1,
@@ -41873,6 +41873,7 @@
         "COLT M4A1 CUSTOM": 6,
         "CR-527": 22,
         "CR-550 Savanna": 64,
+        "Crossbow": 3,
         "DMR": 357,
         "Desert Tech MDRX": 2,
         "FX-45": 1,
@@ -41883,10 +41884,9 @@
         "Mlock-91": 1,
         "PKP Pecheneg SP": 12,
         "SG5-K": 3,
-        "SIG SAUER MCX VIRTUS": 96,
+        "SIG SAUER MCX VIRTUS": 101,
         "SK 59/66": 7,
-        "STEYR AUG A3": 38,
-        "Crossbow": 3
+        "STEYR AUG A3": 38
       },
       "weapon_master_kills": 357,
       "is_admin": false,
@@ -42137,11 +42137,11 @@
         "IFYKBgCxZJQ3hprTFzogUNIDUC6nkjgzny-7DtCxK2Y=",
         "2) (IFYKBgCxZJQ3hprTFzogUNIDUC6nkjgzny-7DtCxK2Y="
       ],
-      "last_seen": "2026-12-14T06:28:48.605",
+      "last_seen": "2026-12-14T06:33:57.990",
       "longest_ai_kill_m": 377,
       "longest_ai_kill_weapon": "Blaze",
-      "market_income": 1657798,
-      "market_sales": 982,
+      "market_income": 1657923,
+      "market_sales": 983,
       "name": "Vladomir Velik",
       "vehicle_driver_entries": 302,
       "vehicle_passenger_entries": 6,
@@ -42164,7 +42164,7 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 25,
+      "ai_kills": 26,
       "deaths": 0,
       "favorite_weapon": "CR-527",
       "favorite_weapon_kills": 10,
@@ -42172,18 +42172,18 @@
       "ids": [
         "XGbv_363dwNvHTf-KlvDskJAw4eKt1DbotAbVYXKGSs="
       ],
-      "last_seen": "2026-12-13T22:14:41.887",
+      "last_seen": "2026-12-14T06:59:00.577",
       "longest_ai_kill_m": 538,
       "longest_ai_kill_weapon": "Accuracy International AWM",
-      "market_income": 1165978,
-      "market_sales": 971,
+      "market_income": 1168553,
+      "market_sales": 974,
       "name": "Erix",
-      "vehicle_driver_entries": 295,
+      "vehicle_driver_entries": 299,
       "vehicle_passenger_entries": 7,
-      "vehicle_trip_straightline_m": 454058.6,
-      "vehicle_trips": 293,
+      "vehicle_trip_straightline_m": 461545.8,
+      "vehicle_trips": 297,
       "weapons": {
-        "Accuracy International AWM": 3,
+        "Accuracy International AWM": 4,
         "Blaze": 4,
         "CR-527": 10,
         "CR-550 Savanna": 4,
@@ -46391,7 +46391,7 @@
       }
     },
     {
-      "ai_kills": 731,
+      "ai_kills": 736,
       "deaths": 5,
       "favorite_weapon": "DMR",
       "favorite_weapon_kills": 357,
@@ -46399,16 +46399,16 @@
       "ids": [
         "MhKXaUXAYeMUc40z2SLqPw-rabe_Exa_nCbpeb4FuU8="
       ],
-      "last_seen": "2026-12-14T06:30:12.642",
+      "last_seen": "2026-12-14T06:59:19.484",
       "longest_ai_kill_m": 701,
       "longest_ai_kill_weapon": "DMR",
       "market_income": 3452664,
       "market_sales": 1421,
       "name": "Sisicek",
-      "vehicle_driver_entries": 897,
+      "vehicle_driver_entries": 902,
       "vehicle_passenger_entries": 2,
-      "vehicle_trip_straightline_m": 1456697.9,
-      "vehicle_trips": 594,
+      "vehicle_trip_straightline_m": 1459725.1,
+      "vehicle_trips": 597,
       "weapons": {
         ".50 Beowulf": 9,
         "AK-47 GHOUL": 1,
@@ -46420,6 +46420,7 @@
         "COLT M4A1 CUSTOM": 6,
         "CR-527": 22,
         "CR-550 Savanna": 64,
+        "Crossbow": 3,
         "DMR": 357,
         "Desert Tech MDRX": 2,
         "FX-45": 1,
@@ -46430,10 +46431,9 @@
         "Mlock-91": 1,
         "PKP Pecheneg SP": 12,
         "SG5-K": 3,
-        "SIG SAUER MCX VIRTUS": 96,
+        "SIG SAUER MCX VIRTUS": 101,
         "SK 59/66": 7,
-        "STEYR AUG A3": 38,
-        "Crossbow": 3
+        "STEYR AUG A3": 38
       },
       "weapon_master_kills": 357,
       "is_admin": false,
