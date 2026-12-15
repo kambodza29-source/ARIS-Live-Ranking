@@ -2,7 +2,7 @@
   "season_start": "2026-11-03",
   "player_count": 434,
   "staff_count": 7,
-  "updated_at_local": "15.12.2026 06:02",
+  "updated_at_local": "15.12.2026 06:31",
   "staff": [
     {
       "ai_kills": 14,
@@ -310,6 +310,60 @@
       }
     },
     {
+      "ai_kills": 779,
+      "deaths": 5,
+      "favorite_weapon": "DMR",
+      "favorite_weapon_kills": 357,
+      "first_seen": "2026-11-04T08:29:18.851",
+      "ids": [
+        "MhKXaUXAYeMUc40z2SLqPw-rabe_Exa_nCbpeb4FuU8="
+      ],
+      "last_seen": "2026-12-15T06:31:04.210",
+      "longest_ai_kill_m": 701,
+      "longest_ai_kill_weapon": "DMR",
+      "market_income": 3792137,
+      "market_sales": 1565,
+      "name": "Sisicek",
+      "vehicle_driver_entries": 974,
+      "vehicle_passenger_entries": 2,
+      "vehicle_trip_straightline_m": 1529147.7,
+      "vehicle_trips": 637,
+      "weapons": {
+        ".50 Beowulf": 14,
+        "AK-47 GHOUL": 1,
+        "Accuracy International AWM": 1,
+        "B&T APC223 PRO": 1,
+        "B&T APR338": 50,
+        "Barrett Model 98B": 2,
+        "Black Rain Ordnance Commando": 10,
+        "COLT M4A1 CUSTOM": 6,
+        "CR-527": 22,
+        "CR-550 Savanna": 64,
+        "Crossbow": 3,
+        "DMR": 357,
+        "Desert Tech MDRX": 2,
+        "FX-45": 1,
+        "HK G28": 11,
+        "KAS-74U": 1,
+        "LE-MAS": 1,
+        "M70 Tundra": 32,
+        "Mlock-91": 1,
+        "PKP Pecheneg SP": 12,
+        "SG5-K": 3,
+        "SIG SAUER MCX VIRTUS": 135,
+        "SK 59/66": 7,
+        "STEYR AUG A3": 42
+      },
+      "weapon_master_kills": 357,
+      "is_admin": false,
+      "aris_score": 260,
+      "aris_score_breakdown": {
+        "ai_hunter": 80,
+        "road_warrior": 80,
+        "weapon_master": 100
+      }
+    },
+    {
       "ai_kills": 776,
       "deaths": 8,
       "favorite_weapon": "LMT M900 DMR",
@@ -354,66 +408,12 @@
       },
       "weapon_master_kills": 312,
       "is_admin": false,
-      "aris_score": 300,
+      "aris_score": 290,
       "aris_score_breakdown": {
-        "ai_hunter": 80,
+        "ai_hunter": 70,
         "road_warrior": 50,
         "weapon_master": 70,
         "salesman": 100
-      }
-    },
-    {
-      "ai_kills": 775,
-      "deaths": 5,
-      "favorite_weapon": "DMR",
-      "favorite_weapon_kills": 357,
-      "first_seen": "2026-11-04T08:29:18.851",
-      "ids": [
-        "MhKXaUXAYeMUc40z2SLqPw-rabe_Exa_nCbpeb4FuU8="
-      ],
-      "last_seen": "2026-12-14T21:29:26.360",
-      "longest_ai_kill_m": 701,
-      "longest_ai_kill_weapon": "DMR",
-      "market_income": 3767737,
-      "market_sales": 1537,
-      "name": "Sisicek",
-      "vehicle_driver_entries": 970,
-      "vehicle_passenger_entries": 2,
-      "vehicle_trip_straightline_m": 1517078.1,
-      "vehicle_trips": 635,
-      "weapons": {
-        ".50 Beowulf": 11,
-        "AK-47 GHOUL": 1,
-        "Accuracy International AWM": 1,
-        "B&T APC223 PRO": 1,
-        "B&T APR338": 50,
-        "Barrett Model 98B": 2,
-        "Black Rain Ordnance Commando": 10,
-        "COLT M4A1 CUSTOM": 6,
-        "CR-527": 22,
-        "CR-550 Savanna": 64,
-        "Crossbow": 3,
-        "DMR": 357,
-        "Desert Tech MDRX": 2,
-        "FX-45": 1,
-        "HK G28": 11,
-        "KAS-74U": 1,
-        "LE-MAS": 1,
-        "M70 Tundra": 32,
-        "Mlock-91": 1,
-        "PKP Pecheneg SP": 12,
-        "SG5-K": 3,
-        "SIG SAUER MCX VIRTUS": 134,
-        "SK 59/66": 7,
-        "STEYR AUG A3": 42
-      },
-      "weapon_master_kills": 357,
-      "is_admin": false,
-      "aris_score": 250,
-      "aris_score_breakdown": {
-        "ai_hunter": 70,
-        "road_warrior": 80,
-        "weapon_master": 100
       }
     },
     {
@@ -1503,13 +1503,13 @@
       "ids": [
         "bvPSP7NqJ7NHusqLi6Zd_Chqn-lCc4buGoJ4Di_0zAQ="
       ],
-      "last_seen": "2026-12-15T05:52:01.329",
+      "last_seen": "2026-12-15T06:21:23.189",
       "longest_ai_kill_m": 700,
       "longest_ai_kill_weapon": "B&T APR338",
       "market_income": 238153,
       "market_sales": 251,
       "name": "BOT",
-      "vehicle_driver_entries": 157,
+      "vehicle_driver_entries": 158,
       "vehicle_passenger_entries": 0,
       "vehicle_trip_straightline_m": 166329.3,
       "vehicle_trips": 104,
@@ -5113,6 +5113,37 @@
     },
     {
       "ai_kills": 14,
+      "deaths": 0,
+      "favorite_weapon": "M70 Tundra",
+      "favorite_weapon_kills": 4,
+      "first_seen": "2026-11-08T02:06:14.631",
+      "ids": [
+        "Ff88sEbTx9W0alU6uy9hUk5Nhwgyuiv1vgQgdgGwVyY="
+      ],
+      "last_seen": "2026-12-15T06:31:06.879",
+      "longest_ai_kill_m": 459,
+      "longest_ai_kill_weapon": "M70 Tundra",
+      "market_income": 38538,
+      "market_sales": 37,
+      "name": "RACEMAN35 (2)",
+      "vehicle_driver_entries": 58,
+      "vehicle_passenger_entries": 0,
+      "vehicle_trip_straightline_m": 61479.6,
+      "vehicle_trips": 56,
+      "weapons": {
+        "Blaze": 2,
+        "M70 Tundra": 4,
+        "SK 59/66": 3,
+        "VSD": 1,
+        "AAC Honey Badger": 4
+      },
+      "weapon_master_kills": 4,
+      "is_admin": false,
+      "aris_score": 0,
+      "aris_score_breakdown": {}
+    },
+    {
+      "ai_kills": 14,
       "deaths": 1,
       "favorite_weapon": "Blaze",
       "favorite_weapon_kills": 7,
@@ -5492,36 +5523,6 @@
         "AUR AX": 2,
         "Cobalt Kinetics 27 Expert": 4,
         "DMR": 4
-      },
-      "weapon_master_kills": 4,
-      "is_admin": false,
-      "aris_score": 0,
-      "aris_score_breakdown": {}
-    },
-    {
-      "ai_kills": 10,
-      "deaths": 0,
-      "favorite_weapon": "M70 Tundra",
-      "favorite_weapon_kills": 4,
-      "first_seen": "2026-11-08T02:06:14.631",
-      "ids": [
-        "Ff88sEbTx9W0alU6uy9hUk5Nhwgyuiv1vgQgdgGwVyY="
-      ],
-      "last_seen": "2026-12-15T05:59:56.474",
-      "longest_ai_kill_m": 459,
-      "longest_ai_kill_weapon": "M70 Tundra",
-      "market_income": 38538,
-      "market_sales": 37,
-      "name": "RACEMAN35 (2)",
-      "vehicle_driver_entries": 54,
-      "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 58414.5,
-      "vehicle_trips": 51,
-      "weapons": {
-        "M70 Tundra": 4,
-        "SK 59/66": 3,
-        "Blaze": 2,
-        "VSD": 1
       },
       "weapon_master_kills": 4,
       "is_admin": false,
@@ -8487,7 +8488,7 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 775,
+      "ai_kills": 779,
       "deaths": 5,
       "favorite_weapon": "DMR",
       "favorite_weapon_kills": 357,
@@ -8495,18 +8496,18 @@
       "ids": [
         "MhKXaUXAYeMUc40z2SLqPw-rabe_Exa_nCbpeb4FuU8="
       ],
-      "last_seen": "2026-12-14T21:29:26.360",
+      "last_seen": "2026-12-15T06:31:04.210",
       "longest_ai_kill_m": 701,
       "longest_ai_kill_weapon": "DMR",
-      "market_income": 3767737,
-      "market_sales": 1537,
+      "market_income": 3792137,
+      "market_sales": 1565,
       "name": "Sisicek",
-      "vehicle_driver_entries": 970,
+      "vehicle_driver_entries": 974,
       "vehicle_passenger_entries": 2,
-      "vehicle_trip_straightline_m": 1517078.1,
-      "vehicle_trips": 635,
+      "vehicle_trip_straightline_m": 1529147.7,
+      "vehicle_trips": 637,
       "weapons": {
-        ".50 Beowulf": 11,
+        ".50 Beowulf": 14,
         "AK-47 GHOUL": 1,
         "Accuracy International AWM": 1,
         "B&T APC223 PRO": 1,
@@ -8527,15 +8528,15 @@
         "Mlock-91": 1,
         "PKP Pecheneg SP": 12,
         "SG5-K": 3,
-        "SIG SAUER MCX VIRTUS": 134,
+        "SIG SAUER MCX VIRTUS": 135,
         "SK 59/66": 7,
         "STEYR AUG A3": 42
       },
       "weapon_master_kills": 357,
       "is_admin": false,
-      "aris_score": 250,
+      "aris_score": 260,
       "aris_score_breakdown": {
-        "ai_hunter": 70,
+        "ai_hunter": 80,
         "road_warrior": 80,
         "weapon_master": 100
       }
@@ -8549,13 +8550,13 @@
       "ids": [
         "bvPSP7NqJ7NHusqLi6Zd_Chqn-lCc4buGoJ4Di_0zAQ="
       ],
-      "last_seen": "2026-12-15T05:52:01.329",
+      "last_seen": "2026-12-15T06:21:23.189",
       "longest_ai_kill_m": 700,
       "longest_ai_kill_weapon": "B&T APR338",
       "market_income": 238153,
       "market_sales": 251,
       "name": "BOT",
-      "vehicle_driver_entries": 157,
+      "vehicle_driver_entries": 158,
       "vehicle_passenger_entries": 0,
       "vehicle_trip_straightline_m": 166329.3,
       "vehicle_trips": 104,
@@ -9251,9 +9252,9 @@
       },
       "weapon_master_kills": 312,
       "is_admin": false,
-      "aris_score": 300,
+      "aris_score": 290,
       "aris_score_breakdown": {
-        "ai_hunter": 80,
+        "ai_hunter": 70,
         "road_warrior": 50,
         "weapon_master": 70,
         "salesman": 100
@@ -10266,7 +10267,7 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 10,
+      "ai_kills": 14,
       "deaths": 0,
       "favorite_weapon": "M70 Tundra",
       "favorite_weapon_kills": 4,
@@ -10274,21 +10275,22 @@
       "ids": [
         "Ff88sEbTx9W0alU6uy9hUk5Nhwgyuiv1vgQgdgGwVyY="
       ],
-      "last_seen": "2026-12-15T05:59:56.474",
+      "last_seen": "2026-12-15T06:31:06.879",
       "longest_ai_kill_m": 459,
       "longest_ai_kill_weapon": "M70 Tundra",
       "market_income": 38538,
       "market_sales": 37,
       "name": "RACEMAN35 (2)",
-      "vehicle_driver_entries": 54,
+      "vehicle_driver_entries": 58,
       "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 58414.5,
-      "vehicle_trips": 51,
+      "vehicle_trip_straightline_m": 61479.6,
+      "vehicle_trips": 56,
       "weapons": {
+        "Blaze": 2,
         "M70 Tundra": 4,
         "SK 59/66": 3,
-        "Blaze": 2,
-        "VSD": 1
+        "VSD": 1,
+        "AAC Honey Badger": 4
       },
       "weapon_master_kills": 4,
       "is_admin": false,
@@ -15757,9 +15759,9 @@
       },
       "weapon_master_kills": 312,
       "is_admin": false,
-      "aris_score": 300,
+      "aris_score": 290,
       "aris_score_breakdown": {
-        "ai_hunter": 80,
+        "ai_hunter": 70,
         "road_warrior": 50,
         "weapon_master": 70,
         "salesman": 100
@@ -16243,13 +16245,13 @@
       "ids": [
         "bvPSP7NqJ7NHusqLi6Zd_Chqn-lCc4buGoJ4Di_0zAQ="
       ],
-      "last_seen": "2026-12-15T05:52:01.329",
+      "last_seen": "2026-12-15T06:21:23.189",
       "longest_ai_kill_m": 700,
       "longest_ai_kill_weapon": "B&T APR338",
       "market_income": 238153,
       "market_sales": 251,
       "name": "BOT",
-      "vehicle_driver_entries": 157,
+      "vehicle_driver_entries": 158,
       "vehicle_passenger_entries": 0,
       "vehicle_trip_straightline_m": 166329.3,
       "vehicle_trips": 104,
@@ -16679,7 +16681,7 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 775,
+      "ai_kills": 779,
       "deaths": 5,
       "favorite_weapon": "DMR",
       "favorite_weapon_kills": 357,
@@ -16687,18 +16689,18 @@
       "ids": [
         "MhKXaUXAYeMUc40z2SLqPw-rabe_Exa_nCbpeb4FuU8="
       ],
-      "last_seen": "2026-12-14T21:29:26.360",
+      "last_seen": "2026-12-15T06:31:04.210",
       "longest_ai_kill_m": 701,
       "longest_ai_kill_weapon": "DMR",
-      "market_income": 3767737,
-      "market_sales": 1537,
+      "market_income": 3792137,
+      "market_sales": 1565,
       "name": "Sisicek",
-      "vehicle_driver_entries": 970,
+      "vehicle_driver_entries": 974,
       "vehicle_passenger_entries": 2,
-      "vehicle_trip_straightline_m": 1517078.1,
-      "vehicle_trips": 635,
+      "vehicle_trip_straightline_m": 1529147.7,
+      "vehicle_trips": 637,
       "weapons": {
-        ".50 Beowulf": 11,
+        ".50 Beowulf": 14,
         "AK-47 GHOUL": 1,
         "Accuracy International AWM": 1,
         "B&T APC223 PRO": 1,
@@ -16719,15 +16721,15 @@
         "Mlock-91": 1,
         "PKP Pecheneg SP": 12,
         "SG5-K": 3,
-        "SIG SAUER MCX VIRTUS": 134,
+        "SIG SAUER MCX VIRTUS": 135,
         "SK 59/66": 7,
         "STEYR AUG A3": 42
       },
       "weapon_master_kills": 357,
       "is_admin": false,
-      "aris_score": 250,
+      "aris_score": 260,
       "aris_score_breakdown": {
-        "ai_hunter": 70,
+        "ai_hunter": 80,
         "road_warrior": 80,
         "weapon_master": 100
       }
@@ -25265,9 +25267,9 @@
       },
       "weapon_master_kills": 312,
       "is_admin": false,
-      "aris_score": 300,
+      "aris_score": 290,
       "aris_score_breakdown": {
-        "ai_hunter": 80,
+        "ai_hunter": 70,
         "road_warrior": 50,
         "weapon_master": 70,
         "salesman": 100
@@ -25447,7 +25449,7 @@
       }
     },
     {
-      "ai_kills": 775,
+      "ai_kills": 779,
       "deaths": 5,
       "favorite_weapon": "DMR",
       "favorite_weapon_kills": 357,
@@ -25455,18 +25457,18 @@
       "ids": [
         "MhKXaUXAYeMUc40z2SLqPw-rabe_Exa_nCbpeb4FuU8="
       ],
-      "last_seen": "2026-12-14T21:29:26.360",
+      "last_seen": "2026-12-15T06:31:04.210",
       "longest_ai_kill_m": 701,
       "longest_ai_kill_weapon": "DMR",
-      "market_income": 3767737,
-      "market_sales": 1537,
+      "market_income": 3792137,
+      "market_sales": 1565,
       "name": "Sisicek",
-      "vehicle_driver_entries": 970,
+      "vehicle_driver_entries": 974,
       "vehicle_passenger_entries": 2,
-      "vehicle_trip_straightline_m": 1517078.1,
-      "vehicle_trips": 635,
+      "vehicle_trip_straightline_m": 1529147.7,
+      "vehicle_trips": 637,
       "weapons": {
-        ".50 Beowulf": 11,
+        ".50 Beowulf": 14,
         "AK-47 GHOUL": 1,
         "Accuracy International AWM": 1,
         "B&T APC223 PRO": 1,
@@ -25487,15 +25489,15 @@
         "Mlock-91": 1,
         "PKP Pecheneg SP": 12,
         "SG5-K": 3,
-        "SIG SAUER MCX VIRTUS": 134,
+        "SIG SAUER MCX VIRTUS": 135,
         "SK 59/66": 7,
         "STEYR AUG A3": 42
       },
       "weapon_master_kills": 357,
       "is_admin": false,
-      "aris_score": 250,
+      "aris_score": 260,
       "aris_score_breakdown": {
-        "ai_hunter": 70,
+        "ai_hunter": 80,
         "road_warrior": 80,
         "weapon_master": 100
       }
@@ -27344,13 +27346,13 @@
       "ids": [
         "bvPSP7NqJ7NHusqLi6Zd_Chqn-lCc4buGoJ4Di_0zAQ="
       ],
-      "last_seen": "2026-12-15T05:52:01.329",
+      "last_seen": "2026-12-15T06:21:23.189",
       "longest_ai_kill_m": 700,
       "longest_ai_kill_weapon": "B&T APR338",
       "market_income": 238153,
       "market_sales": 251,
       "name": "BOT",
-      "vehicle_driver_entries": 157,
+      "vehicle_driver_entries": 158,
       "vehicle_passenger_entries": 0,
       "vehicle_trip_straightline_m": 166329.3,
       "vehicle_trips": 104,
@@ -28487,7 +28489,7 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 10,
+      "ai_kills": 14,
       "deaths": 0,
       "favorite_weapon": "M70 Tundra",
       "favorite_weapon_kills": 4,
@@ -28495,21 +28497,22 @@
       "ids": [
         "Ff88sEbTx9W0alU6uy9hUk5Nhwgyuiv1vgQgdgGwVyY="
       ],
-      "last_seen": "2026-12-15T05:59:56.474",
+      "last_seen": "2026-12-15T06:31:06.879",
       "longest_ai_kill_m": 459,
       "longest_ai_kill_weapon": "M70 Tundra",
       "market_income": 38538,
       "market_sales": 37,
       "name": "RACEMAN35 (2)",
-      "vehicle_driver_entries": 54,
+      "vehicle_driver_entries": 58,
       "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 58414.5,
-      "vehicle_trips": 51,
+      "vehicle_trip_straightline_m": 61479.6,
+      "vehicle_trips": 56,
       "weapons": {
+        "Blaze": 2,
         "M70 Tundra": 4,
         "SK 59/66": 3,
-        "Blaze": 2,
-        "VSD": 1
+        "VSD": 1,
+        "AAC Honey Badger": 4
       },
       "weapon_master_kills": 4,
       "is_admin": false,
@@ -29869,7 +29872,7 @@
       }
     },
     {
-      "ai_kills": 775,
+      "ai_kills": 779,
       "deaths": 5,
       "favorite_weapon": "DMR",
       "favorite_weapon_kills": 357,
@@ -29877,18 +29880,18 @@
       "ids": [
         "MhKXaUXAYeMUc40z2SLqPw-rabe_Exa_nCbpeb4FuU8="
       ],
-      "last_seen": "2026-12-14T21:29:26.360",
+      "last_seen": "2026-12-15T06:31:04.210",
       "longest_ai_kill_m": 701,
       "longest_ai_kill_weapon": "DMR",
-      "market_income": 3767737,
-      "market_sales": 1537,
+      "market_income": 3792137,
+      "market_sales": 1565,
       "name": "Sisicek",
-      "vehicle_driver_entries": 970,
+      "vehicle_driver_entries": 974,
       "vehicle_passenger_entries": 2,
-      "vehicle_trip_straightline_m": 1517078.1,
-      "vehicle_trips": 635,
+      "vehicle_trip_straightline_m": 1529147.7,
+      "vehicle_trips": 637,
       "weapons": {
-        ".50 Beowulf": 11,
+        ".50 Beowulf": 14,
         "AK-47 GHOUL": 1,
         "Accuracy International AWM": 1,
         "B&T APC223 PRO": 1,
@@ -29909,15 +29912,15 @@
         "Mlock-91": 1,
         "PKP Pecheneg SP": 12,
         "SG5-K": 3,
-        "SIG SAUER MCX VIRTUS": 134,
+        "SIG SAUER MCX VIRTUS": 135,
         "SK 59/66": 7,
         "STEYR AUG A3": 42
       },
       "weapon_master_kills": 357,
       "is_admin": false,
-      "aris_score": 250,
+      "aris_score": 260,
       "aris_score_breakdown": {
-        "ai_hunter": 70,
+        "ai_hunter": 80,
         "road_warrior": 80,
         "weapon_master": 100
       }
@@ -30058,9 +30061,9 @@
       },
       "weapon_master_kills": 312,
       "is_admin": false,
-      "aris_score": 300,
+      "aris_score": 290,
       "aris_score_breakdown": {
-        "ai_hunter": 80,
+        "ai_hunter": 70,
         "road_warrior": 50,
         "weapon_master": 70,
         "salesman": 100
@@ -32050,13 +32053,13 @@
       "ids": [
         "bvPSP7NqJ7NHusqLi6Zd_Chqn-lCc4buGoJ4Di_0zAQ="
       ],
-      "last_seen": "2026-12-15T05:52:01.329",
+      "last_seen": "2026-12-15T06:21:23.189",
       "longest_ai_kill_m": 700,
       "longest_ai_kill_weapon": "B&T APR338",
       "market_income": 238153,
       "market_sales": 251,
       "name": "BOT",
-      "vehicle_driver_entries": 157,
+      "vehicle_driver_entries": 158,
       "vehicle_passenger_entries": 0,
       "vehicle_trip_straightline_m": 166329.3,
       "vehicle_trips": 104,
@@ -32539,7 +32542,7 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 10,
+      "ai_kills": 14,
       "deaths": 0,
       "favorite_weapon": "M70 Tundra",
       "favorite_weapon_kills": 4,
@@ -32547,21 +32550,22 @@
       "ids": [
         "Ff88sEbTx9W0alU6uy9hUk5Nhwgyuiv1vgQgdgGwVyY="
       ],
-      "last_seen": "2026-12-15T05:59:56.474",
+      "last_seen": "2026-12-15T06:31:06.879",
       "longest_ai_kill_m": 459,
       "longest_ai_kill_weapon": "M70 Tundra",
       "market_income": 38538,
       "market_sales": 37,
       "name": "RACEMAN35 (2)",
-      "vehicle_driver_entries": 54,
+      "vehicle_driver_entries": 58,
       "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 58414.5,
-      "vehicle_trips": 51,
+      "vehicle_trip_straightline_m": 61479.6,
+      "vehicle_trips": 56,
       "weapons": {
+        "Blaze": 2,
         "M70 Tundra": 4,
         "SK 59/66": 3,
-        "Blaze": 2,
-        "VSD": 1
+        "VSD": 1,
+        "AAC Honey Badger": 4
       },
       "weapon_master_kills": 4,
       "is_admin": false,
@@ -34260,7 +34264,7 @@
   ],
   "weapon_master": [
     {
-      "ai_kills": 775,
+      "ai_kills": 779,
       "deaths": 5,
       "favorite_weapon": "DMR",
       "favorite_weapon_kills": 357,
@@ -34268,18 +34272,18 @@
       "ids": [
         "MhKXaUXAYeMUc40z2SLqPw-rabe_Exa_nCbpeb4FuU8="
       ],
-      "last_seen": "2026-12-14T21:29:26.360",
+      "last_seen": "2026-12-15T06:31:04.210",
       "longest_ai_kill_m": 701,
       "longest_ai_kill_weapon": "DMR",
-      "market_income": 3767737,
-      "market_sales": 1537,
+      "market_income": 3792137,
+      "market_sales": 1565,
       "name": "Sisicek",
-      "vehicle_driver_entries": 970,
+      "vehicle_driver_entries": 974,
       "vehicle_passenger_entries": 2,
-      "vehicle_trip_straightline_m": 1517078.1,
-      "vehicle_trips": 635,
+      "vehicle_trip_straightline_m": 1529147.7,
+      "vehicle_trips": 637,
       "weapons": {
-        ".50 Beowulf": 11,
+        ".50 Beowulf": 14,
         "AK-47 GHOUL": 1,
         "Accuracy International AWM": 1,
         "B&T APC223 PRO": 1,
@@ -34300,15 +34304,15 @@
         "Mlock-91": 1,
         "PKP Pecheneg SP": 12,
         "SG5-K": 3,
-        "SIG SAUER MCX VIRTUS": 134,
+        "SIG SAUER MCX VIRTUS": 135,
         "SK 59/66": 7,
         "STEYR AUG A3": 42
       },
       "weapon_master_kills": 357,
       "is_admin": false,
-      "aris_score": 250,
+      "aris_score": 260,
       "aris_score_breakdown": {
-        "ai_hunter": 70,
+        "ai_hunter": 80,
         "road_warrior": 80,
         "weapon_master": 100
       }
@@ -34449,9 +34453,9 @@
       },
       "weapon_master_kills": 312,
       "is_admin": false,
-      "aris_score": 300,
+      "aris_score": 290,
       "aris_score_breakdown": {
-        "ai_hunter": 80,
+        "ai_hunter": 70,
         "road_warrior": 50,
         "weapon_master": 70,
         "salesman": 100
@@ -35848,13 +35852,13 @@
       "ids": [
         "bvPSP7NqJ7NHusqLi6Zd_Chqn-lCc4buGoJ4Di_0zAQ="
       ],
-      "last_seen": "2026-12-15T05:52:01.329",
+      "last_seen": "2026-12-15T06:21:23.189",
       "longest_ai_kill_m": 700,
       "longest_ai_kill_weapon": "B&T APR338",
       "market_income": 238153,
       "market_sales": 251,
       "name": "BOT",
-      "vehicle_driver_entries": 157,
+      "vehicle_driver_entries": 158,
       "vehicle_passenger_entries": 0,
       "vehicle_trip_straightline_m": 166329.3,
       "vehicle_trips": 104,
@@ -39947,7 +39951,7 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 10,
+      "ai_kills": 14,
       "deaths": 0,
       "favorite_weapon": "M70 Tundra",
       "favorite_weapon_kills": 4,
@@ -39955,21 +39959,22 @@
       "ids": [
         "Ff88sEbTx9W0alU6uy9hUk5Nhwgyuiv1vgQgdgGwVyY="
       ],
-      "last_seen": "2026-12-15T05:59:56.474",
+      "last_seen": "2026-12-15T06:31:06.879",
       "longest_ai_kill_m": 459,
       "longest_ai_kill_weapon": "M70 Tundra",
       "market_income": 38538,
       "market_sales": 37,
       "name": "RACEMAN35 (2)",
-      "vehicle_driver_entries": 54,
+      "vehicle_driver_entries": 58,
       "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 58414.5,
-      "vehicle_trips": 51,
+      "vehicle_trip_straightline_m": 61479.6,
+      "vehicle_trips": 56,
       "weapons": {
+        "Blaze": 2,
         "M70 Tundra": 4,
         "SK 59/66": 3,
-        "Blaze": 2,
-        "VSD": 1
+        "VSD": 1,
+        "AAC Honey Badger": 4
       },
       "weapon_master_kills": 4,
       "is_admin": false,
@@ -41627,9 +41632,9 @@
       },
       "weapon_master_kills": 312,
       "is_admin": false,
-      "aris_score": 300,
+      "aris_score": 290,
       "aris_score_breakdown": {
-        "ai_hunter": 80,
+        "ai_hunter": 70,
         "road_warrior": 50,
         "weapon_master": 70,
         "salesman": 100
@@ -42127,7 +42132,7 @@
       }
     },
     {
-      "ai_kills": 775,
+      "ai_kills": 779,
       "deaths": 5,
       "favorite_weapon": "DMR",
       "favorite_weapon_kills": 357,
@@ -42135,18 +42140,18 @@
       "ids": [
         "MhKXaUXAYeMUc40z2SLqPw-rabe_Exa_nCbpeb4FuU8="
       ],
-      "last_seen": "2026-12-14T21:29:26.360",
+      "last_seen": "2026-12-15T06:31:04.210",
       "longest_ai_kill_m": 701,
       "longest_ai_kill_weapon": "DMR",
-      "market_income": 3767737,
-      "market_sales": 1537,
+      "market_income": 3792137,
+      "market_sales": 1565,
       "name": "Sisicek",
-      "vehicle_driver_entries": 970,
+      "vehicle_driver_entries": 974,
       "vehicle_passenger_entries": 2,
-      "vehicle_trip_straightline_m": 1517078.1,
-      "vehicle_trips": 635,
+      "vehicle_trip_straightline_m": 1529147.7,
+      "vehicle_trips": 637,
       "weapons": {
-        ".50 Beowulf": 11,
+        ".50 Beowulf": 14,
         "AK-47 GHOUL": 1,
         "Accuracy International AWM": 1,
         "B&T APC223 PRO": 1,
@@ -42167,15 +42172,15 @@
         "Mlock-91": 1,
         "PKP Pecheneg SP": 12,
         "SG5-K": 3,
-        "SIG SAUER MCX VIRTUS": 134,
+        "SIG SAUER MCX VIRTUS": 135,
         "SK 59/66": 7,
         "STEYR AUG A3": 42
       },
       "weapon_master_kills": 357,
       "is_admin": false,
-      "aris_score": 250,
+      "aris_score": 260,
       "aris_score_breakdown": {
-        "ai_hunter": 70,
+        "ai_hunter": 80,
         "road_warrior": 80,
         "weapon_master": 100
       }
@@ -43785,13 +43790,13 @@
       "ids": [
         "bvPSP7NqJ7NHusqLi6Zd_Chqn-lCc4buGoJ4Di_0zAQ="
       ],
-      "last_seen": "2026-12-15T05:52:01.329",
+      "last_seen": "2026-12-15T06:21:23.189",
       "longest_ai_kill_m": 700,
       "longest_ai_kill_weapon": "B&T APR338",
       "market_income": 238153,
       "market_sales": 251,
       "name": "BOT",
-      "vehicle_driver_entries": 157,
+      "vehicle_driver_entries": 158,
       "vehicle_passenger_entries": 0,
       "vehicle_trip_straightline_m": 166329.3,
       "vehicle_trips": 104,
@@ -45225,7 +45230,7 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 10,
+      "ai_kills": 14,
       "deaths": 0,
       "favorite_weapon": "M70 Tundra",
       "favorite_weapon_kills": 4,
@@ -45233,21 +45238,22 @@
       "ids": [
         "Ff88sEbTx9W0alU6uy9hUk5Nhwgyuiv1vgQgdgGwVyY="
       ],
-      "last_seen": "2026-12-15T05:59:56.474",
+      "last_seen": "2026-12-15T06:31:06.879",
       "longest_ai_kill_m": 459,
       "longest_ai_kill_weapon": "M70 Tundra",
       "market_income": 38538,
       "market_sales": 37,
       "name": "RACEMAN35 (2)",
-      "vehicle_driver_entries": 54,
+      "vehicle_driver_entries": 58,
       "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 58414.5,
-      "vehicle_trips": 51,
+      "vehicle_trip_straightline_m": 61479.6,
+      "vehicle_trips": 56,
       "weapons": {
+        "Blaze": 2,
         "M70 Tundra": 4,
         "SK 59/66": 3,
-        "Blaze": 2,
-        "VSD": 1
+        "VSD": 1,
+        "AAC Honey Badger": 4
       },
       "weapon_master_kills": 4,
       "is_admin": false,
@@ -46634,9 +46640,9 @@
       },
       "weapon_master_kills": 312,
       "is_admin": false,
-      "aris_score": 300,
+      "aris_score": 290,
       "aris_score_breakdown": {
-        "ai_hunter": 80,
+        "ai_hunter": 70,
         "road_warrior": 50,
         "weapon_master": 70,
         "salesman": 100
@@ -46736,7 +46742,7 @@
       }
     },
     {
-      "ai_kills": 775,
+      "ai_kills": 779,
       "deaths": 5,
       "favorite_weapon": "DMR",
       "favorite_weapon_kills": 357,
@@ -46744,18 +46750,18 @@
       "ids": [
         "MhKXaUXAYeMUc40z2SLqPw-rabe_Exa_nCbpeb4FuU8="
       ],
-      "last_seen": "2026-12-14T21:29:26.360",
+      "last_seen": "2026-12-15T06:31:04.210",
       "longest_ai_kill_m": 701,
       "longest_ai_kill_weapon": "DMR",
-      "market_income": 3767737,
-      "market_sales": 1537,
+      "market_income": 3792137,
+      "market_sales": 1565,
       "name": "Sisicek",
-      "vehicle_driver_entries": 970,
+      "vehicle_driver_entries": 974,
       "vehicle_passenger_entries": 2,
-      "vehicle_trip_straightline_m": 1517078.1,
-      "vehicle_trips": 635,
+      "vehicle_trip_straightline_m": 1529147.7,
+      "vehicle_trips": 637,
       "weapons": {
-        ".50 Beowulf": 11,
+        ".50 Beowulf": 14,
         "AK-47 GHOUL": 1,
         "Accuracy International AWM": 1,
         "B&T APC223 PRO": 1,
@@ -46776,15 +46782,15 @@
         "Mlock-91": 1,
         "PKP Pecheneg SP": 12,
         "SG5-K": 3,
-        "SIG SAUER MCX VIRTUS": 134,
+        "SIG SAUER MCX VIRTUS": 135,
         "SK 59/66": 7,
         "STEYR AUG A3": 42
       },
       "weapon_master_kills": 357,
       "is_admin": false,
-      "aris_score": 250,
+      "aris_score": 260,
       "aris_score_breakdown": {
-        "ai_hunter": 70,
+        "ai_hunter": 80,
         "road_warrior": 80,
         "weapon_master": 100
       }
