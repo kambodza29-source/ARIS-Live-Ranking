@@ -2,7 +2,7 @@
   "season_start": "2026-11-03",
   "player_count": 448,
   "staff_count": 7,
-  "updated_at_local": "18.12.2026 09:01",
+  "updated_at_local": "18.12.2026 09:31",
   "staff": [
     {
       "ai_kills": 14,
@@ -1220,16 +1220,16 @@
       "ids": [
         "ANEwJ5ZmW1hMrJh6f_mGM-UhDAjaCXCi9kGxKLmhzP4="
       ],
-      "last_seen": "2026-12-18T08:58:27.535",
+      "last_seen": "2026-12-18T09:29:04.762",
       "longest_ai_kill_m": 659,
       "longest_ai_kill_weapon": "VSD",
-      "market_income": 14739231,
-      "market_sales": 705,
+      "market_income": 15244231,
+      "market_sales": 706,
       "name": "Dead3y3_CZE",
-      "vehicle_driver_entries": 620,
+      "vehicle_driver_entries": 624,
       "vehicle_passenger_entries": 5,
-      "vehicle_trip_straightline_m": 1281502.8,
-      "vehicle_trips": 614,
+      "vehicle_trip_straightline_m": 1285577.1,
+      "vehicle_trips": 618,
       "weapons": {
         "AKMN": 43,
         "BK-18": 8,
@@ -1671,12 +1671,12 @@
         "FN SCAR-H MK17 MOD O TAN": 16,
         "KAS-74U": 1,
         "M70 Tundra": 10,
+        "MK 14 Enhanced Battle Rifle": 3,
         "Pioneer": 1,
         "SIG SAUER MCX RAPTOR": 45,
         "SK 59/66": 9,
         "USG-45": 1,
-        "XRK M4": 13,
-        "MK 14 Enhanced Battle Rifle": 3
+        "XRK M4": 13
       },
       "weapon_master_kills": 73,
       "is_admin": false,
@@ -2249,13 +2249,13 @@
       "ids": [
         "BuzfqDq1GQWIpWKK63yd-2QxlIwnfRbKR4NSiYlobZE="
       ],
-      "last_seen": "2026-12-18T08:36:44.542",
+      "last_seen": "2026-12-18T09:30:34.960",
       "longest_ai_kill_m": 597,
       "longest_ai_kill_weapon": "M70 Tundra",
       "market_income": 684746,
       "market_sales": 809,
       "name": "Zerinko",
-      "vehicle_driver_entries": 446,
+      "vehicle_driver_entries": 448,
       "vehicle_passenger_entries": 2,
       "vehicle_trip_straightline_m": 336704.2,
       "vehicle_trips": 239,
@@ -3024,6 +3024,43 @@
     },
     {
       "ai_kills": 57,
+      "deaths": 7,
+      "favorite_weapon": "Blaze",
+      "favorite_weapon_kills": 29,
+      "first_seen": "2026-11-29T21:02:07.342",
+      "ids": [
+        "vhB9DLCDVgsZ26ECgD7d-fGXqirDYZqb_ZG1Wwqv9ZM=",
+        "siECS_bPXgDdHIeqyX8HZZYzYaCPp3OfDrgg2SKzwVU="
+      ],
+      "last_seen": "2026-12-18T09:25:33.285",
+      "longest_ai_kill_m": 332,
+      "longest_ai_kill_weapon": "K14",
+      "market_income": 5508,
+      "market_sales": 9,
+      "name": "hipik",
+      "vehicle_driver_entries": 0,
+      "vehicle_passenger_entries": 0,
+      "vehicle_trip_straightline_m": 0.0,
+      "vehicle_trips": 0,
+      "weapons": {
+        "BK-18": 1,
+        "Blaze": 29,
+        "CR-527": 7,
+        "Deagle": 1,
+        "IJ-70": 2,
+        "K14": 3,
+        "KAS-74U": 3,
+        "Mosin 91/30": 4,
+        "SG5-K": 3,
+        "SK 59/66": 4
+      },
+      "weapon_master_kills": 29,
+      "is_admin": false,
+      "aris_score": 0,
+      "aris_score_breakdown": {}
+    },
+    {
+      "ai_kills": 57,
       "deaths": 1,
       "favorite_weapon": "SCR 16",
       "favorite_weapon_kills": 18,
@@ -3052,6 +3089,36 @@
         "SCR 16": 18
       },
       "weapon_master_kills": 18,
+      "is_admin": false,
+      "aris_score": 0,
+      "aris_score_breakdown": {}
+    },
+    {
+      "ai_kills": 56,
+      "deaths": 3,
+      "favorite_weapon": "Pioneer",
+      "favorite_weapon_kills": 24,
+      "first_seen": "2026-11-03T22:40:46.186",
+      "ids": [
+        "n6fKnhNnZBWXsrLA4DP2rHyYwQfVDb58TSgTTVfZ9ew="
+      ],
+      "last_seen": "2026-12-18T09:22:35.581",
+      "longest_ai_kill_m": 439,
+      "longest_ai_kill_weapon": "CR-527",
+      "market_income": 103377,
+      "market_sales": 52,
+      "name": "PapiCZ",
+      "vehicle_driver_entries": 34,
+      "vehicle_passenger_entries": 0,
+      "vehicle_trip_straightline_m": 50034.5,
+      "vehicle_trips": 23,
+      "weapons": {
+        "CR-527": 23,
+        "Pioneer": 24,
+        "Revolver": 1,
+        "SS2-V5 A1": 8
+      },
+      "weapon_master_kills": 24,
       "is_admin": false,
       "aris_score": 0,
       "aris_score_breakdown": {}
@@ -3150,73 +3217,6 @@
         "Revolver": 1
       },
       "weapon_master_kills": 29,
-      "is_admin": false,
-      "aris_score": 0,
-      "aris_score_breakdown": {}
-    },
-    {
-      "ai_kills": 53,
-      "deaths": 7,
-      "favorite_weapon": "Blaze",
-      "favorite_weapon_kills": 29,
-      "first_seen": "2026-11-29T21:02:07.342",
-      "ids": [
-        "vhB9DLCDVgsZ26ECgD7d-fGXqirDYZqb_ZG1Wwqv9ZM=",
-        "siECS_bPXgDdHIeqyX8HZZYzYaCPp3OfDrgg2SKzwVU="
-      ],
-      "last_seen": "2026-12-18T07:13:26.772",
-      "longest_ai_kill_m": 332,
-      "longest_ai_kill_weapon": "K14",
-      "market_income": 5508,
-      "market_sales": 9,
-      "name": "hipik",
-      "vehicle_driver_entries": 0,
-      "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 0.0,
-      "vehicle_trips": 0,
-      "weapons": {
-        "BK-18": 1,
-        "Blaze": 29,
-        "CR-527": 7,
-        "Deagle": 1,
-        "IJ-70": 2,
-        "K14": 3,
-        "KAS-74U": 2,
-        "Mosin 91/30": 1,
-        "SG5-K": 3,
-        "SK 59/66": 4
-      },
-      "weapon_master_kills": 29,
-      "is_admin": false,
-      "aris_score": 0,
-      "aris_score_breakdown": {}
-    },
-    {
-      "ai_kills": 53,
-      "deaths": 3,
-      "favorite_weapon": "CR-527",
-      "favorite_weapon_kills": 23,
-      "first_seen": "2026-11-03T22:40:46.186",
-      "ids": [
-        "n6fKnhNnZBWXsrLA4DP2rHyYwQfVDb58TSgTTVfZ9ew="
-      ],
-      "last_seen": "2026-12-18T08:24:02.795",
-      "longest_ai_kill_m": 439,
-      "longest_ai_kill_weapon": "CR-527",
-      "market_income": 103377,
-      "market_sales": 52,
-      "name": "PapiCZ",
-      "vehicle_driver_entries": 32,
-      "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 47597.4,
-      "vehicle_trips": 22,
-      "weapons": {
-        "CR-527": 23,
-        "Pioneer": 21,
-        "Revolver": 1,
-        "SS2-V5 A1": 8
-      },
-      "weapon_master_kills": 23,
       "is_admin": false,
       "aris_score": 0,
       "aris_score_breakdown": {}
@@ -8966,12 +8966,12 @@
         "FN SCAR-H MK17 MOD O TAN": 16,
         "KAS-74U": 1,
         "M70 Tundra": 10,
+        "MK 14 Enhanced Battle Rifle": 3,
         "Pioneer": 1,
         "SIG SAUER MCX RAPTOR": 45,
         "SK 59/66": 9,
         "USG-45": 1,
-        "XRK M4": 13,
-        "MK 14 Enhanced Battle Rifle": 3
+        "XRK M4": 13
       },
       "weapon_master_kills": 73,
       "is_admin": false,
@@ -9308,16 +9308,16 @@
       "ids": [
         "ANEwJ5ZmW1hMrJh6f_mGM-UhDAjaCXCi9kGxKLmhzP4="
       ],
-      "last_seen": "2026-12-18T08:58:27.535",
+      "last_seen": "2026-12-18T09:29:04.762",
       "longest_ai_kill_m": 659,
       "longest_ai_kill_weapon": "VSD",
-      "market_income": 14739231,
-      "market_sales": 705,
+      "market_income": 15244231,
+      "market_sales": 706,
       "name": "Dead3y3_CZE",
-      "vehicle_driver_entries": 620,
+      "vehicle_driver_entries": 624,
       "vehicle_passenger_entries": 5,
-      "vehicle_trip_straightline_m": 1281502.8,
-      "vehicle_trips": 614,
+      "vehicle_trip_straightline_m": 1285577.1,
+      "vehicle_trips": 618,
       "weapons": {
         "AKMN": 43,
         "BK-18": 8,
@@ -9870,13 +9870,13 @@
       "ids": [
         "BuzfqDq1GQWIpWKK63yd-2QxlIwnfRbKR4NSiYlobZE="
       ],
-      "last_seen": "2026-12-18T08:36:44.542",
+      "last_seen": "2026-12-18T09:30:34.960",
       "longest_ai_kill_m": 597,
       "longest_ai_kill_weapon": "M70 Tundra",
       "market_income": 684746,
       "market_sales": 809,
       "name": "Zerinko",
-      "vehicle_driver_entries": 446,
+      "vehicle_driver_entries": 448,
       "vehicle_passenger_entries": 2,
       "vehicle_trip_straightline_m": 336704.2,
       "vehicle_trips": 239,
@@ -10759,31 +10759,31 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 53,
+      "ai_kills": 56,
       "deaths": 3,
-      "favorite_weapon": "CR-527",
-      "favorite_weapon_kills": 23,
+      "favorite_weapon": "Pioneer",
+      "favorite_weapon_kills": 24,
       "first_seen": "2026-11-03T22:40:46.186",
       "ids": [
         "n6fKnhNnZBWXsrLA4DP2rHyYwQfVDb58TSgTTVfZ9ew="
       ],
-      "last_seen": "2026-12-18T08:24:02.795",
+      "last_seen": "2026-12-18T09:22:35.581",
       "longest_ai_kill_m": 439,
       "longest_ai_kill_weapon": "CR-527",
       "market_income": 103377,
       "market_sales": 52,
       "name": "PapiCZ",
-      "vehicle_driver_entries": 32,
+      "vehicle_driver_entries": 34,
       "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 47597.4,
-      "vehicle_trips": 22,
+      "vehicle_trip_straightline_m": 50034.5,
+      "vehicle_trips": 23,
       "weapons": {
         "CR-527": 23,
-        "Pioneer": 21,
+        "Pioneer": 24,
         "Revolver": 1,
         "SS2-V5 A1": 8
       },
-      "weapon_master_kills": 23,
+      "weapon_master_kills": 24,
       "is_admin": false,
       "aris_score": 0,
       "aris_score_breakdown": {}
@@ -11754,7 +11754,7 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 53,
+      "ai_kills": 57,
       "deaths": 7,
       "favorite_weapon": "Blaze",
       "favorite_weapon_kills": 29,
@@ -11763,7 +11763,7 @@
         "vhB9DLCDVgsZ26ECgD7d-fGXqirDYZqb_ZG1Wwqv9ZM=",
         "siECS_bPXgDdHIeqyX8HZZYzYaCPp3OfDrgg2SKzwVU="
       ],
-      "last_seen": "2026-12-18T07:13:26.772",
+      "last_seen": "2026-12-18T09:25:33.285",
       "longest_ai_kill_m": 332,
       "longest_ai_kill_weapon": "K14",
       "market_income": 5508,
@@ -11780,8 +11780,8 @@
         "Deagle": 1,
         "IJ-70": 2,
         "K14": 3,
-        "KAS-74U": 2,
-        "Mosin 91/30": 1,
+        "KAS-74U": 3,
+        "Mosin 91/30": 4,
         "SG5-K": 3,
         "SK 59/66": 4
       },
@@ -16366,7 +16366,7 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 53,
+      "ai_kills": 57,
       "deaths": 7,
       "favorite_weapon": "Blaze",
       "favorite_weapon_kills": 29,
@@ -16375,7 +16375,7 @@
         "vhB9DLCDVgsZ26ECgD7d-fGXqirDYZqb_ZG1Wwqv9ZM=",
         "siECS_bPXgDdHIeqyX8HZZYzYaCPp3OfDrgg2SKzwVU="
       ],
-      "last_seen": "2026-12-18T07:13:26.772",
+      "last_seen": "2026-12-18T09:25:33.285",
       "longest_ai_kill_m": 332,
       "longest_ai_kill_weapon": "K14",
       "market_income": 5508,
@@ -16392,8 +16392,8 @@
         "Deagle": 1,
         "IJ-70": 2,
         "K14": 3,
-        "KAS-74U": 2,
-        "Mosin 91/30": 1,
+        "KAS-74U": 3,
+        "Mosin 91/30": 4,
         "SG5-K": 3,
         "SK 59/66": 4
       },
@@ -17094,12 +17094,12 @@
         "FN SCAR-H MK17 MOD O TAN": 16,
         "KAS-74U": 1,
         "M70 Tundra": 10,
+        "MK 14 Enhanced Battle Rifle": 3,
         "Pioneer": 1,
         "SIG SAUER MCX RAPTOR": 45,
         "SK 59/66": 9,
         "USG-45": 1,
-        "XRK M4": 13,
-        "MK 14 Enhanced Battle Rifle": 3
+        "XRK M4": 13
       },
       "weapon_master_kills": 73,
       "is_admin": false,
@@ -17511,16 +17511,16 @@
       "ids": [
         "ANEwJ5ZmW1hMrJh6f_mGM-UhDAjaCXCi9kGxKLmhzP4="
       ],
-      "last_seen": "2026-12-18T08:58:27.535",
+      "last_seen": "2026-12-18T09:29:04.762",
       "longest_ai_kill_m": 659,
       "longest_ai_kill_weapon": "VSD",
-      "market_income": 14739231,
-      "market_sales": 705,
+      "market_income": 15244231,
+      "market_sales": 706,
       "name": "Dead3y3_CZE",
-      "vehicle_driver_entries": 620,
+      "vehicle_driver_entries": 624,
       "vehicle_passenger_entries": 5,
-      "vehicle_trip_straightline_m": 1281502.8,
-      "vehicle_trips": 614,
+      "vehicle_trip_straightline_m": 1285577.1,
+      "vehicle_trips": 618,
       "weapons": {
         "AKMN": 43,
         "BK-18": 8,
@@ -18919,31 +18919,31 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 53,
+      "ai_kills": 56,
       "deaths": 3,
-      "favorite_weapon": "CR-527",
-      "favorite_weapon_kills": 23,
+      "favorite_weapon": "Pioneer",
+      "favorite_weapon_kills": 24,
       "first_seen": "2026-11-03T22:40:46.186",
       "ids": [
         "n6fKnhNnZBWXsrLA4DP2rHyYwQfVDb58TSgTTVfZ9ew="
       ],
-      "last_seen": "2026-12-18T08:24:02.795",
+      "last_seen": "2026-12-18T09:22:35.581",
       "longest_ai_kill_m": 439,
       "longest_ai_kill_weapon": "CR-527",
       "market_income": 103377,
       "market_sales": 52,
       "name": "PapiCZ",
-      "vehicle_driver_entries": 32,
+      "vehicle_driver_entries": 34,
       "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 47597.4,
-      "vehicle_trips": 22,
+      "vehicle_trip_straightline_m": 50034.5,
+      "vehicle_trips": 23,
       "weapons": {
         "CR-527": 23,
-        "Pioneer": 21,
+        "Pioneer": 24,
         "Revolver": 1,
         "SS2-V5 A1": 8
       },
-      "weapon_master_kills": 23,
+      "weapon_master_kills": 24,
       "is_admin": false,
       "aris_score": 0,
       "aris_score_breakdown": {}
@@ -19263,13 +19263,13 @@
       "ids": [
         "BuzfqDq1GQWIpWKK63yd-2QxlIwnfRbKR4NSiYlobZE="
       ],
-      "last_seen": "2026-12-18T08:36:44.542",
+      "last_seen": "2026-12-18T09:30:34.960",
       "longest_ai_kill_m": 597,
       "longest_ai_kill_weapon": "M70 Tundra",
       "market_income": 684746,
       "market_sales": 809,
       "name": "Zerinko",
-      "vehicle_driver_entries": 446,
+      "vehicle_driver_entries": 448,
       "vehicle_passenger_entries": 2,
       "vehicle_trip_straightline_m": 336704.2,
       "vehicle_trips": 239,
@@ -25926,16 +25926,16 @@
       "ids": [
         "ANEwJ5ZmW1hMrJh6f_mGM-UhDAjaCXCi9kGxKLmhzP4="
       ],
-      "last_seen": "2026-12-18T08:58:27.535",
+      "last_seen": "2026-12-18T09:29:04.762",
       "longest_ai_kill_m": 659,
       "longest_ai_kill_weapon": "VSD",
-      "market_income": 14739231,
-      "market_sales": 705,
+      "market_income": 15244231,
+      "market_sales": 706,
       "name": "Dead3y3_CZE",
-      "vehicle_driver_entries": 620,
+      "vehicle_driver_entries": 624,
       "vehicle_passenger_entries": 5,
-      "vehicle_trip_straightline_m": 1281502.8,
-      "vehicle_trips": 614,
+      "vehicle_trip_straightline_m": 1285577.1,
+      "vehicle_trips": 618,
       "weapons": {
         "AKMN": 43,
         "BK-18": 8,
@@ -27493,12 +27493,12 @@
         "FN SCAR-H MK17 MOD O TAN": 16,
         "KAS-74U": 1,
         "M70 Tundra": 10,
+        "MK 14 Enhanced Battle Rifle": 3,
         "Pioneer": 1,
         "SIG SAUER MCX RAPTOR": 45,
         "SK 59/66": 9,
         "USG-45": 1,
-        "XRK M4": 13,
-        "MK 14 Enhanced Battle Rifle": 3
+        "XRK M4": 13
       },
       "weapon_master_kills": 73,
       "is_admin": false,
@@ -27707,13 +27707,13 @@
       "ids": [
         "BuzfqDq1GQWIpWKK63yd-2QxlIwnfRbKR4NSiYlobZE="
       ],
-      "last_seen": "2026-12-18T08:36:44.542",
+      "last_seen": "2026-12-18T09:30:34.960",
       "longest_ai_kill_m": 597,
       "longest_ai_kill_weapon": "M70 Tundra",
       "market_income": 684746,
       "market_sales": 809,
       "name": "Zerinko",
-      "vehicle_driver_entries": 446,
+      "vehicle_driver_entries": 448,
       "vehicle_passenger_entries": 2,
       "vehicle_trip_straightline_m": 336704.2,
       "vehicle_trips": 239,
@@ -28818,31 +28818,31 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 53,
+      "ai_kills": 56,
       "deaths": 3,
-      "favorite_weapon": "CR-527",
-      "favorite_weapon_kills": 23,
+      "favorite_weapon": "Pioneer",
+      "favorite_weapon_kills": 24,
       "first_seen": "2026-11-03T22:40:46.186",
       "ids": [
         "n6fKnhNnZBWXsrLA4DP2rHyYwQfVDb58TSgTTVfZ9ew="
       ],
-      "last_seen": "2026-12-18T08:24:02.795",
+      "last_seen": "2026-12-18T09:22:35.581",
       "longest_ai_kill_m": 439,
       "longest_ai_kill_weapon": "CR-527",
       "market_income": 103377,
       "market_sales": 52,
       "name": "PapiCZ",
-      "vehicle_driver_entries": 32,
+      "vehicle_driver_entries": 34,
       "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 47597.4,
-      "vehicle_trips": 22,
+      "vehicle_trip_straightline_m": 50034.5,
+      "vehicle_trips": 23,
       "weapons": {
         "CR-527": 23,
-        "Pioneer": 21,
+        "Pioneer": 24,
         "Revolver": 1,
         "SS2-V5 A1": 8
       },
-      "weapon_master_kills": 23,
+      "weapon_master_kills": 24,
       "is_admin": false,
       "aris_score": 0,
       "aris_score_breakdown": {}
@@ -30322,7 +30322,7 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 53,
+      "ai_kills": 57,
       "deaths": 7,
       "favorite_weapon": "Blaze",
       "favorite_weapon_kills": 29,
@@ -30331,7 +30331,7 @@
         "vhB9DLCDVgsZ26ECgD7d-fGXqirDYZqb_ZG1Wwqv9ZM=",
         "siECS_bPXgDdHIeqyX8HZZYzYaCPp3OfDrgg2SKzwVU="
       ],
-      "last_seen": "2026-12-18T07:13:26.772",
+      "last_seen": "2026-12-18T09:25:33.285",
       "longest_ai_kill_m": 332,
       "longest_ai_kill_weapon": "K14",
       "market_income": 5508,
@@ -30348,8 +30348,8 @@
         "Deagle": 1,
         "IJ-70": 2,
         "K14": 3,
-        "KAS-74U": 2,
-        "Mosin 91/30": 1,
+        "KAS-74U": 3,
+        "Mosin 91/30": 4,
         "SG5-K": 3,
         "SK 59/66": 4
       },
@@ -30970,16 +30970,16 @@
       "ids": [
         "ANEwJ5ZmW1hMrJh6f_mGM-UhDAjaCXCi9kGxKLmhzP4="
       ],
-      "last_seen": "2026-12-18T08:58:27.535",
+      "last_seen": "2026-12-18T09:29:04.762",
       "longest_ai_kill_m": 659,
       "longest_ai_kill_weapon": "VSD",
-      "market_income": 14739231,
-      "market_sales": 705,
+      "market_income": 15244231,
+      "market_sales": 706,
       "name": "Dead3y3_CZE",
-      "vehicle_driver_entries": 620,
+      "vehicle_driver_entries": 624,
       "vehicle_passenger_entries": 5,
-      "vehicle_trip_straightline_m": 1281502.8,
-      "vehicle_trips": 614,
+      "vehicle_trip_straightline_m": 1285577.1,
+      "vehicle_trips": 618,
       "weapons": {
         "AKMN": 43,
         "BK-18": 8,
@@ -32291,12 +32291,12 @@
         "FN SCAR-H MK17 MOD O TAN": 16,
         "KAS-74U": 1,
         "M70 Tundra": 10,
+        "MK 14 Enhanced Battle Rifle": 3,
         "Pioneer": 1,
         "SIG SAUER MCX RAPTOR": 45,
         "SK 59/66": 9,
         "USG-45": 1,
-        "XRK M4": 13,
-        "MK 14 Enhanced Battle Rifle": 3
+        "XRK M4": 13
       },
       "weapon_master_kills": 73,
       "is_admin": false,
@@ -32551,13 +32551,13 @@
       "ids": [
         "BuzfqDq1GQWIpWKK63yd-2QxlIwnfRbKR4NSiYlobZE="
       ],
-      "last_seen": "2026-12-18T08:36:44.542",
+      "last_seen": "2026-12-18T09:30:34.960",
       "longest_ai_kill_m": 597,
       "longest_ai_kill_weapon": "M70 Tundra",
       "market_income": 684746,
       "market_sales": 809,
       "name": "Zerinko",
-      "vehicle_driver_entries": 446,
+      "vehicle_driver_entries": 448,
       "vehicle_passenger_entries": 2,
       "vehicle_trip_straightline_m": 336704.2,
       "vehicle_trips": 239,
@@ -33856,31 +33856,31 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 53,
+      "ai_kills": 56,
       "deaths": 3,
-      "favorite_weapon": "CR-527",
-      "favorite_weapon_kills": 23,
+      "favorite_weapon": "Pioneer",
+      "favorite_weapon_kills": 24,
       "first_seen": "2026-11-03T22:40:46.186",
       "ids": [
         "n6fKnhNnZBWXsrLA4DP2rHyYwQfVDb58TSgTTVfZ9ew="
       ],
-      "last_seen": "2026-12-18T08:24:02.795",
+      "last_seen": "2026-12-18T09:22:35.581",
       "longest_ai_kill_m": 439,
       "longest_ai_kill_weapon": "CR-527",
       "market_income": 103377,
       "market_sales": 52,
       "name": "PapiCZ",
-      "vehicle_driver_entries": 32,
+      "vehicle_driver_entries": 34,
       "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 47597.4,
-      "vehicle_trips": 22,
+      "vehicle_trip_straightline_m": 50034.5,
+      "vehicle_trips": 23,
       "weapons": {
         "CR-527": 23,
-        "Pioneer": 21,
+        "Pioneer": 24,
         "Revolver": 1,
         "SS2-V5 A1": 8
       },
-      "weapon_master_kills": 23,
+      "weapon_master_kills": 24,
       "is_admin": false,
       "aris_score": 0,
       "aris_score_breakdown": {}
@@ -36634,16 +36634,16 @@
       "ids": [
         "ANEwJ5ZmW1hMrJh6f_mGM-UhDAjaCXCi9kGxKLmhzP4="
       ],
-      "last_seen": "2026-12-18T08:58:27.535",
+      "last_seen": "2026-12-18T09:29:04.762",
       "longest_ai_kill_m": 659,
       "longest_ai_kill_weapon": "VSD",
-      "market_income": 14739231,
-      "market_sales": 705,
+      "market_income": 15244231,
+      "market_sales": 706,
       "name": "Dead3y3_CZE",
-      "vehicle_driver_entries": 620,
+      "vehicle_driver_entries": 624,
       "vehicle_passenger_entries": 5,
-      "vehicle_trip_straightline_m": 1281502.8,
-      "vehicle_trips": 614,
+      "vehicle_trip_straightline_m": 1285577.1,
+      "vehicle_trips": 618,
       "weapons": {
         "AKMN": 43,
         "BK-18": 8,
@@ -36870,12 +36870,12 @@
         "FN SCAR-H MK17 MOD O TAN": 16,
         "KAS-74U": 1,
         "M70 Tundra": 10,
+        "MK 14 Enhanced Battle Rifle": 3,
         "Pioneer": 1,
         "SIG SAUER MCX RAPTOR": 45,
         "SK 59/66": 9,
         "USG-45": 1,
-        "XRK M4": 13,
-        "MK 14 Enhanced Battle Rifle": 3
+        "XRK M4": 13
       },
       "weapon_master_kills": 73,
       "is_admin": false,
@@ -37200,13 +37200,13 @@
       "ids": [
         "BuzfqDq1GQWIpWKK63yd-2QxlIwnfRbKR4NSiYlobZE="
       ],
-      "last_seen": "2026-12-18T08:36:44.542",
+      "last_seen": "2026-12-18T09:30:34.960",
       "longest_ai_kill_m": 597,
       "longest_ai_kill_weapon": "M70 Tundra",
       "market_income": 684746,
       "market_sales": 809,
       "name": "Zerinko",
-      "vehicle_driver_entries": 446,
+      "vehicle_driver_entries": 448,
       "vehicle_passenger_entries": 2,
       "vehicle_trip_straightline_m": 336704.2,
       "vehicle_trips": 239,
@@ -37969,7 +37969,7 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 53,
+      "ai_kills": 57,
       "deaths": 7,
       "favorite_weapon": "Blaze",
       "favorite_weapon_kills": 29,
@@ -37978,7 +37978,7 @@
         "vhB9DLCDVgsZ26ECgD7d-fGXqirDYZqb_ZG1Wwqv9ZM=",
         "siECS_bPXgDdHIeqyX8HZZYzYaCPp3OfDrgg2SKzwVU="
       ],
-      "last_seen": "2026-12-18T07:13:26.772",
+      "last_seen": "2026-12-18T09:25:33.285",
       "longest_ai_kill_m": 332,
       "longest_ai_kill_weapon": "K14",
       "market_income": 5508,
@@ -37995,8 +37995,8 @@
         "Deagle": 1,
         "IJ-70": 2,
         "K14": 3,
-        "KAS-74U": 2,
-        "Mosin 91/30": 1,
+        "KAS-74U": 3,
+        "Mosin 91/30": 4,
         "SG5-K": 3,
         "SK 59/66": 4
       },
@@ -38259,6 +38259,36 @@
       "aris_score_breakdown": {}
     },
     {
+      "ai_kills": 56,
+      "deaths": 3,
+      "favorite_weapon": "Pioneer",
+      "favorite_weapon_kills": 24,
+      "first_seen": "2026-11-03T22:40:46.186",
+      "ids": [
+        "n6fKnhNnZBWXsrLA4DP2rHyYwQfVDb58TSgTTVfZ9ew="
+      ],
+      "last_seen": "2026-12-18T09:22:35.581",
+      "longest_ai_kill_m": 439,
+      "longest_ai_kill_weapon": "CR-527",
+      "market_income": 103377,
+      "market_sales": 52,
+      "name": "PapiCZ",
+      "vehicle_driver_entries": 34,
+      "vehicle_passenger_entries": 0,
+      "vehicle_trip_straightline_m": 50034.5,
+      "vehicle_trips": 23,
+      "weapons": {
+        "CR-527": 23,
+        "Pioneer": 24,
+        "Revolver": 1,
+        "SS2-V5 A1": 8
+      },
+      "weapon_master_kills": 24,
+      "is_admin": false,
+      "aris_score": 0,
+      "aris_score_breakdown": {}
+    },
+    {
       "ai_kills": 166,
       "deaths": 4,
       "favorite_weapon": "Kalashnikov SR-1",
@@ -38331,36 +38361,6 @@
         "Repeater Carbine": 1,
         "Revolver": 1,
         "XRK M4": 1
-      },
-      "weapon_master_kills": 23,
-      "is_admin": false,
-      "aris_score": 0,
-      "aris_score_breakdown": {}
-    },
-    {
-      "ai_kills": 53,
-      "deaths": 3,
-      "favorite_weapon": "CR-527",
-      "favorite_weapon_kills": 23,
-      "first_seen": "2026-11-03T22:40:46.186",
-      "ids": [
-        "n6fKnhNnZBWXsrLA4DP2rHyYwQfVDb58TSgTTVfZ9ew="
-      ],
-      "last_seen": "2026-12-18T08:24:02.795",
-      "longest_ai_kill_m": 439,
-      "longest_ai_kill_weapon": "CR-527",
-      "market_income": 103377,
-      "market_sales": 52,
-      "name": "PapiCZ",
-      "vehicle_driver_entries": 32,
-      "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 47597.4,
-      "vehicle_trips": 22,
-      "weapons": {
-        "CR-527": 23,
-        "Pioneer": 21,
-        "Revolver": 1,
-        "SS2-V5 A1": 8
       },
       "weapon_master_kills": 23,
       "is_admin": false,
@@ -44351,13 +44351,13 @@
       "ids": [
         "BuzfqDq1GQWIpWKK63yd-2QxlIwnfRbKR4NSiYlobZE="
       ],
-      "last_seen": "2026-12-18T08:36:44.542",
+      "last_seen": "2026-12-18T09:30:34.960",
       "longest_ai_kill_m": 597,
       "longest_ai_kill_weapon": "M70 Tundra",
       "market_income": 684746,
       "market_sales": 809,
       "name": "Zerinko",
-      "vehicle_driver_entries": 446,
+      "vehicle_driver_entries": 448,
       "vehicle_passenger_entries": 2,
       "vehicle_trip_straightline_m": 336704.2,
       "vehicle_trips": 239,
@@ -44407,12 +44407,12 @@
         "FN SCAR-H MK17 MOD O TAN": 16,
         "KAS-74U": 1,
         "M70 Tundra": 10,
+        "MK 14 Enhanced Battle Rifle": 3,
         "Pioneer": 1,
         "SIG SAUER MCX RAPTOR": 45,
         "SK 59/66": 9,
         "USG-45": 1,
-        "XRK M4": 13,
-        "MK 14 Enhanced Battle Rifle": 3
+        "XRK M4": 13
       },
       "weapon_master_kills": 73,
       "is_admin": false,
@@ -44477,16 +44477,16 @@
       "ids": [
         "ANEwJ5ZmW1hMrJh6f_mGM-UhDAjaCXCi9kGxKLmhzP4="
       ],
-      "last_seen": "2026-12-18T08:58:27.535",
+      "last_seen": "2026-12-18T09:29:04.762",
       "longest_ai_kill_m": 659,
       "longest_ai_kill_weapon": "VSD",
-      "market_income": 14739231,
-      "market_sales": 705,
+      "market_income": 15244231,
+      "market_sales": 706,
       "name": "Dead3y3_CZE",
-      "vehicle_driver_entries": 620,
+      "vehicle_driver_entries": 624,
       "vehicle_passenger_entries": 5,
-      "vehicle_trip_straightline_m": 1281502.8,
-      "vehicle_trips": 614,
+      "vehicle_trip_straightline_m": 1285577.1,
+      "vehicle_trips": 618,
       "weapons": {
         "AKMN": 43,
         "BK-18": 8,
@@ -46481,31 +46481,31 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 53,
+      "ai_kills": 56,
       "deaths": 3,
-      "favorite_weapon": "CR-527",
-      "favorite_weapon_kills": 23,
+      "favorite_weapon": "Pioneer",
+      "favorite_weapon_kills": 24,
       "first_seen": "2026-11-03T22:40:46.186",
       "ids": [
         "n6fKnhNnZBWXsrLA4DP2rHyYwQfVDb58TSgTTVfZ9ew="
       ],
-      "last_seen": "2026-12-18T08:24:02.795",
+      "last_seen": "2026-12-18T09:22:35.581",
       "longest_ai_kill_m": 439,
       "longest_ai_kill_weapon": "CR-527",
       "market_income": 103377,
       "market_sales": 52,
       "name": "PapiCZ",
-      "vehicle_driver_entries": 32,
+      "vehicle_driver_entries": 34,
       "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 47597.4,
-      "vehicle_trips": 22,
+      "vehicle_trip_straightline_m": 50034.5,
+      "vehicle_trips": 23,
       "weapons": {
         "CR-527": 23,
-        "Pioneer": 21,
+        "Pioneer": 24,
         "Revolver": 1,
         "SS2-V5 A1": 8
       },
-      "weapon_master_kills": 23,
+      "weapon_master_kills": 24,
       "is_admin": false,
       "aris_score": 0,
       "aris_score_breakdown": {}
@@ -47402,7 +47402,7 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 53,
+      "ai_kills": 57,
       "deaths": 7,
       "favorite_weapon": "Blaze",
       "favorite_weapon_kills": 29,
@@ -47411,7 +47411,7 @@
         "vhB9DLCDVgsZ26ECgD7d-fGXqirDYZqb_ZG1Wwqv9ZM=",
         "siECS_bPXgDdHIeqyX8HZZYzYaCPp3OfDrgg2SKzwVU="
       ],
-      "last_seen": "2026-12-18T07:13:26.772",
+      "last_seen": "2026-12-18T09:25:33.285",
       "longest_ai_kill_m": 332,
       "longest_ai_kill_weapon": "K14",
       "market_income": 5508,
@@ -47428,8 +47428,8 @@
         "Deagle": 1,
         "IJ-70": 2,
         "K14": 3,
-        "KAS-74U": 2,
-        "Mosin 91/30": 1,
+        "KAS-74U": 3,
+        "Mosin 91/30": 4,
         "SG5-K": 3,
         "SK 59/66": 4
       },
@@ -48504,16 +48504,16 @@
       "ids": [
         "ANEwJ5ZmW1hMrJh6f_mGM-UhDAjaCXCi9kGxKLmhzP4="
       ],
-      "last_seen": "2026-12-18T08:58:27.535",
+      "last_seen": "2026-12-18T09:29:04.762",
       "longest_ai_kill_m": 659,
       "longest_ai_kill_weapon": "VSD",
-      "market_income": 14739231,
-      "market_sales": 705,
+      "market_income": 15244231,
+      "market_sales": 706,
       "name": "Dead3y3_CZE",
-      "vehicle_driver_entries": 620,
+      "vehicle_driver_entries": 624,
       "vehicle_passenger_entries": 5,
-      "vehicle_trip_straightline_m": 1281502.8,
-      "vehicle_trips": 614,
+      "vehicle_trip_straightline_m": 1285577.1,
+      "vehicle_trips": 618,
       "weapons": {
         "AKMN": 43,
         "BK-18": 8,
