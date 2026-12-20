@@ -2,7 +2,7 @@
   "season_start": "2026-11-03",
   "player_count": 452,
   "staff_count": 7,
-  "updated_at_local": "20.12.2026 17:01",
+  "updated_at_local": "20.12.2026 17:30",
   "staff": [
     {
       "ai_kills": 14,
@@ -217,7 +217,7 @@
   ],
   "ai_hunter": [
     {
-      "ai_kills": 967,
+      "ai_kills": 972,
       "deaths": 6,
       "favorite_weapon": "Barrett M82A1",
       "favorite_weapon_kills": 231,
@@ -225,7 +225,7 @@
       "ids": [
         "npbLotwW9qBLh6IsP8u-1Qqgjw-_RPiOMi48RstNpEw="
       ],
-      "last_seen": "2026-12-20T16:37:52.725",
+      "last_seen": "2026-12-20T17:22:28.111",
       "longest_ai_kill_m": 990,
       "longest_ai_kill_weapon": "Barrett M82A1",
       "market_income": 26409258,
@@ -252,7 +252,7 @@
         "M70 Tundra": 25,
         "MDT TAC21": 27,
         "Noreen ULR": 64,
-        "SIG SAUER M7": 4
+        "SIG SAUER M7": 9
       },
       "weapon_master_kills": 231,
       "is_admin": false,
@@ -474,16 +474,16 @@
       "ids": [
         "XwdQh5-9WB_43tFJt4eTku07s2ogtouYCU1FecZjjqQ="
       ],
-      "last_seen": "2026-12-20T16:59:06.011",
+      "last_seen": "2026-12-20T17:26:54.381",
       "longest_ai_kill_m": 824,
       "longest_ai_kill_weapon": "Desert Tech MDRX",
-      "market_income": 4054259,
-      "market_sales": 2079,
+      "market_income": 4089209,
+      "market_sales": 2109,
       "name": "Ryky_cz",
-      "vehicle_driver_entries": 627,
+      "vehicle_driver_entries": 629,
       "vehicle_passenger_entries": 77,
-      "vehicle_trip_straightline_m": 1204184.5,
-      "vehicle_trips": 619,
+      "vehicle_trip_straightline_m": 1213159.6,
+      "vehicle_trips": 621,
       "weapons": {
         "AK-103 TAN (Multikaliberní)": 36,
         "AK-47 GHOUL": 5,
@@ -510,11 +510,11 @@
       },
       "weapon_master_kills": 156,
       "is_admin": false,
-      "aris_score": 120,
+      "aris_score": 130,
       "aris_score_breakdown": {
         "ai_hunter": 50,
         "road_warrior": 50,
-        "salesman": 20
+        "salesman": 30
       }
     },
     {
@@ -603,6 +603,56 @@
     },
     {
       "ai_kills": 498,
+      "deaths": 14,
+      "favorite_weapon": "COLT M4A1 CUSTOM",
+      "favorite_weapon_kills": 154,
+      "first_seen": "2026-11-03T21:53:53.157",
+      "ids": [
+        "f6CYcjodtKJa7DIYJPnETnECgQY-ap2h46tZH1TX_K8="
+      ],
+      "last_seen": "2026-12-20T17:18:42.978",
+      "longest_ai_kill_m": 908,
+      "longest_ai_kill_weapon": "B&T SPR300",
+      "market_income": 5024718,
+      "market_sales": 965,
+      "name": "AkameLilith",
+      "vehicle_driver_entries": 850,
+      "vehicle_passenger_entries": 22,
+      "vehicle_trip_straightline_m": 971297.4,
+      "vehicle_trips": 516,
+      "weapons": {
+        "AKS-74UN": 6,
+        "B&T SPR300": 18,
+        "Blaze": 30,
+        "COLT M4A1 CUSTOM": 154,
+        "CR-527": 7,
+        "DVL-10 M1 Saboteur": 2,
+        "Desert Tech MDRX": 45,
+        "FN SCAR-H MK17 MOD O TAN": 13,
+        "Kimber 8400 Advanced Tactical SOC II": 22,
+        "L15 Defense TAN": 11,
+        "M110 SASS TAN": 39,
+        "M70 Tundra": 3,
+        "MDT TAC21": 72,
+        "Mosin 91/30": 9,
+        "NEMO ARMS OMEN": 38,
+        "Pioneer": 3,
+        "R12": 15,
+        "RPK-74M": 2,
+        "SG5-K": 4,
+        "SIG SAUER SIG516 (Multikaliberní)": 4,
+        "VS-89": 1
+      },
+      "weapon_master_kills": 154,
+      "is_admin": false,
+      "aris_score": 50,
+      "aris_score_breakdown": {
+        "ai_hunter": 20,
+        "longest_shot": 30
+      }
+    },
+    {
+      "ai_kills": 498,
       "deaths": 6,
       "favorite_weapon": "M70 Tundra",
       "favorite_weapon_kills": 356,
@@ -640,62 +690,12 @@
       },
       "weapon_master_kills": 356,
       "is_admin": false,
-      "aris_score": 240,
-      "aris_score_breakdown": {
-        "ai_hunter": 20,
-        "longest_shot": 100,
-        "weapon_master": 90,
-        "salesman": 30
-      }
-    },
-    {
-      "ai_kills": 497,
-      "deaths": 14,
-      "favorite_weapon": "COLT M4A1 CUSTOM",
-      "favorite_weapon_kills": 154,
-      "first_seen": "2026-11-03T21:53:53.157",
-      "ids": [
-        "f6CYcjodtKJa7DIYJPnETnECgQY-ap2h46tZH1TX_K8="
-      ],
-      "last_seen": "2026-12-20T16:59:39.720",
-      "longest_ai_kill_m": 908,
-      "longest_ai_kill_weapon": "B&T SPR300",
-      "market_income": 5024718,
-      "market_sales": 965,
-      "name": "AkameLilith",
-      "vehicle_driver_entries": 850,
-      "vehicle_passenger_entries": 20,
-      "vehicle_trip_straightline_m": 971297.4,
-      "vehicle_trips": 516,
-      "weapons": {
-        "AKS-74UN": 6,
-        "B&T SPR300": 18,
-        "Blaze": 30,
-        "COLT M4A1 CUSTOM": 154,
-        "CR-527": 7,
-        "DVL-10 M1 Saboteur": 2,
-        "Desert Tech MDRX": 45,
-        "FN SCAR-H MK17 MOD O TAN": 13,
-        "Kimber 8400 Advanced Tactical SOC II": 22,
-        "L15 Defense TAN": 11,
-        "M110 SASS TAN": 39,
-        "M70 Tundra": 3,
-        "MDT TAC21": 71,
-        "Mosin 91/30": 9,
-        "NEMO ARMS OMEN": 38,
-        "Pioneer": 3,
-        "R12": 15,
-        "RPK-74M": 2,
-        "SG5-K": 4,
-        "SIG SAUER SIG516 (Multikaliberní)": 4,
-        "VS-89": 1
-      },
-      "weapon_master_kills": 154,
-      "is_admin": false,
-      "aris_score": 40,
+      "aris_score": 220,
       "aris_score_breakdown": {
         "ai_hunter": 10,
-        "longest_shot": 30
+        "longest_shot": 100,
+        "weapon_master": 90,
+        "salesman": 20
       }
     },
     {
@@ -749,30 +749,30 @@
       }
     },
     {
-      "ai_kills": 465,
+      "ai_kills": 471,
       "deaths": 3,
       "favorite_weapon": "Desert Tech SRS-A2",
-      "favorite_weapon_kills": 155,
+      "favorite_weapon_kills": 159,
       "first_seen": "2026-11-21T17:15:40.884",
       "ids": [
         "VEIQs00w4gObJUr8ne-Yfrt9USO_Sde83RcKM2CjqEo="
       ],
-      "last_seen": "2026-12-20T17:00:29.587",
+      "last_seen": "2026-12-20T17:18:47.183",
       "longest_ai_kill_m": 725,
       "longest_ai_kill_weapon": "Desert Tech SRS-A2",
       "market_income": 2900980,
       "market_sales": 917,
       "name": "Osman (Ozzi)",
-      "vehicle_driver_entries": 790,
+      "vehicle_driver_entries": 795,
       "vehicle_passenger_entries": 70,
-      "vehicle_trip_straightline_m": 1103539.9,
-      "vehicle_trips": 555,
+      "vehicle_trip_straightline_m": 1108286.3,
+      "vehicle_trips": 560,
       "weapons": {
         "AKML": 7,
-        "COLT M4A1 CUSTOM TAN": 76,
+        "COLT M4A1 CUSTOM TAN": 78,
         "CR-527": 12,
         "DVL-10 M1 Saboteur": 6,
-        "Desert Tech SRS-A2": 155,
+        "Desert Tech SRS-A2": 159,
         "HK G28": 11,
         "M110 SASS": 122,
         "R12": 1,
@@ -784,7 +784,7 @@
         "Sawed-off BK-43": 2,
         "VSD": 19
       },
-      "weapon_master_kills": 155,
+      "weapon_master_kills": 159,
       "is_admin": false,
       "aris_score": 0,
       "aris_score_breakdown": {}
@@ -1363,16 +1363,16 @@
       "ids": [
         "2vyJimUYfT6p-O3_EJdgsmP_PjvONs4gsmAvXaorWGo="
       ],
-      "last_seen": "2026-12-20T17:00:32.946",
+      "last_seen": "2026-12-20T17:04:51.095",
       "longest_ai_kill_m": 841,
       "longest_ai_kill_weapon": "VS-89",
       "market_income": 2315234,
       "market_sales": 2471,
       "name": "Parazone",
-      "vehicle_driver_entries": 563,
+      "vehicle_driver_entries": 564,
       "vehicle_passenger_entries": 17,
-      "vehicle_trip_straightline_m": 1156120.2,
-      "vehicle_trips": 421,
+      "vehicle_trip_straightline_m": 1157645.4,
+      "vehicle_trips": 422,
       "weapons": {
         "BRN-180": 2,
         "Bizon": 1,
@@ -1539,7 +1539,7 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 243,
+      "ai_kills": 244,
       "deaths": 7,
       "favorite_weapon": "SK 59/66",
       "favorite_weapon_kills": 98,
@@ -1547,7 +1547,7 @@
       "ids": [
         "fH7MATciW3treEdDTnDc5b4jkRL_BOt4U9tgy1_K284="
       ],
-      "last_seen": "2026-12-20T16:53:11.580",
+      "last_seen": "2026-12-20T17:30:08.281",
       "longest_ai_kill_m": 342,
       "longest_ai_kill_weapon": "CR-527",
       "market_income": 1327647,
@@ -1559,7 +1559,7 @@
       "vehicle_trips": 303,
       "weapons": {
         "AK-50": 2,
-        "AKML": 50,
+        "AKML": 51,
         "BK-133": 3,
         "BK-18": 4,
         "BK-43": 1,
@@ -1917,7 +1917,7 @@
         "IFYKBgCxZJQ3hprTFzogUNIDUC6nkjgzny-7DtCxK2Y=",
         "2) (IFYKBgCxZJQ3hprTFzogUNIDUC6nkjgzny-7DtCxK2Y="
       ],
-      "last_seen": "2026-12-20T16:58:51.108",
+      "last_seen": "2026-12-20T17:08:32.957",
       "longest_ai_kill_m": 700,
       "longest_ai_kill_weapon": "HK G28 TAN",
       "market_income": 2041221,
@@ -1925,8 +1925,8 @@
       "name": "Vladomir Velik",
       "vehicle_driver_entries": 473,
       "vehicle_passenger_entries": 8,
-      "vehicle_trip_straightline_m": 848125.8,
-      "vehicle_trips": 470,
+      "vehicle_trip_straightline_m": 855348.5,
+      "vehicle_trips": 471,
       "weapons": {
         "BK-133": 2,
         "BK-18": 2,
@@ -2087,16 +2087,16 @@
       "ids": [
         "g6d1bEW4V2TxWzh8fsXLT-h3mjh_C6085cf8-qSc-bM="
       ],
-      "last_seen": "2026-12-20T16:55:04.696",
+      "last_seen": "2026-12-20T17:22:14.063",
       "longest_ai_kill_m": 634,
       "longest_ai_kill_weapon": "M110 SASS",
       "market_income": 389507,
       "market_sales": 493,
       "name": "Holzby",
-      "vehicle_driver_entries": 394,
+      "vehicle_driver_entries": 398,
       "vehicle_passenger_entries": 1,
-      "vehicle_trip_straightline_m": 373332.6,
-      "vehicle_trips": 261,
+      "vehicle_trip_straightline_m": 375994.7,
+      "vehicle_trips": 264,
       "weapons": {
         "Accuracy International AWM": 16,
         "BK-18": 2,
@@ -2133,16 +2133,16 @@
       "ids": [
         "Ibtc7eI9ptdJo2J6B0yC2bOftGXUuznkQ0glkYKuC9M="
       ],
-      "last_seen": "2026-12-20T16:55:46.432",
+      "last_seen": "2026-12-20T17:26:07.466",
       "longest_ai_kill_m": 489,
       "longest_ai_kill_weapon": "DMR",
-      "market_income": 9208008,
-      "market_sales": 332,
+      "market_income": 10345168,
+      "market_sales": 335,
       "name": "Dominko_O",
-      "vehicle_driver_entries": 513,
+      "vehicle_driver_entries": 520,
       "vehicle_passenger_entries": 50,
-      "vehicle_trip_straightline_m": 841832.0,
-      "vehicle_trips": 511,
+      "vehicle_trip_straightline_m": 854892.9,
+      "vehicle_trips": 518,
       "weapons": {
         "BK-18": 8,
         "COLT M4A1 CUSTOM": 5,
@@ -2170,16 +2170,16 @@
       "ids": [
         "Ff88sEbTx9W0alU6uy9hUk5Nhwgyuiv1vgQgdgGwVyY="
       ],
-      "last_seen": "2026-12-20T01:06:38.520",
+      "last_seen": "2026-12-20T17:29:36.947",
       "longest_ai_kill_m": 622,
       "longest_ai_kill_weapon": "VSD",
-      "market_income": 552877,
-      "market_sales": 625,
+      "market_income": 553404,
+      "market_sales": 626,
       "name": "RACEMAN35",
-      "vehicle_driver_entries": 427,
+      "vehicle_driver_entries": 430,
       "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 639035.8,
-      "vehicle_trips": 404,
+      "vehicle_trip_straightline_m": 649294.8,
+      "vehicle_trips": 407,
       "weapons": {
         "AAC Honey Badger": 20,
         "BK-18": 3,
@@ -3171,16 +3171,16 @@
       "ids": [
         "qynAneWuqWb4SsvDXh6NQ8SNtLMuBGKYJnP7wZjNxz0="
       ],
-      "last_seen": "2026-12-20T16:57:38.535",
+      "last_seen": "2026-12-20T17:21:13.506",
       "longest_ai_kill_m": 277,
       "longest_ai_kill_weapon": "M70 Tundra",
       "market_income": 461418,
       "market_sales": 396,
       "name": "IGOR 1693",
-      "vehicle_driver_entries": 129,
+      "vehicle_driver_entries": 133,
       "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 216931.1,
-      "vehicle_trips": 102,
+      "vehicle_trip_straightline_m": 223235.8,
+      "vehicle_trips": 106,
       "weapons": {
         "AK-12M2": 7,
         "BK-18": 2,
@@ -3522,16 +3522,16 @@
       "ids": [
         "oN1b1Mx9DIxf6zLN6PLKr1S2-_H_EL-x4p0FsdDj8Xk="
       ],
-      "last_seen": "2026-12-20T16:56:39.756",
+      "last_seen": "2026-12-20T17:28:46.409",
       "longest_ai_kill_m": 614,
       "longest_ai_kill_weapon": "M110 SASS TAN",
       "market_income": 320087,
       "market_sales": 369,
       "name": "pwolf777",
-      "vehicle_driver_entries": 247,
+      "vehicle_driver_entries": 251,
       "vehicle_passenger_entries": 5,
-      "vehicle_trip_straightline_m": 342163.5,
-      "vehicle_trips": 245,
+      "vehicle_trip_straightline_m": 347240.7,
+      "vehicle_trips": 249,
       "weapons": {
         "BK-133": 3,
         "Bizon": 2,
@@ -3858,16 +3858,16 @@
       "ids": [
         "dZCoLI-8tMT6Apl6fsaSuUWIA00BlbPKisvRhb8uiHA="
       ],
-      "last_seen": "2026-12-20T16:56:20.865",
+      "last_seen": "2026-12-20T17:17:27.904",
       "longest_ai_kill_m": 248,
       "longest_ai_kill_weapon": "M70 Tundra",
       "market_income": 152075,
       "market_sales": 182,
       "name": "Nufik",
-      "vehicle_driver_entries": 163,
+      "vehicle_driver_entries": 165,
       "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 249908.6,
-      "vehicle_trips": 132,
+      "vehicle_trip_straightline_m": 257447.6,
+      "vehicle_trips": 134,
       "weapons": {
         "AUR AX": 4,
         "BK-18": 3,
@@ -4016,6 +4016,37 @@
       "aris_score_breakdown": {}
     },
     {
+      "ai_kills": 34,
+      "deaths": 2,
+      "favorite_weapon": "DMR",
+      "favorite_weapon_kills": 16,
+      "first_seen": "2026-11-25T11:53:01.010",
+      "ids": [
+        "Fh6VrUm8Lw1Br9YpfSvEsnLJAu7nRNUpGYFRmbI089k="
+      ],
+      "last_seen": "2026-12-20T17:17:49.341",
+      "longest_ai_kill_m": 657,
+      "longest_ai_kill_weapon": "DMR",
+      "market_income": 13251,
+      "market_sales": 21,
+      "name": "Icekap",
+      "vehicle_driver_entries": 1,
+      "vehicle_passenger_entries": 34,
+      "vehicle_trip_straightline_m": 0.0,
+      "vehicle_trips": 1,
+      "weapons": {
+        "AK-12": 2,
+        "CR-527": 12,
+        "DMR": 16,
+        "KAS-74U": 1,
+        "Pioneer": 3
+      },
+      "weapon_master_kills": 16,
+      "is_admin": false,
+      "aris_score": 0,
+      "aris_score_breakdown": {}
+    },
+    {
       "ai_kills": 33,
       "deaths": 5,
       "favorite_weapon": "BK-18",
@@ -4077,37 +4108,6 @@
         "Sawed-off BK-12": 1
       },
       "weapon_master_kills": 20,
-      "is_admin": false,
-      "aris_score": 0,
-      "aris_score_breakdown": {}
-    },
-    {
-      "ai_kills": 32,
-      "deaths": 2,
-      "favorite_weapon": "DMR",
-      "favorite_weapon_kills": 14,
-      "first_seen": "2026-11-25T11:53:01.010",
-      "ids": [
-        "Fh6VrUm8Lw1Br9YpfSvEsnLJAu7nRNUpGYFRmbI089k="
-      ],
-      "last_seen": "2026-12-20T14:03:24.890",
-      "longest_ai_kill_m": 657,
-      "longest_ai_kill_weapon": "DMR",
-      "market_income": 13251,
-      "market_sales": 21,
-      "name": "Icekap",
-      "vehicle_driver_entries": 0,
-      "vehicle_passenger_entries": 34,
-      "vehicle_trip_straightline_m": 0.0,
-      "vehicle_trips": 0,
-      "weapons": {
-        "AK-12": 2,
-        "CR-527": 12,
-        "DMR": 14,
-        "KAS-74U": 1,
-        "Pioneer": 3
-      },
-      "weapon_master_kills": 14,
       "is_admin": false,
       "aris_score": 0,
       "aris_score_breakdown": {}
@@ -7908,12 +7908,12 @@
       },
       "weapon_master_kills": 356,
       "is_admin": false,
-      "aris_score": 240,
+      "aris_score": 220,
       "aris_score_breakdown": {
-        "ai_hunter": 20,
+        "ai_hunter": 10,
         "longest_shot": 100,
         "weapon_master": 90,
-        "salesman": 30
+        "salesman": 20
       }
     },
     {
@@ -7998,7 +7998,7 @@
       }
     },
     {
-      "ai_kills": 967,
+      "ai_kills": 972,
       "deaths": 6,
       "favorite_weapon": "Barrett M82A1",
       "favorite_weapon_kills": 231,
@@ -8006,7 +8006,7 @@
       "ids": [
         "npbLotwW9qBLh6IsP8u-1Qqgjw-_RPiOMi48RstNpEw="
       ],
-      "last_seen": "2026-12-20T16:37:52.725",
+      "last_seen": "2026-12-20T17:22:28.111",
       "longest_ai_kill_m": 990,
       "longest_ai_kill_weapon": "Barrett M82A1",
       "market_income": 26409258,
@@ -8033,7 +8033,7 @@
         "M70 Tundra": 25,
         "MDT TAC21": 27,
         "Noreen ULR": 64,
-        "SIG SAUER M7": 4
+        "SIG SAUER M7": 9
       },
       "weapon_master_kills": 231,
       "is_admin": false,
@@ -8185,7 +8185,7 @@
       }
     },
     {
-      "ai_kills": 497,
+      "ai_kills": 498,
       "deaths": 14,
       "favorite_weapon": "COLT M4A1 CUSTOM",
       "favorite_weapon_kills": 154,
@@ -8193,14 +8193,14 @@
       "ids": [
         "f6CYcjodtKJa7DIYJPnETnECgQY-ap2h46tZH1TX_K8="
       ],
-      "last_seen": "2026-12-20T16:59:39.720",
+      "last_seen": "2026-12-20T17:18:42.978",
       "longest_ai_kill_m": 908,
       "longest_ai_kill_weapon": "B&T SPR300",
       "market_income": 5024718,
       "market_sales": 965,
       "name": "AkameLilith",
       "vehicle_driver_entries": 850,
-      "vehicle_passenger_entries": 20,
+      "vehicle_passenger_entries": 22,
       "vehicle_trip_straightline_m": 971297.4,
       "vehicle_trips": 516,
       "weapons": {
@@ -8216,7 +8216,7 @@
         "L15 Defense TAN": 11,
         "M110 SASS TAN": 39,
         "M70 Tundra": 3,
-        "MDT TAC21": 71,
+        "MDT TAC21": 72,
         "Mosin 91/30": 9,
         "NEMO ARMS OMEN": 38,
         "Pioneer": 3,
@@ -8228,9 +8228,9 @@
       },
       "weapon_master_kills": 154,
       "is_admin": false,
-      "aris_score": 40,
+      "aris_score": 50,
       "aris_score_breakdown": {
-        "ai_hunter": 10,
+        "ai_hunter": 20,
         "longest_shot": 30
       }
     },
@@ -8363,16 +8363,16 @@
       "ids": [
         "2vyJimUYfT6p-O3_EJdgsmP_PjvONs4gsmAvXaorWGo="
       ],
-      "last_seen": "2026-12-20T17:00:32.946",
+      "last_seen": "2026-12-20T17:04:51.095",
       "longest_ai_kill_m": 841,
       "longest_ai_kill_weapon": "VS-89",
       "market_income": 2315234,
       "market_sales": 2471,
       "name": "Parazone",
-      "vehicle_driver_entries": 563,
+      "vehicle_driver_entries": 564,
       "vehicle_passenger_entries": 17,
-      "vehicle_trip_straightline_m": 1156120.2,
-      "vehicle_trips": 421,
+      "vehicle_trip_straightline_m": 1157645.4,
+      "vehicle_trips": 422,
       "weapons": {
         "BRN-180": 2,
         "Bizon": 1,
@@ -8406,16 +8406,16 @@
       "ids": [
         "XwdQh5-9WB_43tFJt4eTku07s2ogtouYCU1FecZjjqQ="
       ],
-      "last_seen": "2026-12-20T16:59:06.011",
+      "last_seen": "2026-12-20T17:26:54.381",
       "longest_ai_kill_m": 824,
       "longest_ai_kill_weapon": "Desert Tech MDRX",
-      "market_income": 4054259,
-      "market_sales": 2079,
+      "market_income": 4089209,
+      "market_sales": 2109,
       "name": "Ryky_cz",
-      "vehicle_driver_entries": 627,
+      "vehicle_driver_entries": 629,
       "vehicle_passenger_entries": 77,
-      "vehicle_trip_straightline_m": 1204184.5,
-      "vehicle_trips": 619,
+      "vehicle_trip_straightline_m": 1213159.6,
+      "vehicle_trips": 621,
       "weapons": {
         "AK-103 TAN (Multikaliberní)": 36,
         "AK-47 GHOUL": 5,
@@ -8442,11 +8442,11 @@
       },
       "weapon_master_kills": 156,
       "is_admin": false,
-      "aris_score": 120,
+      "aris_score": 130,
       "aris_score_breakdown": {
         "ai_hunter": 50,
         "road_warrior": 50,
-        "salesman": 20
+        "salesman": 30
       }
     },
     {
@@ -8689,30 +8689,30 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 465,
+      "ai_kills": 471,
       "deaths": 3,
       "favorite_weapon": "Desert Tech SRS-A2",
-      "favorite_weapon_kills": 155,
+      "favorite_weapon_kills": 159,
       "first_seen": "2026-11-21T17:15:40.884",
       "ids": [
         "VEIQs00w4gObJUr8ne-Yfrt9USO_Sde83RcKM2CjqEo="
       ],
-      "last_seen": "2026-12-20T17:00:29.587",
+      "last_seen": "2026-12-20T17:18:47.183",
       "longest_ai_kill_m": 725,
       "longest_ai_kill_weapon": "Desert Tech SRS-A2",
       "market_income": 2900980,
       "market_sales": 917,
       "name": "Osman (Ozzi)",
-      "vehicle_driver_entries": 790,
+      "vehicle_driver_entries": 795,
       "vehicle_passenger_entries": 70,
-      "vehicle_trip_straightline_m": 1103539.9,
-      "vehicle_trips": 555,
+      "vehicle_trip_straightline_m": 1108286.3,
+      "vehicle_trips": 560,
       "weapons": {
         "AKML": 7,
-        "COLT M4A1 CUSTOM TAN": 76,
+        "COLT M4A1 CUSTOM TAN": 78,
         "CR-527": 12,
         "DVL-10 M1 Saboteur": 6,
-        "Desert Tech SRS-A2": 155,
+        "Desert Tech SRS-A2": 159,
         "HK G28": 11,
         "M110 SASS": 122,
         "R12": 1,
@@ -8724,7 +8724,7 @@
         "Sawed-off BK-43": 2,
         "VSD": 19
       },
-      "weapon_master_kills": 155,
+      "weapon_master_kills": 159,
       "is_admin": false,
       "aris_score": 0,
       "aris_score_breakdown": {}
@@ -9024,7 +9024,7 @@
         "IFYKBgCxZJQ3hprTFzogUNIDUC6nkjgzny-7DtCxK2Y=",
         "2) (IFYKBgCxZJQ3hprTFzogUNIDUC6nkjgzny-7DtCxK2Y="
       ],
-      "last_seen": "2026-12-20T16:58:51.108",
+      "last_seen": "2026-12-20T17:08:32.957",
       "longest_ai_kill_m": 700,
       "longest_ai_kill_weapon": "HK G28 TAN",
       "market_income": 2041221,
@@ -9032,8 +9032,8 @@
       "name": "Vladomir Velik",
       "vehicle_driver_entries": 473,
       "vehicle_passenger_entries": 8,
-      "vehicle_trip_straightline_m": 848125.8,
-      "vehicle_trips": 470,
+      "vehicle_trip_straightline_m": 855348.5,
+      "vehicle_trips": 471,
       "weapons": {
         "BK-133": 2,
         "BK-18": 2,
@@ -9544,32 +9544,32 @@
       }
     },
     {
-      "ai_kills": 32,
+      "ai_kills": 34,
       "deaths": 2,
       "favorite_weapon": "DMR",
-      "favorite_weapon_kills": 14,
+      "favorite_weapon_kills": 16,
       "first_seen": "2026-11-25T11:53:01.010",
       "ids": [
         "Fh6VrUm8Lw1Br9YpfSvEsnLJAu7nRNUpGYFRmbI089k="
       ],
-      "last_seen": "2026-12-20T14:03:24.890",
+      "last_seen": "2026-12-20T17:17:49.341",
       "longest_ai_kill_m": 657,
       "longest_ai_kill_weapon": "DMR",
       "market_income": 13251,
       "market_sales": 21,
       "name": "Icekap",
-      "vehicle_driver_entries": 0,
+      "vehicle_driver_entries": 1,
       "vehicle_passenger_entries": 34,
       "vehicle_trip_straightline_m": 0.0,
-      "vehicle_trips": 0,
+      "vehicle_trips": 1,
       "weapons": {
         "AK-12": 2,
         "CR-527": 12,
-        "DMR": 14,
+        "DMR": 16,
         "KAS-74U": 1,
         "Pioneer": 3
       },
-      "weapon_master_kills": 14,
+      "weapon_master_kills": 16,
       "is_admin": false,
       "aris_score": 0,
       "aris_score_breakdown": {}
@@ -9690,16 +9690,16 @@
       "ids": [
         "g6d1bEW4V2TxWzh8fsXLT-h3mjh_C6085cf8-qSc-bM="
       ],
-      "last_seen": "2026-12-20T16:55:04.696",
+      "last_seen": "2026-12-20T17:22:14.063",
       "longest_ai_kill_m": 634,
       "longest_ai_kill_weapon": "M110 SASS",
       "market_income": 389507,
       "market_sales": 493,
       "name": "Holzby",
-      "vehicle_driver_entries": 394,
+      "vehicle_driver_entries": 398,
       "vehicle_passenger_entries": 1,
-      "vehicle_trip_straightline_m": 373332.6,
-      "vehicle_trips": 261,
+      "vehicle_trip_straightline_m": 375994.7,
+      "vehicle_trips": 264,
       "weapons": {
         "Accuracy International AWM": 16,
         "BK-18": 2,
@@ -9793,16 +9793,16 @@
       "ids": [
         "Ff88sEbTx9W0alU6uy9hUk5Nhwgyuiv1vgQgdgGwVyY="
       ],
-      "last_seen": "2026-12-20T01:06:38.520",
+      "last_seen": "2026-12-20T17:29:36.947",
       "longest_ai_kill_m": 622,
       "longest_ai_kill_weapon": "VSD",
-      "market_income": 552877,
-      "market_sales": 625,
+      "market_income": 553404,
+      "market_sales": 626,
       "name": "RACEMAN35",
-      "vehicle_driver_entries": 427,
+      "vehicle_driver_entries": 430,
       "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 639035.8,
-      "vehicle_trips": 404,
+      "vehicle_trip_straightline_m": 649294.8,
+      "vehicle_trips": 407,
       "weapons": {
         "AAC Honey Badger": 20,
         "BK-18": 3,
@@ -9925,16 +9925,16 @@
       "ids": [
         "oN1b1Mx9DIxf6zLN6PLKr1S2-_H_EL-x4p0FsdDj8Xk="
       ],
-      "last_seen": "2026-12-20T16:56:39.756",
+      "last_seen": "2026-12-20T17:28:46.409",
       "longest_ai_kill_m": 614,
       "longest_ai_kill_weapon": "M110 SASS TAN",
       "market_income": 320087,
       "market_sales": 369,
       "name": "pwolf777",
-      "vehicle_driver_entries": 247,
+      "vehicle_driver_entries": 251,
       "vehicle_passenger_entries": 5,
-      "vehicle_trip_straightline_m": 342163.5,
-      "vehicle_trips": 245,
+      "vehicle_trip_straightline_m": 347240.7,
+      "vehicle_trips": 249,
       "weapons": {
         "BK-133": 3,
         "Bizon": 2,
@@ -10738,16 +10738,16 @@
       "ids": [
         "Ibtc7eI9ptdJo2J6B0yC2bOftGXUuznkQ0glkYKuC9M="
       ],
-      "last_seen": "2026-12-20T16:55:46.432",
+      "last_seen": "2026-12-20T17:26:07.466",
       "longest_ai_kill_m": 489,
       "longest_ai_kill_weapon": "DMR",
-      "market_income": 9208008,
-      "market_sales": 332,
+      "market_income": 10345168,
+      "market_sales": 335,
       "name": "Dominko_O",
-      "vehicle_driver_entries": 513,
+      "vehicle_driver_entries": 520,
       "vehicle_passenger_entries": 50,
-      "vehicle_trip_straightline_m": 841832.0,
-      "vehicle_trips": 511,
+      "vehicle_trip_straightline_m": 854892.9,
+      "vehicle_trips": 518,
       "weapons": {
         "BK-18": 8,
         "COLT M4A1 CUSTOM": 5,
@@ -11919,7 +11919,7 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 243,
+      "ai_kills": 244,
       "deaths": 7,
       "favorite_weapon": "SK 59/66",
       "favorite_weapon_kills": 98,
@@ -11927,7 +11927,7 @@
       "ids": [
         "fH7MATciW3treEdDTnDc5b4jkRL_BOt4U9tgy1_K284="
       ],
-      "last_seen": "2026-12-20T16:53:11.580",
+      "last_seen": "2026-12-20T17:30:08.281",
       "longest_ai_kill_m": 342,
       "longest_ai_kill_weapon": "CR-527",
       "market_income": 1327647,
@@ -11939,7 +11939,7 @@
       "vehicle_trips": 303,
       "weapons": {
         "AK-50": 2,
-        "AKML": 50,
+        "AKML": 51,
         "BK-133": 3,
         "BK-18": 4,
         "BK-43": 1,
@@ -12363,16 +12363,16 @@
       "ids": [
         "qynAneWuqWb4SsvDXh6NQ8SNtLMuBGKYJnP7wZjNxz0="
       ],
-      "last_seen": "2026-12-20T16:57:38.535",
+      "last_seen": "2026-12-20T17:21:13.506",
       "longest_ai_kill_m": 277,
       "longest_ai_kill_weapon": "M70 Tundra",
       "market_income": 461418,
       "market_sales": 396,
       "name": "IGOR 1693",
-      "vehicle_driver_entries": 129,
+      "vehicle_driver_entries": 133,
       "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 216931.1,
-      "vehicle_trips": 102,
+      "vehicle_trip_straightline_m": 223235.8,
+      "vehicle_trips": 106,
       "weapons": {
         "AK-12M2": 7,
         "BK-18": 2,
@@ -12710,16 +12710,16 @@
       "ids": [
         "dZCoLI-8tMT6Apl6fsaSuUWIA00BlbPKisvRhb8uiHA="
       ],
-      "last_seen": "2026-12-20T16:56:20.865",
+      "last_seen": "2026-12-20T17:17:27.904",
       "longest_ai_kill_m": 248,
       "longest_ai_kill_weapon": "M70 Tundra",
       "market_income": 152075,
       "market_sales": 182,
       "name": "Nufik",
-      "vehicle_driver_entries": 163,
+      "vehicle_driver_entries": 165,
       "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 249908.6,
-      "vehicle_trips": 132,
+      "vehicle_trip_straightline_m": 257447.6,
+      "vehicle_trips": 134,
       "weapons": {
         "AUR AX": 4,
         "BK-18": 3,
@@ -15724,7 +15724,7 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 497,
+      "ai_kills": 498,
       "deaths": 14,
       "favorite_weapon": "COLT M4A1 CUSTOM",
       "favorite_weapon_kills": 154,
@@ -15732,14 +15732,14 @@
       "ids": [
         "f6CYcjodtKJa7DIYJPnETnECgQY-ap2h46tZH1TX_K8="
       ],
-      "last_seen": "2026-12-20T16:59:39.720",
+      "last_seen": "2026-12-20T17:18:42.978",
       "longest_ai_kill_m": 908,
       "longest_ai_kill_weapon": "B&T SPR300",
       "market_income": 5024718,
       "market_sales": 965,
       "name": "AkameLilith",
       "vehicle_driver_entries": 850,
-      "vehicle_passenger_entries": 20,
+      "vehicle_passenger_entries": 22,
       "vehicle_trip_straightline_m": 971297.4,
       "vehicle_trips": 516,
       "weapons": {
@@ -15755,7 +15755,7 @@
         "L15 Defense TAN": 11,
         "M110 SASS TAN": 39,
         "M70 Tundra": 3,
-        "MDT TAC21": 71,
+        "MDT TAC21": 72,
         "Mosin 91/30": 9,
         "NEMO ARMS OMEN": 38,
         "Pioneer": 3,
@@ -15767,9 +15767,9 @@
       },
       "weapon_master_kills": 154,
       "is_admin": false,
-      "aris_score": 40,
+      "aris_score": 50,
       "aris_score_breakdown": {
-        "ai_hunter": 10,
+        "ai_hunter": 20,
         "longest_shot": 30
       }
     },
@@ -16228,7 +16228,7 @@
         "IFYKBgCxZJQ3hprTFzogUNIDUC6nkjgzny-7DtCxK2Y=",
         "2) (IFYKBgCxZJQ3hprTFzogUNIDUC6nkjgzny-7DtCxK2Y="
       ],
-      "last_seen": "2026-12-20T16:58:51.108",
+      "last_seen": "2026-12-20T17:08:32.957",
       "longest_ai_kill_m": 700,
       "longest_ai_kill_weapon": "HK G28 TAN",
       "market_income": 2041221,
@@ -16236,8 +16236,8 @@
       "name": "Vladomir Velik",
       "vehicle_driver_entries": 473,
       "vehicle_passenger_entries": 8,
-      "vehicle_trip_straightline_m": 848125.8,
-      "vehicle_trips": 470,
+      "vehicle_trip_straightline_m": 855348.5,
+      "vehicle_trips": 471,
       "weapons": {
         "BK-133": 2,
         "BK-18": 2,
@@ -16683,7 +16683,7 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 243,
+      "ai_kills": 244,
       "deaths": 7,
       "favorite_weapon": "SK 59/66",
       "favorite_weapon_kills": 98,
@@ -16691,7 +16691,7 @@
       "ids": [
         "fH7MATciW3treEdDTnDc5b4jkRL_BOt4U9tgy1_K284="
       ],
-      "last_seen": "2026-12-20T16:53:11.580",
+      "last_seen": "2026-12-20T17:30:08.281",
       "longest_ai_kill_m": 342,
       "longest_ai_kill_weapon": "CR-527",
       "market_income": 1327647,
@@ -16703,7 +16703,7 @@
       "vehicle_trips": 303,
       "weapons": {
         "AK-50": 2,
-        "AKML": 50,
+        "AKML": 51,
         "BK-133": 3,
         "BK-18": 4,
         "BK-43": 1,
@@ -16901,12 +16901,12 @@
       },
       "weapon_master_kills": 356,
       "is_admin": false,
-      "aris_score": 240,
+      "aris_score": 220,
       "aris_score_breakdown": {
-        "ai_hunter": 20,
+        "ai_hunter": 10,
         "longest_shot": 100,
         "weapon_master": 90,
-        "salesman": 30
+        "salesman": 20
       }
     },
     {
@@ -16953,7 +16953,7 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 967,
+      "ai_kills": 972,
       "deaths": 6,
       "favorite_weapon": "Barrett M82A1",
       "favorite_weapon_kills": 231,
@@ -16961,7 +16961,7 @@
       "ids": [
         "npbLotwW9qBLh6IsP8u-1Qqgjw-_RPiOMi48RstNpEw="
       ],
-      "last_seen": "2026-12-20T16:37:52.725",
+      "last_seen": "2026-12-20T17:22:28.111",
       "longest_ai_kill_m": 990,
       "longest_ai_kill_weapon": "Barrett M82A1",
       "market_income": 26409258,
@@ -16988,7 +16988,7 @@
         "M70 Tundra": 25,
         "MDT TAC21": 27,
         "Noreen ULR": 64,
-        "SIG SAUER M7": 4
+        "SIG SAUER M7": 9
       },
       "weapon_master_kills": 231,
       "is_admin": false,
@@ -17046,16 +17046,16 @@
       "ids": [
         "2vyJimUYfT6p-O3_EJdgsmP_PjvONs4gsmAvXaorWGo="
       ],
-      "last_seen": "2026-12-20T17:00:32.946",
+      "last_seen": "2026-12-20T17:04:51.095",
       "longest_ai_kill_m": 841,
       "longest_ai_kill_weapon": "VS-89",
       "market_income": 2315234,
       "market_sales": 2471,
       "name": "Parazone",
-      "vehicle_driver_entries": 563,
+      "vehicle_driver_entries": 564,
       "vehicle_passenger_entries": 17,
-      "vehicle_trip_straightline_m": 1156120.2,
-      "vehicle_trips": 421,
+      "vehicle_trip_straightline_m": 1157645.4,
+      "vehicle_trips": 422,
       "weapons": {
         "BRN-180": 2,
         "Bizon": 1,
@@ -17258,16 +17258,16 @@
       "ids": [
         "Ibtc7eI9ptdJo2J6B0yC2bOftGXUuznkQ0glkYKuC9M="
       ],
-      "last_seen": "2026-12-20T16:55:46.432",
+      "last_seen": "2026-12-20T17:26:07.466",
       "longest_ai_kill_m": 489,
       "longest_ai_kill_weapon": "DMR",
-      "market_income": 9208008,
-      "market_sales": 332,
+      "market_income": 10345168,
+      "market_sales": 335,
       "name": "Dominko_O",
-      "vehicle_driver_entries": 513,
+      "vehicle_driver_entries": 520,
       "vehicle_passenger_entries": 50,
-      "vehicle_trip_straightline_m": 841832.0,
-      "vehicle_trips": 511,
+      "vehicle_trip_straightline_m": 854892.9,
+      "vehicle_trips": 518,
       "weapons": {
         "BK-18": 8,
         "COLT M4A1 CUSTOM": 5,
@@ -17436,16 +17436,16 @@
       "ids": [
         "dZCoLI-8tMT6Apl6fsaSuUWIA00BlbPKisvRhb8uiHA="
       ],
-      "last_seen": "2026-12-20T16:56:20.865",
+      "last_seen": "2026-12-20T17:17:27.904",
       "longest_ai_kill_m": 248,
       "longest_ai_kill_weapon": "M70 Tundra",
       "market_income": 152075,
       "market_sales": 182,
       "name": "Nufik",
-      "vehicle_driver_entries": 163,
+      "vehicle_driver_entries": 165,
       "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 249908.6,
-      "vehicle_trips": 132,
+      "vehicle_trip_straightline_m": 257447.6,
+      "vehicle_trips": 134,
       "weapons": {
         "AUR AX": 4,
         "BK-18": 3,
@@ -17979,16 +17979,16 @@
       "ids": [
         "g6d1bEW4V2TxWzh8fsXLT-h3mjh_C6085cf8-qSc-bM="
       ],
-      "last_seen": "2026-12-20T16:55:04.696",
+      "last_seen": "2026-12-20T17:22:14.063",
       "longest_ai_kill_m": 634,
       "longest_ai_kill_weapon": "M110 SASS",
       "market_income": 389507,
       "market_sales": 493,
       "name": "Holzby",
-      "vehicle_driver_entries": 394,
+      "vehicle_driver_entries": 398,
       "vehicle_passenger_entries": 1,
-      "vehicle_trip_straightline_m": 373332.6,
-      "vehicle_trips": 261,
+      "vehicle_trip_straightline_m": 375994.7,
+      "vehicle_trips": 264,
       "weapons": {
         "Accuracy International AWM": 16,
         "BK-18": 2,
@@ -18275,16 +18275,16 @@
       "ids": [
         "oN1b1Mx9DIxf6zLN6PLKr1S2-_H_EL-x4p0FsdDj8Xk="
       ],
-      "last_seen": "2026-12-20T16:56:39.756",
+      "last_seen": "2026-12-20T17:28:46.409",
       "longest_ai_kill_m": 614,
       "longest_ai_kill_weapon": "M110 SASS TAN",
       "market_income": 320087,
       "market_sales": 369,
       "name": "pwolf777",
-      "vehicle_driver_entries": 247,
+      "vehicle_driver_entries": 251,
       "vehicle_passenger_entries": 5,
-      "vehicle_trip_straightline_m": 342163.5,
-      "vehicle_trips": 245,
+      "vehicle_trip_straightline_m": 347240.7,
+      "vehicle_trips": 249,
       "weapons": {
         "BK-133": 3,
         "Bizon": 2,
@@ -18925,16 +18925,16 @@
       "ids": [
         "qynAneWuqWb4SsvDXh6NQ8SNtLMuBGKYJnP7wZjNxz0="
       ],
-      "last_seen": "2026-12-20T16:57:38.535",
+      "last_seen": "2026-12-20T17:21:13.506",
       "longest_ai_kill_m": 277,
       "longest_ai_kill_weapon": "M70 Tundra",
       "market_income": 461418,
       "market_sales": 396,
       "name": "IGOR 1693",
-      "vehicle_driver_entries": 129,
+      "vehicle_driver_entries": 133,
       "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 216931.1,
-      "vehicle_trips": 102,
+      "vehicle_trip_straightline_m": 223235.8,
+      "vehicle_trips": 106,
       "weapons": {
         "AK-12M2": 7,
         "BK-18": 2,
@@ -19252,30 +19252,30 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 465,
+      "ai_kills": 471,
       "deaths": 3,
       "favorite_weapon": "Desert Tech SRS-A2",
-      "favorite_weapon_kills": 155,
+      "favorite_weapon_kills": 159,
       "first_seen": "2026-11-21T17:15:40.884",
       "ids": [
         "VEIQs00w4gObJUr8ne-Yfrt9USO_Sde83RcKM2CjqEo="
       ],
-      "last_seen": "2026-12-20T17:00:29.587",
+      "last_seen": "2026-12-20T17:18:47.183",
       "longest_ai_kill_m": 725,
       "longest_ai_kill_weapon": "Desert Tech SRS-A2",
       "market_income": 2900980,
       "market_sales": 917,
       "name": "Osman (Ozzi)",
-      "vehicle_driver_entries": 790,
+      "vehicle_driver_entries": 795,
       "vehicle_passenger_entries": 70,
-      "vehicle_trip_straightline_m": 1103539.9,
-      "vehicle_trips": 555,
+      "vehicle_trip_straightline_m": 1108286.3,
+      "vehicle_trips": 560,
       "weapons": {
         "AKML": 7,
-        "COLT M4A1 CUSTOM TAN": 76,
+        "COLT M4A1 CUSTOM TAN": 78,
         "CR-527": 12,
         "DVL-10 M1 Saboteur": 6,
-        "Desert Tech SRS-A2": 155,
+        "Desert Tech SRS-A2": 159,
         "HK G28": 11,
         "M110 SASS": 122,
         "R12": 1,
@@ -19287,7 +19287,7 @@
         "Sawed-off BK-43": 2,
         "VSD": 19
       },
-      "weapon_master_kills": 155,
+      "weapon_master_kills": 159,
       "is_admin": false,
       "aris_score": 0,
       "aris_score_breakdown": {}
@@ -20369,32 +20369,32 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 32,
+      "ai_kills": 34,
       "deaths": 2,
       "favorite_weapon": "DMR",
-      "favorite_weapon_kills": 14,
+      "favorite_weapon_kills": 16,
       "first_seen": "2026-11-25T11:53:01.010",
       "ids": [
         "Fh6VrUm8Lw1Br9YpfSvEsnLJAu7nRNUpGYFRmbI089k="
       ],
-      "last_seen": "2026-12-20T14:03:24.890",
+      "last_seen": "2026-12-20T17:17:49.341",
       "longest_ai_kill_m": 657,
       "longest_ai_kill_weapon": "DMR",
       "market_income": 13251,
       "market_sales": 21,
       "name": "Icekap",
-      "vehicle_driver_entries": 0,
+      "vehicle_driver_entries": 1,
       "vehicle_passenger_entries": 34,
       "vehicle_trip_straightline_m": 0.0,
-      "vehicle_trips": 0,
+      "vehicle_trips": 1,
       "weapons": {
         "AK-12": 2,
         "CR-527": 12,
-        "DMR": 14,
+        "DMR": 16,
         "KAS-74U": 1,
         "Pioneer": 3
       },
-      "weapon_master_kills": 14,
+      "weapon_master_kills": 16,
       "is_admin": false,
       "aris_score": 0,
       "aris_score_breakdown": {}
@@ -21124,16 +21124,16 @@
       "ids": [
         "XwdQh5-9WB_43tFJt4eTku07s2ogtouYCU1FecZjjqQ="
       ],
-      "last_seen": "2026-12-20T16:59:06.011",
+      "last_seen": "2026-12-20T17:26:54.381",
       "longest_ai_kill_m": 824,
       "longest_ai_kill_weapon": "Desert Tech MDRX",
-      "market_income": 4054259,
-      "market_sales": 2079,
+      "market_income": 4089209,
+      "market_sales": 2109,
       "name": "Ryky_cz",
-      "vehicle_driver_entries": 627,
+      "vehicle_driver_entries": 629,
       "vehicle_passenger_entries": 77,
-      "vehicle_trip_straightline_m": 1204184.5,
-      "vehicle_trips": 619,
+      "vehicle_trip_straightline_m": 1213159.6,
+      "vehicle_trips": 621,
       "weapons": {
         "AK-103 TAN (Multikaliberní)": 36,
         "AK-47 GHOUL": 5,
@@ -21160,11 +21160,11 @@
       },
       "weapon_master_kills": 156,
       "is_admin": false,
-      "aris_score": 120,
+      "aris_score": 130,
       "aris_score_breakdown": {
         "ai_hunter": 50,
         "road_warrior": 50,
-        "salesman": 20
+        "salesman": 30
       }
     },
     {
@@ -23207,7 +23207,7 @@
       "ids": [
         "UAzvaffhrM6CtvVG3fCd-N7JJlYC7PV5ScdDNc13Q2o="
       ],
-      "last_seen": "2026-12-20T16:58:07.302",
+      "last_seen": "2026-12-20T17:08:34.638",
       "longest_ai_kill_m": 0,
       "longest_ai_kill_weapon": "",
       "market_income": 0,
@@ -24534,16 +24534,16 @@
       "ids": [
         "Ff88sEbTx9W0alU6uy9hUk5Nhwgyuiv1vgQgdgGwVyY="
       ],
-      "last_seen": "2026-12-20T01:06:38.520",
+      "last_seen": "2026-12-20T17:29:36.947",
       "longest_ai_kill_m": 622,
       "longest_ai_kill_weapon": "VSD",
-      "market_income": 552877,
-      "market_sales": 625,
+      "market_income": 553404,
+      "market_sales": 626,
       "name": "RACEMAN35",
-      "vehicle_driver_entries": 427,
+      "vehicle_driver_entries": 430,
       "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 639035.8,
-      "vehicle_trips": 404,
+      "vehicle_trip_straightline_m": 649294.8,
+      "vehicle_trips": 407,
       "weapons": {
         "AAC Honey Badger": 20,
         "BK-18": 3,
@@ -26067,7 +26067,7 @@
       }
     },
     {
-      "ai_kills": 967,
+      "ai_kills": 972,
       "deaths": 6,
       "favorite_weapon": "Barrett M82A1",
       "favorite_weapon_kills": 231,
@@ -26075,7 +26075,7 @@
       "ids": [
         "npbLotwW9qBLh6IsP8u-1Qqgjw-_RPiOMi48RstNpEw="
       ],
-      "last_seen": "2026-12-20T16:37:52.725",
+      "last_seen": "2026-12-20T17:22:28.111",
       "longest_ai_kill_m": 990,
       "longest_ai_kill_weapon": "Barrett M82A1",
       "market_income": 26409258,
@@ -26102,7 +26102,7 @@
         "M70 Tundra": 25,
         "MDT TAC21": 27,
         "Noreen ULR": 64,
-        "SIG SAUER M7": 4
+        "SIG SAUER M7": 9
       },
       "weapon_master_kills": 231,
       "is_admin": false,
@@ -26376,16 +26376,16 @@
       "ids": [
         "Ibtc7eI9ptdJo2J6B0yC2bOftGXUuznkQ0glkYKuC9M="
       ],
-      "last_seen": "2026-12-20T16:55:46.432",
+      "last_seen": "2026-12-20T17:26:07.466",
       "longest_ai_kill_m": 489,
       "longest_ai_kill_weapon": "DMR",
-      "market_income": 9208008,
-      "market_sales": 332,
+      "market_income": 10345168,
+      "market_sales": 335,
       "name": "Dominko_O",
-      "vehicle_driver_entries": 513,
+      "vehicle_driver_entries": 520,
       "vehicle_passenger_entries": 50,
-      "vehicle_trip_straightline_m": 841832.0,
-      "vehicle_trips": 511,
+      "vehicle_trip_straightline_m": 854892.9,
+      "vehicle_trips": 518,
       "weapons": {
         "BK-18": 8,
         "COLT M4A1 CUSTOM": 5,
@@ -26549,7 +26549,7 @@
       }
     },
     {
-      "ai_kills": 497,
+      "ai_kills": 498,
       "deaths": 14,
       "favorite_weapon": "COLT M4A1 CUSTOM",
       "favorite_weapon_kills": 154,
@@ -26557,14 +26557,14 @@
       "ids": [
         "f6CYcjodtKJa7DIYJPnETnECgQY-ap2h46tZH1TX_K8="
       ],
-      "last_seen": "2026-12-20T16:59:39.720",
+      "last_seen": "2026-12-20T17:18:42.978",
       "longest_ai_kill_m": 908,
       "longest_ai_kill_weapon": "B&T SPR300",
       "market_income": 5024718,
       "market_sales": 965,
       "name": "AkameLilith",
       "vehicle_driver_entries": 850,
-      "vehicle_passenger_entries": 20,
+      "vehicle_passenger_entries": 22,
       "vehicle_trip_straightline_m": 971297.4,
       "vehicle_trips": 516,
       "weapons": {
@@ -26580,7 +26580,7 @@
         "L15 Defense TAN": 11,
         "M110 SASS TAN": 39,
         "M70 Tundra": 3,
-        "MDT TAC21": 71,
+        "MDT TAC21": 72,
         "Mosin 91/30": 9,
         "NEMO ARMS OMEN": 38,
         "Pioneer": 3,
@@ -26592,9 +26592,9 @@
       },
       "weapon_master_kills": 154,
       "is_admin": false,
-      "aris_score": 40,
+      "aris_score": 50,
       "aris_score_breakdown": {
-        "ai_hunter": 10,
+        "ai_hunter": 20,
         "longest_shot": 30
       }
     },
@@ -26677,11 +26677,63 @@
       },
       "weapon_master_kills": 356,
       "is_admin": false,
-      "aris_score": 240,
+      "aris_score": 220,
       "aris_score_breakdown": {
-        "ai_hunter": 20,
+        "ai_hunter": 10,
         "longest_shot": 100,
         "weapon_master": 90,
+        "salesman": 20
+      }
+    },
+    {
+      "ai_kills": 623,
+      "deaths": 2,
+      "favorite_weapon": "AK-50",
+      "favorite_weapon_kills": 156,
+      "first_seen": "2026-11-03T21:58:21.485",
+      "ids": [
+        "XwdQh5-9WB_43tFJt4eTku07s2ogtouYCU1FecZjjqQ="
+      ],
+      "last_seen": "2026-12-20T17:26:54.381",
+      "longest_ai_kill_m": 824,
+      "longest_ai_kill_weapon": "Desert Tech MDRX",
+      "market_income": 4089209,
+      "market_sales": 2109,
+      "name": "Ryky_cz",
+      "vehicle_driver_entries": 629,
+      "vehicle_passenger_entries": 77,
+      "vehicle_trip_straightline_m": 1213159.6,
+      "vehicle_trips": 621,
+      "weapons": {
+        "AK-103 TAN (Multikaliberní)": 36,
+        "AK-47 GHOUL": 5,
+        "AK-50": 156,
+        "AKML": 26,
+        "B&T SPR300": 1,
+        "BK-133": 3,
+        "BK-18": 2,
+        "BRN-180": 1,
+        "Barrett Model 98B": 1,
+        "Blaze": 2,
+        "COLT M4A1 CUSTOM": 58,
+        "CR-527": 16,
+        "Desert Tech MDRX": 147,
+        "Desert Tech SRS-A2": 121,
+        "HK G28 TAN": 31,
+        "Mlock-91": 1,
+        "R12": 1,
+        "SG5-K": 1,
+        "SK 59/66": 3,
+        "Sa vz. 58 SF": 1,
+        "VS-89": 7,
+        "VSD": 3
+      },
+      "weapon_master_kills": 156,
+      "is_admin": false,
+      "aris_score": 130,
+      "aris_score_breakdown": {
+        "ai_hunter": 50,
+        "road_warrior": 50,
         "salesman": 30
       }
     },
@@ -26733,58 +26785,6 @@
       "aris_score": 70,
       "aris_score_breakdown": {
         "salesman": 70
-      }
-    },
-    {
-      "ai_kills": 623,
-      "deaths": 2,
-      "favorite_weapon": "AK-50",
-      "favorite_weapon_kills": 156,
-      "first_seen": "2026-11-03T21:58:21.485",
-      "ids": [
-        "XwdQh5-9WB_43tFJt4eTku07s2ogtouYCU1FecZjjqQ="
-      ],
-      "last_seen": "2026-12-20T16:59:06.011",
-      "longest_ai_kill_m": 824,
-      "longest_ai_kill_weapon": "Desert Tech MDRX",
-      "market_income": 4054259,
-      "market_sales": 2079,
-      "name": "Ryky_cz",
-      "vehicle_driver_entries": 627,
-      "vehicle_passenger_entries": 77,
-      "vehicle_trip_straightline_m": 1204184.5,
-      "vehicle_trips": 619,
-      "weapons": {
-        "AK-103 TAN (Multikaliberní)": 36,
-        "AK-47 GHOUL": 5,
-        "AK-50": 156,
-        "AKML": 26,
-        "B&T SPR300": 1,
-        "BK-133": 3,
-        "BK-18": 2,
-        "BRN-180": 1,
-        "Barrett Model 98B": 1,
-        "Blaze": 2,
-        "COLT M4A1 CUSTOM": 58,
-        "CR-527": 16,
-        "Desert Tech MDRX": 147,
-        "Desert Tech SRS-A2": 121,
-        "HK G28 TAN": 31,
-        "Mlock-91": 1,
-        "R12": 1,
-        "SG5-K": 1,
-        "SK 59/66": 3,
-        "Sa vz. 58 SF": 1,
-        "VS-89": 7,
-        "VSD": 3
-      },
-      "weapon_master_kills": 156,
-      "is_admin": false,
-      "aris_score": 120,
-      "aris_score_breakdown": {
-        "ai_hunter": 50,
-        "road_warrior": 50,
-        "salesman": 20
       }
     },
     {
@@ -27007,30 +27007,30 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 465,
+      "ai_kills": 471,
       "deaths": 3,
       "favorite_weapon": "Desert Tech SRS-A2",
-      "favorite_weapon_kills": 155,
+      "favorite_weapon_kills": 159,
       "first_seen": "2026-11-21T17:15:40.884",
       "ids": [
         "VEIQs00w4gObJUr8ne-Yfrt9USO_Sde83RcKM2CjqEo="
       ],
-      "last_seen": "2026-12-20T17:00:29.587",
+      "last_seen": "2026-12-20T17:18:47.183",
       "longest_ai_kill_m": 725,
       "longest_ai_kill_weapon": "Desert Tech SRS-A2",
       "market_income": 2900980,
       "market_sales": 917,
       "name": "Osman (Ozzi)",
-      "vehicle_driver_entries": 790,
+      "vehicle_driver_entries": 795,
       "vehicle_passenger_entries": 70,
-      "vehicle_trip_straightline_m": 1103539.9,
-      "vehicle_trips": 555,
+      "vehicle_trip_straightline_m": 1108286.3,
+      "vehicle_trips": 560,
       "weapons": {
         "AKML": 7,
-        "COLT M4A1 CUSTOM TAN": 76,
+        "COLT M4A1 CUSTOM TAN": 78,
         "CR-527": 12,
         "DVL-10 M1 Saboteur": 6,
-        "Desert Tech SRS-A2": 155,
+        "Desert Tech SRS-A2": 159,
         "HK G28": 11,
         "M110 SASS": 122,
         "R12": 1,
@@ -27042,7 +27042,7 @@
         "Sawed-off BK-43": 2,
         "VSD": 19
       },
-      "weapon_master_kills": 155,
+      "weapon_master_kills": 159,
       "is_admin": false,
       "aris_score": 0,
       "aris_score_breakdown": {}
@@ -27135,16 +27135,16 @@
       "ids": [
         "2vyJimUYfT6p-O3_EJdgsmP_PjvONs4gsmAvXaorWGo="
       ],
-      "last_seen": "2026-12-20T17:00:32.946",
+      "last_seen": "2026-12-20T17:04:51.095",
       "longest_ai_kill_m": 841,
       "longest_ai_kill_weapon": "VS-89",
       "market_income": 2315234,
       "market_sales": 2471,
       "name": "Parazone",
-      "vehicle_driver_entries": 563,
+      "vehicle_driver_entries": 564,
       "vehicle_passenger_entries": 17,
-      "vehicle_trip_straightline_m": 1156120.2,
-      "vehicle_trips": 421,
+      "vehicle_trip_straightline_m": 1157645.4,
+      "vehicle_trips": 422,
       "weapons": {
         "BRN-180": 2,
         "Bizon": 1,
@@ -27263,7 +27263,7 @@
         "IFYKBgCxZJQ3hprTFzogUNIDUC6nkjgzny-7DtCxK2Y=",
         "2) (IFYKBgCxZJQ3hprTFzogUNIDUC6nkjgzny-7DtCxK2Y="
       ],
-      "last_seen": "2026-12-20T16:58:51.108",
+      "last_seen": "2026-12-20T17:08:32.957",
       "longest_ai_kill_m": 700,
       "longest_ai_kill_weapon": "HK G28 TAN",
       "market_income": 2041221,
@@ -27271,8 +27271,8 @@
       "name": "Vladomir Velik",
       "vehicle_driver_entries": 473,
       "vehicle_passenger_entries": 8,
-      "vehicle_trip_straightline_m": 848125.8,
-      "vehicle_trips": 470,
+      "vehicle_trip_straightline_m": 855348.5,
+      "vehicle_trips": 471,
       "weapons": {
         "BK-133": 2,
         "BK-18": 2,
@@ -27642,7 +27642,7 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 243,
+      "ai_kills": 244,
       "deaths": 7,
       "favorite_weapon": "SK 59/66",
       "favorite_weapon_kills": 98,
@@ -27650,7 +27650,7 @@
       "ids": [
         "fH7MATciW3treEdDTnDc5b4jkRL_BOt4U9tgy1_K284="
       ],
-      "last_seen": "2026-12-20T16:53:11.580",
+      "last_seen": "2026-12-20T17:30:08.281",
       "longest_ai_kill_m": 342,
       "longest_ai_kill_weapon": "CR-527",
       "market_income": 1327647,
@@ -27662,7 +27662,7 @@
       "vehicle_trips": 303,
       "weapons": {
         "AK-50": 2,
-        "AKML": 50,
+        "AKML": 51,
         "BK-133": 3,
         "BK-18": 4,
         "BK-43": 1,
@@ -28253,16 +28253,16 @@
       "ids": [
         "Ff88sEbTx9W0alU6uy9hUk5Nhwgyuiv1vgQgdgGwVyY="
       ],
-      "last_seen": "2026-12-20T01:06:38.520",
+      "last_seen": "2026-12-20T17:29:36.947",
       "longest_ai_kill_m": 622,
       "longest_ai_kill_weapon": "VSD",
-      "market_income": 552877,
-      "market_sales": 625,
+      "market_income": 553404,
+      "market_sales": 626,
       "name": "RACEMAN35",
-      "vehicle_driver_entries": 427,
+      "vehicle_driver_entries": 430,
       "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 639035.8,
-      "vehicle_trips": 404,
+      "vehicle_trip_straightline_m": 649294.8,
+      "vehicle_trips": 407,
       "weapons": {
         "AAC Honey Badger": 20,
         "BK-18": 3,
@@ -28290,16 +28290,16 @@
       "ids": [
         "qynAneWuqWb4SsvDXh6NQ8SNtLMuBGKYJnP7wZjNxz0="
       ],
-      "last_seen": "2026-12-20T16:57:38.535",
+      "last_seen": "2026-12-20T17:21:13.506",
       "longest_ai_kill_m": 277,
       "longest_ai_kill_weapon": "M70 Tundra",
       "market_income": 461418,
       "market_sales": 396,
       "name": "IGOR 1693",
-      "vehicle_driver_entries": 129,
+      "vehicle_driver_entries": 133,
       "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 216931.1,
-      "vehicle_trips": 102,
+      "vehicle_trip_straightline_m": 223235.8,
+      "vehicle_trips": 106,
       "weapons": {
         "AK-12M2": 7,
         "BK-18": 2,
@@ -28399,16 +28399,16 @@
       "ids": [
         "g6d1bEW4V2TxWzh8fsXLT-h3mjh_C6085cf8-qSc-bM="
       ],
-      "last_seen": "2026-12-20T16:55:04.696",
+      "last_seen": "2026-12-20T17:22:14.063",
       "longest_ai_kill_m": 634,
       "longest_ai_kill_weapon": "M110 SASS",
       "market_income": 389507,
       "market_sales": 493,
       "name": "Holzby",
-      "vehicle_driver_entries": 394,
+      "vehicle_driver_entries": 398,
       "vehicle_passenger_entries": 1,
-      "vehicle_trip_straightline_m": 373332.6,
-      "vehicle_trips": 261,
+      "vehicle_trip_straightline_m": 375994.7,
+      "vehicle_trips": 264,
       "weapons": {
         "Accuracy International AWM": 16,
         "BK-18": 2,
@@ -28548,16 +28548,16 @@
       "ids": [
         "oN1b1Mx9DIxf6zLN6PLKr1S2-_H_EL-x4p0FsdDj8Xk="
       ],
-      "last_seen": "2026-12-20T16:56:39.756",
+      "last_seen": "2026-12-20T17:28:46.409",
       "longest_ai_kill_m": 614,
       "longest_ai_kill_weapon": "M110 SASS TAN",
       "market_income": 320087,
       "market_sales": 369,
       "name": "pwolf777",
-      "vehicle_driver_entries": 247,
+      "vehicle_driver_entries": 251,
       "vehicle_passenger_entries": 5,
-      "vehicle_trip_straightline_m": 342163.5,
-      "vehicle_trips": 245,
+      "vehicle_trip_straightline_m": 347240.7,
+      "vehicle_trips": 249,
       "weapons": {
         "BK-133": 3,
         "Bizon": 2,
@@ -28940,16 +28940,16 @@
       "ids": [
         "dZCoLI-8tMT6Apl6fsaSuUWIA00BlbPKisvRhb8uiHA="
       ],
-      "last_seen": "2026-12-20T16:56:20.865",
+      "last_seen": "2026-12-20T17:17:27.904",
       "longest_ai_kill_m": 248,
       "longest_ai_kill_weapon": "M70 Tundra",
       "market_income": 152075,
       "market_sales": 182,
       "name": "Nufik",
-      "vehicle_driver_entries": 163,
+      "vehicle_driver_entries": 165,
       "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 249908.6,
-      "vehicle_trips": 132,
+      "vehicle_trip_straightline_m": 257447.6,
+      "vehicle_trips": 134,
       "weapons": {
         "AUR AX": 4,
         "BK-18": 3,
@@ -30464,32 +30464,32 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 32,
+      "ai_kills": 34,
       "deaths": 2,
       "favorite_weapon": "DMR",
-      "favorite_weapon_kills": 14,
+      "favorite_weapon_kills": 16,
       "first_seen": "2026-11-25T11:53:01.010",
       "ids": [
         "Fh6VrUm8Lw1Br9YpfSvEsnLJAu7nRNUpGYFRmbI089k="
       ],
-      "last_seen": "2026-12-20T14:03:24.890",
+      "last_seen": "2026-12-20T17:17:49.341",
       "longest_ai_kill_m": 657,
       "longest_ai_kill_weapon": "DMR",
       "market_income": 13251,
       "market_sales": 21,
       "name": "Icekap",
-      "vehicle_driver_entries": 0,
+      "vehicle_driver_entries": 1,
       "vehicle_passenger_entries": 34,
       "vehicle_trip_straightline_m": 0.0,
-      "vehicle_trips": 0,
+      "vehicle_trips": 1,
       "weapons": {
         "AK-12": 2,
         "CR-527": 12,
-        "DMR": 14,
+        "DMR": 16,
         "KAS-74U": 1,
         "Pioneer": 3
       },
-      "weapon_master_kills": 14,
+      "weapon_master_kills": 16,
       "is_admin": false,
       "aris_score": 0,
       "aris_score_breakdown": {}
@@ -31349,7 +31349,7 @@
       }
     },
     {
-      "ai_kills": 967,
+      "ai_kills": 972,
       "deaths": 6,
       "favorite_weapon": "Barrett M82A1",
       "favorite_weapon_kills": 231,
@@ -31357,7 +31357,7 @@
       "ids": [
         "npbLotwW9qBLh6IsP8u-1Qqgjw-_RPiOMi48RstNpEw="
       ],
-      "last_seen": "2026-12-20T16:37:52.725",
+      "last_seen": "2026-12-20T17:22:28.111",
       "longest_ai_kill_m": 990,
       "longest_ai_kill_weapon": "Barrett M82A1",
       "market_income": 26409258,
@@ -31384,7 +31384,7 @@
         "M70 Tundra": 25,
         "MDT TAC21": 27,
         "Noreen ULR": 64,
-        "SIG SAUER M7": 4
+        "SIG SAUER M7": 9
       },
       "weapon_master_kills": 231,
       "is_admin": false,
@@ -31496,16 +31496,16 @@
       "ids": [
         "XwdQh5-9WB_43tFJt4eTku07s2ogtouYCU1FecZjjqQ="
       ],
-      "last_seen": "2026-12-20T16:59:06.011",
+      "last_seen": "2026-12-20T17:26:54.381",
       "longest_ai_kill_m": 824,
       "longest_ai_kill_weapon": "Desert Tech MDRX",
-      "market_income": 4054259,
-      "market_sales": 2079,
+      "market_income": 4089209,
+      "market_sales": 2109,
       "name": "Ryky_cz",
-      "vehicle_driver_entries": 627,
+      "vehicle_driver_entries": 629,
       "vehicle_passenger_entries": 77,
-      "vehicle_trip_straightline_m": 1204184.5,
-      "vehicle_trips": 619,
+      "vehicle_trip_straightline_m": 1213159.6,
+      "vehicle_trips": 621,
       "weapons": {
         "AK-103 TAN (Multikaliberní)": 36,
         "AK-47 GHOUL": 5,
@@ -31532,11 +31532,11 @@
       },
       "weapon_master_kills": 156,
       "is_admin": false,
-      "aris_score": 120,
+      "aris_score": 130,
       "aris_score_breakdown": {
         "ai_hunter": 50,
         "road_warrior": 50,
-        "salesman": 20
+        "salesman": 30
       }
     },
     {
@@ -31691,16 +31691,16 @@
       "ids": [
         "2vyJimUYfT6p-O3_EJdgsmP_PjvONs4gsmAvXaorWGo="
       ],
-      "last_seen": "2026-12-20T17:00:32.946",
+      "last_seen": "2026-12-20T17:04:51.095",
       "longest_ai_kill_m": 841,
       "longest_ai_kill_weapon": "VS-89",
       "market_income": 2315234,
       "market_sales": 2471,
       "name": "Parazone",
-      "vehicle_driver_entries": 563,
+      "vehicle_driver_entries": 564,
       "vehicle_passenger_entries": 17,
-      "vehicle_trip_straightline_m": 1156120.2,
-      "vehicle_trips": 421,
+      "vehicle_trip_straightline_m": 1157645.4,
+      "vehicle_trips": 422,
       "weapons": {
         "BRN-180": 2,
         "Bizon": 1,
@@ -31726,30 +31726,30 @@
       }
     },
     {
-      "ai_kills": 465,
+      "ai_kills": 471,
       "deaths": 3,
       "favorite_weapon": "Desert Tech SRS-A2",
-      "favorite_weapon_kills": 155,
+      "favorite_weapon_kills": 159,
       "first_seen": "2026-11-21T17:15:40.884",
       "ids": [
         "VEIQs00w4gObJUr8ne-Yfrt9USO_Sde83RcKM2CjqEo="
       ],
-      "last_seen": "2026-12-20T17:00:29.587",
+      "last_seen": "2026-12-20T17:18:47.183",
       "longest_ai_kill_m": 725,
       "longest_ai_kill_weapon": "Desert Tech SRS-A2",
       "market_income": 2900980,
       "market_sales": 917,
       "name": "Osman (Ozzi)",
-      "vehicle_driver_entries": 790,
+      "vehicle_driver_entries": 795,
       "vehicle_passenger_entries": 70,
-      "vehicle_trip_straightline_m": 1103539.9,
-      "vehicle_trips": 555,
+      "vehicle_trip_straightline_m": 1108286.3,
+      "vehicle_trips": 560,
       "weapons": {
         "AKML": 7,
-        "COLT M4A1 CUSTOM TAN": 76,
+        "COLT M4A1 CUSTOM TAN": 78,
         "CR-527": 12,
         "DVL-10 M1 Saboteur": 6,
-        "Desert Tech SRS-A2": 155,
+        "Desert Tech SRS-A2": 159,
         "HK G28": 11,
         "M110 SASS": 122,
         "R12": 1,
@@ -31761,7 +31761,7 @@
         "Sawed-off BK-43": 2,
         "VSD": 19
       },
-      "weapon_master_kills": 155,
+      "weapon_master_kills": 159,
       "is_admin": false,
       "aris_score": 0,
       "aris_score_breakdown": {}
@@ -31860,7 +31860,7 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 497,
+      "ai_kills": 498,
       "deaths": 14,
       "favorite_weapon": "COLT M4A1 CUSTOM",
       "favorite_weapon_kills": 154,
@@ -31868,14 +31868,14 @@
       "ids": [
         "f6CYcjodtKJa7DIYJPnETnECgQY-ap2h46tZH1TX_K8="
       ],
-      "last_seen": "2026-12-20T16:59:39.720",
+      "last_seen": "2026-12-20T17:18:42.978",
       "longest_ai_kill_m": 908,
       "longest_ai_kill_weapon": "B&T SPR300",
       "market_income": 5024718,
       "market_sales": 965,
       "name": "AkameLilith",
       "vehicle_driver_entries": 850,
-      "vehicle_passenger_entries": 20,
+      "vehicle_passenger_entries": 22,
       "vehicle_trip_straightline_m": 971297.4,
       "vehicle_trips": 516,
       "weapons": {
@@ -31891,7 +31891,7 @@
         "L15 Defense TAN": 11,
         "M110 SASS TAN": 39,
         "M70 Tundra": 3,
-        "MDT TAC21": 71,
+        "MDT TAC21": 72,
         "Mosin 91/30": 9,
         "NEMO ARMS OMEN": 38,
         "Pioneer": 3,
@@ -31903,9 +31903,9 @@
       },
       "weapon_master_kills": 154,
       "is_admin": false,
-      "aris_score": 40,
+      "aris_score": 50,
       "aris_score_breakdown": {
-        "ai_hunter": 10,
+        "ai_hunter": 20,
         "longest_shot": 30
       }
     },
@@ -32001,7 +32001,7 @@
         "IFYKBgCxZJQ3hprTFzogUNIDUC6nkjgzny-7DtCxK2Y=",
         "2) (IFYKBgCxZJQ3hprTFzogUNIDUC6nkjgzny-7DtCxK2Y="
       ],
-      "last_seen": "2026-12-20T16:58:51.108",
+      "last_seen": "2026-12-20T17:08:32.957",
       "longest_ai_kill_m": 700,
       "longest_ai_kill_weapon": "HK G28 TAN",
       "market_income": 2041221,
@@ -32009,8 +32009,8 @@
       "name": "Vladomir Velik",
       "vehicle_driver_entries": 473,
       "vehicle_passenger_entries": 8,
-      "vehicle_trip_straightline_m": 848125.8,
-      "vehicle_trips": 470,
+      "vehicle_trip_straightline_m": 855348.5,
+      "vehicle_trips": 471,
       "weapons": {
         "BK-133": 2,
         "BK-18": 2,
@@ -32028,6 +32028,43 @@
       "is_admin": false,
       "aris_score": 0,
       "aris_score_breakdown": {}
+    },
+    {
+      "ai_kills": 151,
+      "deaths": 5,
+      "favorite_weapon": "DMR",
+      "favorite_weapon_kills": 72,
+      "first_seen": "2026-11-03T21:57:45.782",
+      "ids": [
+        "Ibtc7eI9ptdJo2J6B0yC2bOftGXUuznkQ0glkYKuC9M="
+      ],
+      "last_seen": "2026-12-20T17:26:07.466",
+      "longest_ai_kill_m": 489,
+      "longest_ai_kill_weapon": "DMR",
+      "market_income": 10345168,
+      "market_sales": 335,
+      "name": "Dominko_O",
+      "vehicle_driver_entries": 520,
+      "vehicle_passenger_entries": 50,
+      "vehicle_trip_straightline_m": 854892.9,
+      "vehicle_trips": 518,
+      "weapons": {
+        "BK-18": 8,
+        "COLT M4A1 CUSTOM": 5,
+        "CR-527": 19,
+        "DMR": 72,
+        "DVL-10 M2 Urbana": 3,
+        "HK433 TAN": 2,
+        "IJ-70": 1,
+        "LMT M900 DMR": 38,
+        "SG5-K": 3
+      },
+      "weapon_master_kills": 72,
+      "is_admin": false,
+      "aris_score": 10,
+      "aris_score_breakdown": {
+        "trader_king": 10
+      }
     },
     {
       "ai_kills": 507,
@@ -32068,43 +32105,6 @@
         "longest_shot": 10,
         "weapon_master": 60,
         "salesman": 50
-      }
-    },
-    {
-      "ai_kills": 151,
-      "deaths": 5,
-      "favorite_weapon": "DMR",
-      "favorite_weapon_kills": 72,
-      "first_seen": "2026-11-03T21:57:45.782",
-      "ids": [
-        "Ibtc7eI9ptdJo2J6B0yC2bOftGXUuznkQ0glkYKuC9M="
-      ],
-      "last_seen": "2026-12-20T16:55:46.432",
-      "longest_ai_kill_m": 489,
-      "longest_ai_kill_weapon": "DMR",
-      "market_income": 9208008,
-      "market_sales": 332,
-      "name": "Dominko_O",
-      "vehicle_driver_entries": 513,
-      "vehicle_passenger_entries": 50,
-      "vehicle_trip_straightline_m": 841832.0,
-      "vehicle_trips": 511,
-      "weapons": {
-        "BK-18": 8,
-        "COLT M4A1 CUSTOM": 5,
-        "CR-527": 19,
-        "DMR": 72,
-        "DVL-10 M2 Urbana": 3,
-        "HK433 TAN": 2,
-        "IJ-70": 1,
-        "LMT M900 DMR": 38,
-        "SG5-K": 3
-      },
-      "weapon_master_kills": 72,
-      "is_admin": false,
-      "aris_score": 10,
-      "aris_score_breakdown": {
-        "trader_king": 10
       }
     },
     {
@@ -32356,12 +32356,12 @@
       },
       "weapon_master_kills": 356,
       "is_admin": false,
-      "aris_score": 240,
+      "aris_score": 220,
       "aris_score_breakdown": {
-        "ai_hunter": 20,
+        "ai_hunter": 10,
         "longest_shot": 100,
         "weapon_master": 90,
-        "salesman": 30
+        "salesman": 20
       }
     },
     {
@@ -32373,16 +32373,16 @@
       "ids": [
         "Ff88sEbTx9W0alU6uy9hUk5Nhwgyuiv1vgQgdgGwVyY="
       ],
-      "last_seen": "2026-12-20T01:06:38.520",
+      "last_seen": "2026-12-20T17:29:36.947",
       "longest_ai_kill_m": 622,
       "longest_ai_kill_weapon": "VSD",
-      "market_income": 552877,
-      "market_sales": 625,
+      "market_income": 553404,
+      "market_sales": 626,
       "name": "RACEMAN35",
-      "vehicle_driver_entries": 427,
+      "vehicle_driver_entries": 430,
       "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 639035.8,
-      "vehicle_trips": 404,
+      "vehicle_trip_straightline_m": 649294.8,
+      "vehicle_trips": 407,
       "weapons": {
         "AAC Honey Badger": 20,
         "BK-18": 3,
@@ -32478,7 +32478,7 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 243,
+      "ai_kills": 244,
       "deaths": 7,
       "favorite_weapon": "SK 59/66",
       "favorite_weapon_kills": 98,
@@ -32486,7 +32486,7 @@
       "ids": [
         "fH7MATciW3treEdDTnDc5b4jkRL_BOt4U9tgy1_K284="
       ],
-      "last_seen": "2026-12-20T16:53:11.580",
+      "last_seen": "2026-12-20T17:30:08.281",
       "longest_ai_kill_m": 342,
       "longest_ai_kill_weapon": "CR-527",
       "market_income": 1327647,
@@ -32498,7 +32498,7 @@
       "vehicle_trips": 303,
       "weapons": {
         "AK-50": 2,
-        "AKML": 50,
+        "AKML": 51,
         "BK-133": 3,
         "BK-18": 4,
         "BK-43": 1,
@@ -32935,16 +32935,16 @@
       "ids": [
         "g6d1bEW4V2TxWzh8fsXLT-h3mjh_C6085cf8-qSc-bM="
       ],
-      "last_seen": "2026-12-20T16:55:04.696",
+      "last_seen": "2026-12-20T17:22:14.063",
       "longest_ai_kill_m": 634,
       "longest_ai_kill_weapon": "M110 SASS",
       "market_income": 389507,
       "market_sales": 493,
       "name": "Holzby",
-      "vehicle_driver_entries": 394,
+      "vehicle_driver_entries": 398,
       "vehicle_passenger_entries": 1,
-      "vehicle_trip_straightline_m": 373332.6,
-      "vehicle_trips": 261,
+      "vehicle_trip_straightline_m": 375994.7,
+      "vehicle_trips": 264,
       "weapons": {
         "Accuracy International AWM": 16,
         "BK-18": 2,
@@ -33089,16 +33089,16 @@
       "ids": [
         "oN1b1Mx9DIxf6zLN6PLKr1S2-_H_EL-x4p0FsdDj8Xk="
       ],
-      "last_seen": "2026-12-20T16:56:39.756",
+      "last_seen": "2026-12-20T17:28:46.409",
       "longest_ai_kill_m": 614,
       "longest_ai_kill_weapon": "M110 SASS TAN",
       "market_income": 320087,
       "market_sales": 369,
       "name": "pwolf777",
-      "vehicle_driver_entries": 247,
+      "vehicle_driver_entries": 251,
       "vehicle_passenger_entries": 5,
-      "vehicle_trip_straightline_m": 342163.5,
-      "vehicle_trips": 245,
+      "vehicle_trip_straightline_m": 347240.7,
+      "vehicle_trips": 249,
       "weapons": {
         "BK-133": 3,
         "Bizon": 2,
@@ -33471,16 +33471,16 @@
       "ids": [
         "dZCoLI-8tMT6Apl6fsaSuUWIA00BlbPKisvRhb8uiHA="
       ],
-      "last_seen": "2026-12-20T16:56:20.865",
+      "last_seen": "2026-12-20T17:17:27.904",
       "longest_ai_kill_m": 248,
       "longest_ai_kill_weapon": "M70 Tundra",
       "market_income": 152075,
       "market_sales": 182,
       "name": "Nufik",
-      "vehicle_driver_entries": 163,
+      "vehicle_driver_entries": 165,
       "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 249908.6,
-      "vehicle_trips": 132,
+      "vehicle_trip_straightline_m": 257447.6,
+      "vehicle_trips": 134,
       "weapons": {
         "AUR AX": 4,
         "BK-18": 3,
@@ -33647,6 +33647,39 @@
       "aris_score_breakdown": {}
     },
     {
+      "ai_kills": 61,
+      "deaths": 3,
+      "favorite_weapon": "CR-527",
+      "favorite_weapon_kills": 27,
+      "first_seen": "2026-11-04T18:02:45.090",
+      "ids": [
+        "qynAneWuqWb4SsvDXh6NQ8SNtLMuBGKYJnP7wZjNxz0="
+      ],
+      "last_seen": "2026-12-20T17:21:13.506",
+      "longest_ai_kill_m": 277,
+      "longest_ai_kill_weapon": "M70 Tundra",
+      "market_income": 461418,
+      "market_sales": 396,
+      "name": "IGOR 1693",
+      "vehicle_driver_entries": 133,
+      "vehicle_passenger_entries": 0,
+      "vehicle_trip_straightline_m": 223235.8,
+      "vehicle_trips": 106,
+      "weapons": {
+        "AK-12M2": 7,
+        "BK-18": 2,
+        "CR-527": 27,
+        "Crossbow": 1,
+        "FX-45": 2,
+        "M70 Tundra": 21,
+        "R12": 1
+      },
+      "weapon_master_kills": 27,
+      "is_admin": false,
+      "aris_score": 0,
+      "aris_score_breakdown": {}
+    },
+    {
       "ai_kills": 52,
       "deaths": 1,
       "favorite_weapon": "M70 Tundra",
@@ -33673,39 +33706,6 @@
         "R12": 1
       },
       "weapon_master_kills": 33,
-      "is_admin": false,
-      "aris_score": 0,
-      "aris_score_breakdown": {}
-    },
-    {
-      "ai_kills": 61,
-      "deaths": 3,
-      "favorite_weapon": "CR-527",
-      "favorite_weapon_kills": 27,
-      "first_seen": "2026-11-04T18:02:45.090",
-      "ids": [
-        "qynAneWuqWb4SsvDXh6NQ8SNtLMuBGKYJnP7wZjNxz0="
-      ],
-      "last_seen": "2026-12-20T16:57:38.535",
-      "longest_ai_kill_m": 277,
-      "longest_ai_kill_weapon": "M70 Tundra",
-      "market_income": 461418,
-      "market_sales": 396,
-      "name": "IGOR 1693",
-      "vehicle_driver_entries": 129,
-      "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 216931.1,
-      "vehicle_trips": 102,
-      "weapons": {
-        "AK-12M2": 7,
-        "BK-18": 2,
-        "CR-527": 27,
-        "Crossbow": 1,
-        "FX-45": 2,
-        "M70 Tundra": 21,
-        "R12": 1
-      },
-      "weapon_master_kills": 27,
       "is_admin": false,
       "aris_score": 0,
       "aris_score_breakdown": {}
@@ -36178,12 +36178,12 @@
       },
       "weapon_master_kills": 356,
       "is_admin": false,
-      "aris_score": 240,
+      "aris_score": 220,
       "aris_score_breakdown": {
-        "ai_hunter": 20,
+        "ai_hunter": 10,
         "longest_shot": 100,
         "weapon_master": 90,
-        "salesman": 30
+        "salesman": 20
       }
     },
     {
@@ -36363,7 +36363,7 @@
       }
     },
     {
-      "ai_kills": 967,
+      "ai_kills": 972,
       "deaths": 6,
       "favorite_weapon": "Barrett M82A1",
       "favorite_weapon_kills": 231,
@@ -36371,7 +36371,7 @@
       "ids": [
         "npbLotwW9qBLh6IsP8u-1Qqgjw-_RPiOMi48RstNpEw="
       ],
-      "last_seen": "2026-12-20T16:37:52.725",
+      "last_seen": "2026-12-20T17:22:28.111",
       "longest_ai_kill_m": 990,
       "longest_ai_kill_weapon": "Barrett M82A1",
       "market_income": 26409258,
@@ -36398,7 +36398,7 @@
         "M70 Tundra": 25,
         "MDT TAC21": 27,
         "Noreen ULR": 64,
-        "SIG SAUER M7": 4
+        "SIG SAUER M7": 9
       },
       "weapon_master_kills": 231,
       "is_admin": false,
@@ -36691,6 +36691,47 @@
       }
     },
     {
+      "ai_kills": 471,
+      "deaths": 3,
+      "favorite_weapon": "Desert Tech SRS-A2",
+      "favorite_weapon_kills": 159,
+      "first_seen": "2026-11-21T17:15:40.884",
+      "ids": [
+        "VEIQs00w4gObJUr8ne-Yfrt9USO_Sde83RcKM2CjqEo="
+      ],
+      "last_seen": "2026-12-20T17:18:47.183",
+      "longest_ai_kill_m": 725,
+      "longest_ai_kill_weapon": "Desert Tech SRS-A2",
+      "market_income": 2900980,
+      "market_sales": 917,
+      "name": "Osman (Ozzi)",
+      "vehicle_driver_entries": 795,
+      "vehicle_passenger_entries": 70,
+      "vehicle_trip_straightline_m": 1108286.3,
+      "vehicle_trips": 560,
+      "weapons": {
+        "AKML": 7,
+        "COLT M4A1 CUSTOM TAN": 78,
+        "CR-527": 12,
+        "DVL-10 M1 Saboteur": 6,
+        "Desert Tech SRS-A2": 159,
+        "HK G28": 11,
+        "M110 SASS": 122,
+        "R12": 1,
+        "Revolver": 2,
+        "SG5-K": 2,
+        "SSG 82": 2,
+        "STEYR AUG A3": 47,
+        "Saiga-12K": 1,
+        "Sawed-off BK-43": 2,
+        "VSD": 19
+      },
+      "weapon_master_kills": 159,
+      "is_admin": false,
+      "aris_score": 0,
+      "aris_score_breakdown": {}
+    },
+    {
       "ai_kills": 623,
       "deaths": 2,
       "favorite_weapon": "AK-50",
@@ -36699,16 +36740,16 @@
       "ids": [
         "XwdQh5-9WB_43tFJt4eTku07s2ogtouYCU1FecZjjqQ="
       ],
-      "last_seen": "2026-12-20T16:59:06.011",
+      "last_seen": "2026-12-20T17:26:54.381",
       "longest_ai_kill_m": 824,
       "longest_ai_kill_weapon": "Desert Tech MDRX",
-      "market_income": 4054259,
-      "market_sales": 2079,
+      "market_income": 4089209,
+      "market_sales": 2109,
       "name": "Ryky_cz",
-      "vehicle_driver_entries": 627,
+      "vehicle_driver_entries": 629,
       "vehicle_passenger_entries": 77,
-      "vehicle_trip_straightline_m": 1204184.5,
-      "vehicle_trips": 619,
+      "vehicle_trip_straightline_m": 1213159.6,
+      "vehicle_trips": 621,
       "weapons": {
         "AK-103 TAN (Multikaliberní)": 36,
         "AK-47 GHOUL": 5,
@@ -36735,56 +36776,15 @@
       },
       "weapon_master_kills": 156,
       "is_admin": false,
-      "aris_score": 120,
+      "aris_score": 130,
       "aris_score_breakdown": {
         "ai_hunter": 50,
         "road_warrior": 50,
-        "salesman": 20
+        "salesman": 30
       }
     },
     {
-      "ai_kills": 465,
-      "deaths": 3,
-      "favorite_weapon": "Desert Tech SRS-A2",
-      "favorite_weapon_kills": 155,
-      "first_seen": "2026-11-21T17:15:40.884",
-      "ids": [
-        "VEIQs00w4gObJUr8ne-Yfrt9USO_Sde83RcKM2CjqEo="
-      ],
-      "last_seen": "2026-12-20T17:00:29.587",
-      "longest_ai_kill_m": 725,
-      "longest_ai_kill_weapon": "Desert Tech SRS-A2",
-      "market_income": 2900980,
-      "market_sales": 917,
-      "name": "Osman (Ozzi)",
-      "vehicle_driver_entries": 790,
-      "vehicle_passenger_entries": 70,
-      "vehicle_trip_straightline_m": 1103539.9,
-      "vehicle_trips": 555,
-      "weapons": {
-        "AKML": 7,
-        "COLT M4A1 CUSTOM TAN": 76,
-        "CR-527": 12,
-        "DVL-10 M1 Saboteur": 6,
-        "Desert Tech SRS-A2": 155,
-        "HK G28": 11,
-        "M110 SASS": 122,
-        "R12": 1,
-        "Revolver": 2,
-        "SG5-K": 2,
-        "SSG 82": 2,
-        "STEYR AUG A3": 47,
-        "Saiga-12K": 1,
-        "Sawed-off BK-43": 2,
-        "VSD": 19
-      },
-      "weapon_master_kills": 155,
-      "is_admin": false,
-      "aris_score": 0,
-      "aris_score_breakdown": {}
-    },
-    {
-      "ai_kills": 497,
+      "ai_kills": 498,
       "deaths": 14,
       "favorite_weapon": "COLT M4A1 CUSTOM",
       "favorite_weapon_kills": 154,
@@ -36792,14 +36792,14 @@
       "ids": [
         "f6CYcjodtKJa7DIYJPnETnECgQY-ap2h46tZH1TX_K8="
       ],
-      "last_seen": "2026-12-20T16:59:39.720",
+      "last_seen": "2026-12-20T17:18:42.978",
       "longest_ai_kill_m": 908,
       "longest_ai_kill_weapon": "B&T SPR300",
       "market_income": 5024718,
       "market_sales": 965,
       "name": "AkameLilith",
       "vehicle_driver_entries": 850,
-      "vehicle_passenger_entries": 20,
+      "vehicle_passenger_entries": 22,
       "vehicle_trip_straightline_m": 971297.4,
       "vehicle_trips": 516,
       "weapons": {
@@ -36815,7 +36815,7 @@
         "L15 Defense TAN": 11,
         "M110 SASS TAN": 39,
         "M70 Tundra": 3,
-        "MDT TAC21": 71,
+        "MDT TAC21": 72,
         "Mosin 91/30": 9,
         "NEMO ARMS OMEN": 38,
         "Pioneer": 3,
@@ -36827,9 +36827,9 @@
       },
       "weapon_master_kills": 154,
       "is_admin": false,
-      "aris_score": 40,
+      "aris_score": 50,
       "aris_score_breakdown": {
-        "ai_hunter": 10,
+        "ai_hunter": 20,
         "longest_shot": 30
       }
     },
@@ -37213,16 +37213,16 @@
       "ids": [
         "2vyJimUYfT6p-O3_EJdgsmP_PjvONs4gsmAvXaorWGo="
       ],
-      "last_seen": "2026-12-20T17:00:32.946",
+      "last_seen": "2026-12-20T17:04:51.095",
       "longest_ai_kill_m": 841,
       "longest_ai_kill_weapon": "VS-89",
       "market_income": 2315234,
       "market_sales": 2471,
       "name": "Parazone",
-      "vehicle_driver_entries": 563,
+      "vehicle_driver_entries": 564,
       "vehicle_passenger_entries": 17,
-      "vehicle_trip_straightline_m": 1156120.2,
-      "vehicle_trips": 421,
+      "vehicle_trip_straightline_m": 1157645.4,
+      "vehicle_trips": 422,
       "weapons": {
         "BRN-180": 2,
         "Bizon": 1,
@@ -37248,7 +37248,7 @@
       }
     },
     {
-      "ai_kills": 243,
+      "ai_kills": 244,
       "deaths": 7,
       "favorite_weapon": "SK 59/66",
       "favorite_weapon_kills": 98,
@@ -37256,7 +37256,7 @@
       "ids": [
         "fH7MATciW3treEdDTnDc5b4jkRL_BOt4U9tgy1_K284="
       ],
-      "last_seen": "2026-12-20T16:53:11.580",
+      "last_seen": "2026-12-20T17:30:08.281",
       "longest_ai_kill_m": 342,
       "longest_ai_kill_weapon": "CR-527",
       "market_income": 1327647,
@@ -37268,7 +37268,7 @@
       "vehicle_trips": 303,
       "weapons": {
         "AK-50": 2,
-        "AKML": 50,
+        "AKML": 51,
         "BK-133": 3,
         "BK-18": 4,
         "BK-43": 1,
@@ -37599,16 +37599,16 @@
       "ids": [
         "Ibtc7eI9ptdJo2J6B0yC2bOftGXUuznkQ0glkYKuC9M="
       ],
-      "last_seen": "2026-12-20T16:55:46.432",
+      "last_seen": "2026-12-20T17:26:07.466",
       "longest_ai_kill_m": 489,
       "longest_ai_kill_weapon": "DMR",
-      "market_income": 9208008,
-      "market_sales": 332,
+      "market_income": 10345168,
+      "market_sales": 335,
       "name": "Dominko_O",
-      "vehicle_driver_entries": 513,
+      "vehicle_driver_entries": 520,
       "vehicle_passenger_entries": 50,
-      "vehicle_trip_straightline_m": 841832.0,
-      "vehicle_trips": 511,
+      "vehicle_trip_straightline_m": 854892.9,
+      "vehicle_trips": 518,
       "weapons": {
         "BK-18": 8,
         "COLT M4A1 CUSTOM": 5,
@@ -37834,7 +37834,7 @@
         "IFYKBgCxZJQ3hprTFzogUNIDUC6nkjgzny-7DtCxK2Y=",
         "2) (IFYKBgCxZJQ3hprTFzogUNIDUC6nkjgzny-7DtCxK2Y="
       ],
-      "last_seen": "2026-12-20T16:58:51.108",
+      "last_seen": "2026-12-20T17:08:32.957",
       "longest_ai_kill_m": 700,
       "longest_ai_kill_weapon": "HK G28 TAN",
       "market_income": 2041221,
@@ -37842,8 +37842,8 @@
       "name": "Vladomir Velik",
       "vehicle_driver_entries": 473,
       "vehicle_passenger_entries": 8,
-      "vehicle_trip_straightline_m": 848125.8,
-      "vehicle_trips": 470,
+      "vehicle_trip_straightline_m": 855348.5,
+      "vehicle_trips": 471,
       "weapons": {
         "BK-133": 2,
         "BK-18": 2,
@@ -38023,16 +38023,16 @@
       "ids": [
         "g6d1bEW4V2TxWzh8fsXLT-h3mjh_C6085cf8-qSc-bM="
       ],
-      "last_seen": "2026-12-20T16:55:04.696",
+      "last_seen": "2026-12-20T17:22:14.063",
       "longest_ai_kill_m": 634,
       "longest_ai_kill_weapon": "M110 SASS",
       "market_income": 389507,
       "market_sales": 493,
       "name": "Holzby",
-      "vehicle_driver_entries": 394,
+      "vehicle_driver_entries": 398,
       "vehicle_passenger_entries": 1,
-      "vehicle_trip_straightline_m": 373332.6,
-      "vehicle_trips": 261,
+      "vehicle_trip_straightline_m": 375994.7,
+      "vehicle_trips": 264,
       "weapons": {
         "Accuracy International AWM": 16,
         "BK-18": 2,
@@ -38103,16 +38103,16 @@
       "ids": [
         "Ff88sEbTx9W0alU6uy9hUk5Nhwgyuiv1vgQgdgGwVyY="
       ],
-      "last_seen": "2026-12-20T01:06:38.520",
+      "last_seen": "2026-12-20T17:29:36.947",
       "longest_ai_kill_m": 622,
       "longest_ai_kill_weapon": "VSD",
-      "market_income": 552877,
-      "market_sales": 625,
+      "market_income": 553404,
+      "market_sales": 626,
       "name": "RACEMAN35",
-      "vehicle_driver_entries": 427,
+      "vehicle_driver_entries": 430,
       "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 639035.8,
-      "vehicle_trips": 404,
+      "vehicle_trip_straightline_m": 649294.8,
+      "vehicle_trips": 407,
       "weapons": {
         "AAC Honey Badger": 20,
         "BK-18": 3,
@@ -38928,16 +38928,16 @@
       "ids": [
         "qynAneWuqWb4SsvDXh6NQ8SNtLMuBGKYJnP7wZjNxz0="
       ],
-      "last_seen": "2026-12-20T16:57:38.535",
+      "last_seen": "2026-12-20T17:21:13.506",
       "longest_ai_kill_m": 277,
       "longest_ai_kill_weapon": "M70 Tundra",
       "market_income": 461418,
       "market_sales": 396,
       "name": "IGOR 1693",
-      "vehicle_driver_entries": 129,
+      "vehicle_driver_entries": 133,
       "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 216931.1,
-      "vehicle_trips": 102,
+      "vehicle_trip_straightline_m": 223235.8,
+      "vehicle_trips": 106,
       "weapons": {
         "AK-12M2": 7,
         "BK-18": 2,
@@ -39169,16 +39169,16 @@
       "ids": [
         "oN1b1Mx9DIxf6zLN6PLKr1S2-_H_EL-x4p0FsdDj8Xk="
       ],
-      "last_seen": "2026-12-20T16:56:39.756",
+      "last_seen": "2026-12-20T17:28:46.409",
       "longest_ai_kill_m": 614,
       "longest_ai_kill_weapon": "M110 SASS TAN",
       "market_income": 320087,
       "market_sales": 369,
       "name": "pwolf777",
-      "vehicle_driver_entries": 247,
+      "vehicle_driver_entries": 251,
       "vehicle_passenger_entries": 5,
-      "vehicle_trip_straightline_m": 342163.5,
-      "vehicle_trips": 245,
+      "vehicle_trip_straightline_m": 347240.7,
+      "vehicle_trips": 249,
       "weapons": {
         "BK-133": 3,
         "Bizon": 2,
@@ -39333,16 +39333,16 @@
       "ids": [
         "dZCoLI-8tMT6Apl6fsaSuUWIA00BlbPKisvRhb8uiHA="
       ],
-      "last_seen": "2026-12-20T16:56:20.865",
+      "last_seen": "2026-12-20T17:17:27.904",
       "longest_ai_kill_m": 248,
       "longest_ai_kill_weapon": "M70 Tundra",
       "market_income": 152075,
       "market_sales": 182,
       "name": "Nufik",
-      "vehicle_driver_entries": 163,
+      "vehicle_driver_entries": 165,
       "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 249908.6,
-      "vehicle_trips": 132,
+      "vehicle_trip_straightline_m": 257447.6,
+      "vehicle_trips": 134,
       "weapons": {
         "AUR AX": 4,
         "BK-18": 3,
@@ -39787,6 +39787,37 @@
       "aris_score_breakdown": {}
     },
     {
+      "ai_kills": 34,
+      "deaths": 2,
+      "favorite_weapon": "DMR",
+      "favorite_weapon_kills": 16,
+      "first_seen": "2026-11-25T11:53:01.010",
+      "ids": [
+        "Fh6VrUm8Lw1Br9YpfSvEsnLJAu7nRNUpGYFRmbI089k="
+      ],
+      "last_seen": "2026-12-20T17:17:49.341",
+      "longest_ai_kill_m": 657,
+      "longest_ai_kill_weapon": "DMR",
+      "market_income": 13251,
+      "market_sales": 21,
+      "name": "Icekap",
+      "vehicle_driver_entries": 1,
+      "vehicle_passenger_entries": 34,
+      "vehicle_trip_straightline_m": 0.0,
+      "vehicle_trips": 1,
+      "weapons": {
+        "AK-12": 2,
+        "CR-527": 12,
+        "DMR": 16,
+        "KAS-74U": 1,
+        "Pioneer": 3
+      },
+      "weapon_master_kills": 16,
+      "is_admin": false,
+      "aris_score": 0,
+      "aris_score_breakdown": {}
+    },
+    {
       "ai_kills": 30,
       "deaths": 0,
       "favorite_weapon": "CR-527",
@@ -40115,37 +40146,6 @@
         "K14": 5,
         "M4-A1": 2,
         "Mosin 91/30": 4
-      },
-      "weapon_master_kills": 14,
-      "is_admin": false,
-      "aris_score": 0,
-      "aris_score_breakdown": {}
-    },
-    {
-      "ai_kills": 32,
-      "deaths": 2,
-      "favorite_weapon": "DMR",
-      "favorite_weapon_kills": 14,
-      "first_seen": "2026-11-25T11:53:01.010",
-      "ids": [
-        "Fh6VrUm8Lw1Br9YpfSvEsnLJAu7nRNUpGYFRmbI089k="
-      ],
-      "last_seen": "2026-12-20T14:03:24.890",
-      "longest_ai_kill_m": 657,
-      "longest_ai_kill_weapon": "DMR",
-      "market_income": 13251,
-      "market_sales": 21,
-      "name": "Icekap",
-      "vehicle_driver_entries": 0,
-      "vehicle_passenger_entries": 34,
-      "vehicle_trip_straightline_m": 0.0,
-      "vehicle_trips": 0,
-      "weapons": {
-        "AK-12": 2,
-        "CR-527": 12,
-        "DMR": 14,
-        "KAS-74U": 1,
-        "Pioneer": 3
       },
       "weapon_master_kills": 14,
       "is_admin": false,
@@ -43836,7 +43836,7 @@
       }
     },
     {
-      "ai_kills": 967,
+      "ai_kills": 972,
       "deaths": 6,
       "favorite_weapon": "Barrett M82A1",
       "favorite_weapon_kills": 231,
@@ -43844,7 +43844,7 @@
       "ids": [
         "npbLotwW9qBLh6IsP8u-1Qqgjw-_RPiOMi48RstNpEw="
       ],
-      "last_seen": "2026-12-20T16:37:52.725",
+      "last_seen": "2026-12-20T17:22:28.111",
       "longest_ai_kill_m": 990,
       "longest_ai_kill_weapon": "Barrett M82A1",
       "market_income": 26409258,
@@ -43871,7 +43871,7 @@
         "M70 Tundra": 25,
         "MDT TAC21": 27,
         "Noreen ULR": 64,
-        "SIG SAUER M7": 4
+        "SIG SAUER M7": 9
       },
       "weapon_master_kills": 231,
       "is_admin": false,
@@ -43944,16 +43944,16 @@
       "ids": [
         "2vyJimUYfT6p-O3_EJdgsmP_PjvONs4gsmAvXaorWGo="
       ],
-      "last_seen": "2026-12-20T17:00:32.946",
+      "last_seen": "2026-12-20T17:04:51.095",
       "longest_ai_kill_m": 841,
       "longest_ai_kill_weapon": "VS-89",
       "market_income": 2315234,
       "market_sales": 2471,
       "name": "Parazone",
-      "vehicle_driver_entries": 563,
+      "vehicle_driver_entries": 564,
       "vehicle_passenger_entries": 17,
-      "vehicle_trip_straightline_m": 1156120.2,
-      "vehicle_trips": 421,
+      "vehicle_trip_straightline_m": 1157645.4,
+      "vehicle_trips": 422,
       "weapons": {
         "BRN-180": 2,
         "Bizon": 1,
@@ -44058,6 +44058,58 @@
       }
     },
     {
+      "ai_kills": 623,
+      "deaths": 2,
+      "favorite_weapon": "AK-50",
+      "favorite_weapon_kills": 156,
+      "first_seen": "2026-11-03T21:58:21.485",
+      "ids": [
+        "XwdQh5-9WB_43tFJt4eTku07s2ogtouYCU1FecZjjqQ="
+      ],
+      "last_seen": "2026-12-20T17:26:54.381",
+      "longest_ai_kill_m": 824,
+      "longest_ai_kill_weapon": "Desert Tech MDRX",
+      "market_income": 4089209,
+      "market_sales": 2109,
+      "name": "Ryky_cz",
+      "vehicle_driver_entries": 629,
+      "vehicle_passenger_entries": 77,
+      "vehicle_trip_straightline_m": 1213159.6,
+      "vehicle_trips": 621,
+      "weapons": {
+        "AK-103 TAN (Multikaliberní)": 36,
+        "AK-47 GHOUL": 5,
+        "AK-50": 156,
+        "AKML": 26,
+        "B&T SPR300": 1,
+        "BK-133": 3,
+        "BK-18": 2,
+        "BRN-180": 1,
+        "Barrett Model 98B": 1,
+        "Blaze": 2,
+        "COLT M4A1 CUSTOM": 58,
+        "CR-527": 16,
+        "Desert Tech MDRX": 147,
+        "Desert Tech SRS-A2": 121,
+        "HK G28 TAN": 31,
+        "Mlock-91": 1,
+        "R12": 1,
+        "SG5-K": 1,
+        "SK 59/66": 3,
+        "Sa vz. 58 SF": 1,
+        "VS-89": 7,
+        "VSD": 3
+      },
+      "weapon_master_kills": 156,
+      "is_admin": false,
+      "aris_score": 130,
+      "aris_score_breakdown": {
+        "ai_hunter": 50,
+        "road_warrior": 50,
+        "salesman": 30
+      }
+    },
+    {
       "ai_kills": 498,
       "deaths": 6,
       "favorite_weapon": "M70 Tundra",
@@ -44096,63 +44148,11 @@
       },
       "weapon_master_kills": 356,
       "is_admin": false,
-      "aris_score": 240,
+      "aris_score": 220,
       "aris_score_breakdown": {
-        "ai_hunter": 20,
+        "ai_hunter": 10,
         "longest_shot": 100,
         "weapon_master": 90,
-        "salesman": 30
-      }
-    },
-    {
-      "ai_kills": 623,
-      "deaths": 2,
-      "favorite_weapon": "AK-50",
-      "favorite_weapon_kills": 156,
-      "first_seen": "2026-11-03T21:58:21.485",
-      "ids": [
-        "XwdQh5-9WB_43tFJt4eTku07s2ogtouYCU1FecZjjqQ="
-      ],
-      "last_seen": "2026-12-20T16:59:06.011",
-      "longest_ai_kill_m": 824,
-      "longest_ai_kill_weapon": "Desert Tech MDRX",
-      "market_income": 4054259,
-      "market_sales": 2079,
-      "name": "Ryky_cz",
-      "vehicle_driver_entries": 627,
-      "vehicle_passenger_entries": 77,
-      "vehicle_trip_straightline_m": 1204184.5,
-      "vehicle_trips": 619,
-      "weapons": {
-        "AK-103 TAN (Multikaliberní)": 36,
-        "AK-47 GHOUL": 5,
-        "AK-50": 156,
-        "AKML": 26,
-        "B&T SPR300": 1,
-        "BK-133": 3,
-        "BK-18": 2,
-        "BRN-180": 1,
-        "Barrett Model 98B": 1,
-        "Blaze": 2,
-        "COLT M4A1 CUSTOM": 58,
-        "CR-527": 16,
-        "Desert Tech MDRX": 147,
-        "Desert Tech SRS-A2": 121,
-        "HK G28 TAN": 31,
-        "Mlock-91": 1,
-        "R12": 1,
-        "SG5-K": 1,
-        "SK 59/66": 3,
-        "Sa vz. 58 SF": 1,
-        "VS-89": 7,
-        "VSD": 3
-      },
-      "weapon_master_kills": 156,
-      "is_admin": false,
-      "aris_score": 120,
-      "aris_score_breakdown": {
-        "ai_hunter": 50,
-        "road_warrior": 50,
         "salesman": 20
       }
     },
@@ -44292,7 +44292,7 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 243,
+      "ai_kills": 244,
       "deaths": 7,
       "favorite_weapon": "SK 59/66",
       "favorite_weapon_kills": 98,
@@ -44300,7 +44300,7 @@
       "ids": [
         "fH7MATciW3treEdDTnDc5b4jkRL_BOt4U9tgy1_K284="
       ],
-      "last_seen": "2026-12-20T16:53:11.580",
+      "last_seen": "2026-12-20T17:30:08.281",
       "longest_ai_kill_m": 342,
       "longest_ai_kill_weapon": "CR-527",
       "market_income": 1327647,
@@ -44312,7 +44312,7 @@
       "vehicle_trips": 303,
       "weapons": {
         "AK-50": 2,
-        "AKML": 50,
+        "AKML": 51,
         "BK-133": 3,
         "BK-18": 4,
         "BK-43": 1,
@@ -44435,7 +44435,7 @@
         "IFYKBgCxZJQ3hprTFzogUNIDUC6nkjgzny-7DtCxK2Y=",
         "2) (IFYKBgCxZJQ3hprTFzogUNIDUC6nkjgzny-7DtCxK2Y="
       ],
-      "last_seen": "2026-12-20T16:58:51.108",
+      "last_seen": "2026-12-20T17:08:32.957",
       "longest_ai_kill_m": 700,
       "longest_ai_kill_weapon": "HK G28 TAN",
       "market_income": 2041221,
@@ -44443,8 +44443,8 @@
       "name": "Vladomir Velik",
       "vehicle_driver_entries": 473,
       "vehicle_passenger_entries": 8,
-      "vehicle_trip_straightline_m": 848125.8,
-      "vehicle_trips": 470,
+      "vehicle_trip_straightline_m": 855348.5,
+      "vehicle_trips": 471,
       "weapons": {
         "BK-133": 2,
         "BK-18": 2,
@@ -44972,7 +44972,7 @@
       }
     },
     {
-      "ai_kills": 497,
+      "ai_kills": 498,
       "deaths": 14,
       "favorite_weapon": "COLT M4A1 CUSTOM",
       "favorite_weapon_kills": 154,
@@ -44980,14 +44980,14 @@
       "ids": [
         "f6CYcjodtKJa7DIYJPnETnECgQY-ap2h46tZH1TX_K8="
       ],
-      "last_seen": "2026-12-20T16:59:39.720",
+      "last_seen": "2026-12-20T17:18:42.978",
       "longest_ai_kill_m": 908,
       "longest_ai_kill_weapon": "B&T SPR300",
       "market_income": 5024718,
       "market_sales": 965,
       "name": "AkameLilith",
       "vehicle_driver_entries": 850,
-      "vehicle_passenger_entries": 20,
+      "vehicle_passenger_entries": 22,
       "vehicle_trip_straightline_m": 971297.4,
       "vehicle_trips": 516,
       "weapons": {
@@ -45003,7 +45003,7 @@
         "L15 Defense TAN": 11,
         "M110 SASS TAN": 39,
         "M70 Tundra": 3,
-        "MDT TAC21": 71,
+        "MDT TAC21": 72,
         "Mosin 91/30": 9,
         "NEMO ARMS OMEN": 38,
         "Pioneer": 3,
@@ -45015,9 +45015,9 @@
       },
       "weapon_master_kills": 154,
       "is_admin": false,
-      "aris_score": 40,
+      "aris_score": 50,
       "aris_score_breakdown": {
-        "ai_hunter": 10,
+        "ai_hunter": 20,
         "longest_shot": 30
       }
     },
@@ -45064,30 +45064,30 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 465,
+      "ai_kills": 471,
       "deaths": 3,
       "favorite_weapon": "Desert Tech SRS-A2",
-      "favorite_weapon_kills": 155,
+      "favorite_weapon_kills": 159,
       "first_seen": "2026-11-21T17:15:40.884",
       "ids": [
         "VEIQs00w4gObJUr8ne-Yfrt9USO_Sde83RcKM2CjqEo="
       ],
-      "last_seen": "2026-12-20T17:00:29.587",
+      "last_seen": "2026-12-20T17:18:47.183",
       "longest_ai_kill_m": 725,
       "longest_ai_kill_weapon": "Desert Tech SRS-A2",
       "market_income": 2900980,
       "market_sales": 917,
       "name": "Osman (Ozzi)",
-      "vehicle_driver_entries": 790,
+      "vehicle_driver_entries": 795,
       "vehicle_passenger_entries": 70,
-      "vehicle_trip_straightline_m": 1103539.9,
-      "vehicle_trips": 555,
+      "vehicle_trip_straightline_m": 1108286.3,
+      "vehicle_trips": 560,
       "weapons": {
         "AKML": 7,
-        "COLT M4A1 CUSTOM TAN": 76,
+        "COLT M4A1 CUSTOM TAN": 78,
         "CR-527": 12,
         "DVL-10 M1 Saboteur": 6,
-        "Desert Tech SRS-A2": 155,
+        "Desert Tech SRS-A2": 159,
         "HK G28": 11,
         "M110 SASS": 122,
         "R12": 1,
@@ -45099,7 +45099,7 @@
         "Sawed-off BK-43": 2,
         "VSD": 19
       },
-      "weapon_master_kills": 155,
+      "weapon_master_kills": 159,
       "is_admin": false,
       "aris_score": 0,
       "aris_score_breakdown": {}
@@ -45411,16 +45411,16 @@
       "ids": [
         "Ff88sEbTx9W0alU6uy9hUk5Nhwgyuiv1vgQgdgGwVyY="
       ],
-      "last_seen": "2026-12-20T01:06:38.520",
+      "last_seen": "2026-12-20T17:29:36.947",
       "longest_ai_kill_m": 622,
       "longest_ai_kill_weapon": "VSD",
-      "market_income": 552877,
-      "market_sales": 625,
+      "market_income": 553404,
+      "market_sales": 626,
       "name": "RACEMAN35",
-      "vehicle_driver_entries": 427,
+      "vehicle_driver_entries": 430,
       "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 639035.8,
-      "vehicle_trips": 404,
+      "vehicle_trip_straightline_m": 649294.8,
+      "vehicle_trips": 407,
       "weapons": {
         "AAC Honey Badger": 20,
         "BK-18": 3,
@@ -45735,16 +45735,16 @@
       "ids": [
         "g6d1bEW4V2TxWzh8fsXLT-h3mjh_C6085cf8-qSc-bM="
       ],
-      "last_seen": "2026-12-20T16:55:04.696",
+      "last_seen": "2026-12-20T17:22:14.063",
       "longest_ai_kill_m": 634,
       "longest_ai_kill_weapon": "M110 SASS",
       "market_income": 389507,
       "market_sales": 493,
       "name": "Holzby",
-      "vehicle_driver_entries": 394,
+      "vehicle_driver_entries": 398,
       "vehicle_passenger_entries": 1,
-      "vehicle_trip_straightline_m": 373332.6,
-      "vehicle_trips": 261,
+      "vehicle_trip_straightline_m": 375994.7,
+      "vehicle_trips": 264,
       "weapons": {
         "Accuracy International AWM": 16,
         "BK-18": 2,
@@ -45889,16 +45889,16 @@
       "ids": [
         "qynAneWuqWb4SsvDXh6NQ8SNtLMuBGKYJnP7wZjNxz0="
       ],
-      "last_seen": "2026-12-20T16:57:38.535",
+      "last_seen": "2026-12-20T17:21:13.506",
       "longest_ai_kill_m": 277,
       "longest_ai_kill_weapon": "M70 Tundra",
       "market_income": 461418,
       "market_sales": 396,
       "name": "IGOR 1693",
-      "vehicle_driver_entries": 129,
+      "vehicle_driver_entries": 133,
       "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 216931.1,
-      "vehicle_trips": 102,
+      "vehicle_trip_straightline_m": 223235.8,
+      "vehicle_trips": 106,
       "weapons": {
         "AK-12M2": 7,
         "BK-18": 2,
@@ -45922,16 +45922,16 @@
       "ids": [
         "oN1b1Mx9DIxf6zLN6PLKr1S2-_H_EL-x4p0FsdDj8Xk="
       ],
-      "last_seen": "2026-12-20T16:56:39.756",
+      "last_seen": "2026-12-20T17:28:46.409",
       "longest_ai_kill_m": 614,
       "longest_ai_kill_weapon": "M110 SASS TAN",
       "market_income": 320087,
       "market_sales": 369,
       "name": "pwolf777",
-      "vehicle_driver_entries": 247,
+      "vehicle_driver_entries": 251,
       "vehicle_passenger_entries": 5,
-      "vehicle_trip_straightline_m": 342163.5,
-      "vehicle_trips": 245,
+      "vehicle_trip_straightline_m": 347240.7,
+      "vehicle_trips": 249,
       "weapons": {
         "BK-133": 3,
         "Bizon": 2,
@@ -45955,16 +45955,16 @@
       "ids": [
         "Ibtc7eI9ptdJo2J6B0yC2bOftGXUuznkQ0glkYKuC9M="
       ],
-      "last_seen": "2026-12-20T16:55:46.432",
+      "last_seen": "2026-12-20T17:26:07.466",
       "longest_ai_kill_m": 489,
       "longest_ai_kill_weapon": "DMR",
-      "market_income": 9208008,
-      "market_sales": 332,
+      "market_income": 10345168,
+      "market_sales": 335,
       "name": "Dominko_O",
-      "vehicle_driver_entries": 513,
+      "vehicle_driver_entries": 520,
       "vehicle_passenger_entries": 50,
-      "vehicle_trip_straightline_m": 841832.0,
-      "vehicle_trips": 511,
+      "vehicle_trip_straightline_m": 854892.9,
+      "vehicle_trips": 518,
       "weapons": {
         "BK-18": 8,
         "COLT M4A1 CUSTOM": 5,
@@ -46528,16 +46528,16 @@
       "ids": [
         "dZCoLI-8tMT6Apl6fsaSuUWIA00BlbPKisvRhb8uiHA="
       ],
-      "last_seen": "2026-12-20T16:56:20.865",
+      "last_seen": "2026-12-20T17:17:27.904",
       "longest_ai_kill_m": 248,
       "longest_ai_kill_weapon": "M70 Tundra",
       "market_income": 152075,
       "market_sales": 182,
       "name": "Nufik",
-      "vehicle_driver_entries": 163,
+      "vehicle_driver_entries": 165,
       "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 249908.6,
-      "vehicle_trips": 132,
+      "vehicle_trip_straightline_m": 257447.6,
+      "vehicle_trips": 134,
       "weapons": {
         "AUR AX": 4,
         "BK-18": 3,
@@ -47876,32 +47876,32 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 32,
+      "ai_kills": 34,
       "deaths": 2,
       "favorite_weapon": "DMR",
-      "favorite_weapon_kills": 14,
+      "favorite_weapon_kills": 16,
       "first_seen": "2026-11-25T11:53:01.010",
       "ids": [
         "Fh6VrUm8Lw1Br9YpfSvEsnLJAu7nRNUpGYFRmbI089k="
       ],
-      "last_seen": "2026-12-20T14:03:24.890",
+      "last_seen": "2026-12-20T17:17:49.341",
       "longest_ai_kill_m": 657,
       "longest_ai_kill_weapon": "DMR",
       "market_income": 13251,
       "market_sales": 21,
       "name": "Icekap",
-      "vehicle_driver_entries": 0,
+      "vehicle_driver_entries": 1,
       "vehicle_passenger_entries": 34,
       "vehicle_trip_straightline_m": 0.0,
-      "vehicle_trips": 0,
+      "vehicle_trips": 1,
       "weapons": {
         "AK-12": 2,
         "CR-527": 12,
-        "DMR": 14,
+        "DMR": 16,
         "KAS-74U": 1,
         "Pioneer": 3
       },
-      "weapon_master_kills": 14,
+      "weapon_master_kills": 16,
       "is_admin": false,
       "aris_score": 0,
       "aris_score_breakdown": {}
@@ -48996,7 +48996,7 @@
   ],
   "aris_score": [
     {
-      "ai_kills": 967,
+      "ai_kills": 972,
       "deaths": 6,
       "favorite_weapon": "Barrett M82A1",
       "favorite_weapon_kills": 231,
@@ -49004,7 +49004,7 @@
       "ids": [
         "npbLotwW9qBLh6IsP8u-1Qqgjw-_RPiOMi48RstNpEw="
       ],
-      "last_seen": "2026-12-20T16:37:52.725",
+      "last_seen": "2026-12-20T17:22:28.111",
       "longest_ai_kill_m": 990,
       "longest_ai_kill_weapon": "Barrett M82A1",
       "market_income": 26409258,
@@ -49031,7 +49031,7 @@
         "M70 Tundra": 25,
         "MDT TAC21": 27,
         "Noreen ULR": 64,
-        "SIG SAUER M7": 4
+        "SIG SAUER M7": 9
       },
       "weapon_master_kills": 231,
       "is_admin": false,
@@ -49148,53 +49148,6 @@
       }
     },
     {
-      "ai_kills": 498,
-      "deaths": 6,
-      "favorite_weapon": "M70 Tundra",
-      "favorite_weapon_kills": 356,
-      "first_seen": "2026-11-03T23:56:10.344",
-      "ids": [
-        "v7AbqzjY8ZKWu2D778qPcCDyiy3qaVM3sIrwhIP5R1o="
-      ],
-      "last_seen": "2026-11-26T23:31:24.202",
-      "longest_ai_kill_m": 1032,
-      "longest_ai_kill_weapon": "M70 Tundra",
-      "market_income": 4103993,
-      "market_sales": 2103,
-      "name": "CertainlyREALGhost",
-      "vehicle_driver_entries": 534,
-      "vehicle_passenger_entries": 28,
-      "vehicle_trip_straightline_m": 682214.2,
-      "vehicle_trips": 529,
-      "weapons": {
-        "AKML": 17,
-        "AKMS": 3,
-        "Barrett Model 98B": 7,
-        "Blaze": 16,
-        "COLT M4A1 CUSTOM TAN": 1,
-        "CR-527": 54,
-        "CR-550 Savanna": 3,
-        "DMR": 8,
-        "DVL-10 M1 Saboteur": 3,
-        "Desert Tech SRS-A2": 3,
-        "IJ-70": 6,
-        "KA-74": 13,
-        "M70 Tundra": 356,
-        "RPK-74M": 6,
-        "Revolver": 1,
-        "SG5-K": 1
-      },
-      "weapon_master_kills": 356,
-      "is_admin": false,
-      "aris_score": 240,
-      "aris_score_breakdown": {
-        "ai_hunter": 20,
-        "longest_shot": 100,
-        "weapon_master": 90,
-        "salesman": 30
-      }
-    },
-    {
       "ai_kills": 861,
       "deaths": 8,
       "favorite_weapon": "LMT M900 DMR",
@@ -49245,6 +49198,53 @@
         "ai_hunter": 80,
         "weapon_master": 70,
         "salesman": 90
+      }
+    },
+    {
+      "ai_kills": 498,
+      "deaths": 6,
+      "favorite_weapon": "M70 Tundra",
+      "favorite_weapon_kills": 356,
+      "first_seen": "2026-11-03T23:56:10.344",
+      "ids": [
+        "v7AbqzjY8ZKWu2D778qPcCDyiy3qaVM3sIrwhIP5R1o="
+      ],
+      "last_seen": "2026-11-26T23:31:24.202",
+      "longest_ai_kill_m": 1032,
+      "longest_ai_kill_weapon": "M70 Tundra",
+      "market_income": 4103993,
+      "market_sales": 2103,
+      "name": "CertainlyREALGhost",
+      "vehicle_driver_entries": 534,
+      "vehicle_passenger_entries": 28,
+      "vehicle_trip_straightline_m": 682214.2,
+      "vehicle_trips": 529,
+      "weapons": {
+        "AKML": 17,
+        "AKMS": 3,
+        "Barrett Model 98B": 7,
+        "Blaze": 16,
+        "COLT M4A1 CUSTOM TAN": 1,
+        "CR-527": 54,
+        "CR-550 Savanna": 3,
+        "DMR": 8,
+        "DVL-10 M1 Saboteur": 3,
+        "Desert Tech SRS-A2": 3,
+        "IJ-70": 6,
+        "KA-74": 13,
+        "M70 Tundra": 356,
+        "RPK-74M": 6,
+        "Revolver": 1,
+        "SG5-K": 1
+      },
+      "weapon_master_kills": 356,
+      "is_admin": false,
+      "aris_score": 220,
+      "aris_score_breakdown": {
+        "ai_hunter": 10,
+        "longest_shot": 100,
+        "weapon_master": 90,
+        "salesman": 20
       }
     },
     {
@@ -49379,16 +49379,16 @@
       "ids": [
         "XwdQh5-9WB_43tFJt4eTku07s2ogtouYCU1FecZjjqQ="
       ],
-      "last_seen": "2026-12-20T16:59:06.011",
+      "last_seen": "2026-12-20T17:26:54.381",
       "longest_ai_kill_m": 824,
       "longest_ai_kill_weapon": "Desert Tech MDRX",
-      "market_income": 4054259,
-      "market_sales": 2079,
+      "market_income": 4089209,
+      "market_sales": 2109,
       "name": "Ryky_cz",
-      "vehicle_driver_entries": 627,
+      "vehicle_driver_entries": 629,
       "vehicle_passenger_entries": 77,
-      "vehicle_trip_straightline_m": 1204184.5,
-      "vehicle_trips": 619,
+      "vehicle_trip_straightline_m": 1213159.6,
+      "vehicle_trips": 621,
       "weapons": {
         "AK-103 TAN (Multikaliberní)": 36,
         "AK-47 GHOUL": 5,
@@ -49415,11 +49415,11 @@
       },
       "weapon_master_kills": 156,
       "is_admin": false,
-      "aris_score": 120,
+      "aris_score": 130,
       "aris_score_breakdown": {
         "ai_hunter": 50,
         "road_warrior": 50,
-        "salesman": 20
+        "salesman": 30
       }
     },
     {
@@ -49823,16 +49823,16 @@
       "ids": [
         "2vyJimUYfT6p-O3_EJdgsmP_PjvONs4gsmAvXaorWGo="
       ],
-      "last_seen": "2026-12-20T17:00:32.946",
+      "last_seen": "2026-12-20T17:04:51.095",
       "longest_ai_kill_m": 841,
       "longest_ai_kill_weapon": "VS-89",
       "market_income": 2315234,
       "market_sales": 2471,
       "name": "Parazone",
-      "vehicle_driver_entries": 563,
+      "vehicle_driver_entries": 564,
       "vehicle_passenger_entries": 17,
-      "vehicle_trip_straightline_m": 1156120.2,
-      "vehicle_trips": 421,
+      "vehicle_trip_straightline_m": 1157645.4,
+      "vehicle_trips": 422,
       "weapons": {
         "BRN-180": 2,
         "Bizon": 1,
@@ -49932,6 +49932,56 @@
       }
     },
     {
+      "ai_kills": 498,
+      "deaths": 14,
+      "favorite_weapon": "COLT M4A1 CUSTOM",
+      "favorite_weapon_kills": 154,
+      "first_seen": "2026-11-03T21:53:53.157",
+      "ids": [
+        "f6CYcjodtKJa7DIYJPnETnECgQY-ap2h46tZH1TX_K8="
+      ],
+      "last_seen": "2026-12-20T17:18:42.978",
+      "longest_ai_kill_m": 908,
+      "longest_ai_kill_weapon": "B&T SPR300",
+      "market_income": 5024718,
+      "market_sales": 965,
+      "name": "AkameLilith",
+      "vehicle_driver_entries": 850,
+      "vehicle_passenger_entries": 22,
+      "vehicle_trip_straightline_m": 971297.4,
+      "vehicle_trips": 516,
+      "weapons": {
+        "AKS-74UN": 6,
+        "B&T SPR300": 18,
+        "Blaze": 30,
+        "COLT M4A1 CUSTOM": 154,
+        "CR-527": 7,
+        "DVL-10 M1 Saboteur": 2,
+        "Desert Tech MDRX": 45,
+        "FN SCAR-H MK17 MOD O TAN": 13,
+        "Kimber 8400 Advanced Tactical SOC II": 22,
+        "L15 Defense TAN": 11,
+        "M110 SASS TAN": 39,
+        "M70 Tundra": 3,
+        "MDT TAC21": 72,
+        "Mosin 91/30": 9,
+        "NEMO ARMS OMEN": 38,
+        "Pioneer": 3,
+        "R12": 15,
+        "RPK-74M": 2,
+        "SG5-K": 4,
+        "SIG SAUER SIG516 (Multikaliberní)": 4,
+        "VS-89": 1
+      },
+      "weapon_master_kills": 154,
+      "is_admin": false,
+      "aris_score": 50,
+      "aris_score_breakdown": {
+        "ai_hunter": 20,
+        "longest_shot": 30
+      }
+    },
+    {
       "ai_kills": 261,
       "deaths": 5,
       "favorite_weapon": "DMR",
@@ -49972,56 +50022,6 @@
       "aris_score": 50,
       "aris_score_breakdown": {
         "longest_shot": 50
-      }
-    },
-    {
-      "ai_kills": 497,
-      "deaths": 14,
-      "favorite_weapon": "COLT M4A1 CUSTOM",
-      "favorite_weapon_kills": 154,
-      "first_seen": "2026-11-03T21:53:53.157",
-      "ids": [
-        "f6CYcjodtKJa7DIYJPnETnECgQY-ap2h46tZH1TX_K8="
-      ],
-      "last_seen": "2026-12-20T16:59:39.720",
-      "longest_ai_kill_m": 908,
-      "longest_ai_kill_weapon": "B&T SPR300",
-      "market_income": 5024718,
-      "market_sales": 965,
-      "name": "AkameLilith",
-      "vehicle_driver_entries": 850,
-      "vehicle_passenger_entries": 20,
-      "vehicle_trip_straightline_m": 971297.4,
-      "vehicle_trips": 516,
-      "weapons": {
-        "AKS-74UN": 6,
-        "B&T SPR300": 18,
-        "Blaze": 30,
-        "COLT M4A1 CUSTOM": 154,
-        "CR-527": 7,
-        "DVL-10 M1 Saboteur": 2,
-        "Desert Tech MDRX": 45,
-        "FN SCAR-H MK17 MOD O TAN": 13,
-        "Kimber 8400 Advanced Tactical SOC II": 22,
-        "L15 Defense TAN": 11,
-        "M110 SASS TAN": 39,
-        "M70 Tundra": 3,
-        "MDT TAC21": 71,
-        "Mosin 91/30": 9,
-        "NEMO ARMS OMEN": 38,
-        "Pioneer": 3,
-        "R12": 15,
-        "RPK-74M": 2,
-        "SG5-K": 4,
-        "SIG SAUER SIG516 (Multikaliberní)": 4,
-        "VS-89": 1
-      },
-      "weapon_master_kills": 154,
-      "is_admin": false,
-      "aris_score": 40,
-      "aris_score_breakdown": {
-        "ai_hunter": 10,
-        "longest_shot": 30
       }
     },
     {
@@ -50155,16 +50155,16 @@
       "ids": [
         "Ibtc7eI9ptdJo2J6B0yC2bOftGXUuznkQ0glkYKuC9M="
       ],
-      "last_seen": "2026-12-20T16:55:46.432",
+      "last_seen": "2026-12-20T17:26:07.466",
       "longest_ai_kill_m": 489,
       "longest_ai_kill_weapon": "DMR",
-      "market_income": 9208008,
-      "market_sales": 332,
+      "market_income": 10345168,
+      "market_sales": 335,
       "name": "Dominko_O",
-      "vehicle_driver_entries": 513,
+      "vehicle_driver_entries": 520,
       "vehicle_passenger_entries": 50,
-      "vehicle_trip_straightline_m": 841832.0,
-      "vehicle_trips": 511,
+      "vehicle_trip_straightline_m": 854892.9,
+      "vehicle_trips": 518,
       "weapons": {
         "BK-18": 8,
         "COLT M4A1 CUSTOM": 5,
