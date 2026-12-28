@@ -2,7 +2,7 @@
   "season_start": "2026-11-03",
   "player_count": 503,
   "staff_count": 7,
-  "updated_at_local": "28.12.2026 06:01",
+  "updated_at_local": "28.12.2026 06:31",
   "staff": [
     {
       "ai_kills": 14,
@@ -1272,13 +1272,13 @@
       "ids": [
         "bvPSP7NqJ7NHusqLi6Zd_Chqn-lCc4buGoJ4Di_0zAQ="
       ],
-      "last_seen": "2026-12-28T05:33:44.245",
+      "last_seen": "2026-12-28T06:09:04.175",
       "longest_ai_kill_m": 745,
       "longest_ai_kill_weapon": "Desert Tech MDRX",
       "market_income": 430823,
       "market_sales": 460,
       "name": "BOT",
-      "vehicle_driver_entries": 420,
+      "vehicle_driver_entries": 422,
       "vehicle_passenger_entries": 0,
       "vehicle_trip_straightline_m": 522910.4,
       "vehicle_trips": 289,
@@ -1879,16 +1879,16 @@
         "FaANk4tVlIfT_iFrem0Imqa3NLZetL_QBDBm7KobqTs=",
         "2) (FaANk4tVlIfT_iFrem0Imqa3NLZetL_QBDBm7KobqTs="
       ],
-      "last_seen": "2026-12-28T05:55:05.092",
+      "last_seen": "2026-12-28T06:08:20.388",
       "longest_ai_kill_m": 395,
       "longest_ai_kill_weapon": "CR-527",
       "market_income": 116546,
       "market_sales": 161,
       "name": "MilanT33",
-      "vehicle_driver_entries": 291,
-      "vehicle_passenger_entries": 9,
+      "vehicle_driver_entries": 292,
+      "vehicle_passenger_entries": 10,
       "vehicle_trip_straightline_m": 483090.3,
-      "vehicle_trips": 286,
+      "vehicle_trips": 287,
       "weapons": {
         "Accuracy International AX50": 1,
         "B&T APC9K": 3,
@@ -1897,6 +1897,7 @@
         "Barrett Model 98B": 3,
         "Blaze": 26,
         "CDX-50 TREMOR": 12,
+        "COLT M4A1 CUSTOM": 1,
         "CR-527": 35,
         "Desert Tech SRS-A2": 4,
         "Engraved Kolt 1911": 1,
@@ -1916,8 +1917,7 @@
         "Repeater Carbine": 1,
         "SG5-K": 9,
         "SK 59/66": 48,
-        "SSG 82": 10,
-        "COLT M4A1 CUSTOM": 1
+        "SSG 82": 10
       },
       "weapon_master_kills": 48,
       "is_admin": false,
@@ -2135,7 +2135,7 @@
       "ids": [
         "TmnxLMAcxHaxcrRWuFVZUGPFl6THFLQgf0FzjM_HL3A="
       ],
-      "last_seen": "2026-12-28T06:00:43.196",
+      "last_seen": "2026-12-28T06:03:03.936",
       "longest_ai_kill_m": 490,
       "longest_ai_kill_weapon": "Desert Tech SRS-A2",
       "market_income": 679407,
@@ -2287,7 +2287,7 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 167,
+      "ai_kills": 169,
       "deaths": 2,
       "favorite_weapon": "NEMO ARMS OMEN",
       "favorite_weapon_kills": 70,
@@ -2295,7 +2295,7 @@
       "ids": [
         "av0DwFZ9We1mHHBITehwsphBbcd1GCc7Cp4n5dSUEcM="
       ],
-      "last_seen": "2026-12-28T06:00:29.162",
+      "last_seen": "2026-12-28T06:20:15.792",
       "longest_ai_kill_m": 842,
       "longest_ai_kill_weapon": "M70 Tundra",
       "market_income": 952850,
@@ -2303,11 +2303,11 @@
       "name": "Berezino_Master",
       "vehicle_driver_entries": 110,
       "vehicle_passenger_entries": 41,
-      "vehicle_trip_straightline_m": 167728.2,
-      "vehicle_trips": 88,
+      "vehicle_trip_straightline_m": 167734.5,
+      "vehicle_trips": 89,
       "weapons": {
         "Accuracy International AX50": 18,
-        "Barrett Model 98B": 28,
+        "Barrett Model 98B": 30,
         "COLT M4A1 CUSTOM": 10,
         "FX-45": 3,
         "L15 Defense TAN": 1,
@@ -4403,6 +4403,38 @@
     },
     {
       "ai_kills": 33,
+      "deaths": 7,
+      "favorite_weapon": "CR-527",
+      "favorite_weapon_kills": 20,
+      "first_seen": "2026-11-07T13:43:52.927",
+      "ids": [
+        "rOM4orj73gOuXYYdJs45vw5qeFqgdFrc3H65iczLrmM="
+      ],
+      "last_seen": "2026-12-28T06:18:42.005",
+      "longest_ai_kill_m": 435,
+      "longest_ai_kill_weapon": "CR-550 Savanna",
+      "market_income": 80207,
+      "market_sales": 56,
+      "name": "netahlo",
+      "vehicle_driver_entries": 20,
+      "vehicle_passenger_entries": 0,
+      "vehicle_trip_straightline_m": 16981.2,
+      "vehicle_trips": 16,
+      "weapons": {
+        "BK-18": 2,
+        "Blaze": 3,
+        "CR-527": 20,
+        "CR-550 Savanna": 3,
+        "Pioneer": 3,
+        "SK 59/66": 2
+      },
+      "weapon_master_kills": 20,
+      "is_admin": false,
+      "aris_score": 0,
+      "aris_score_breakdown": {}
+    },
+    {
+      "ai_kills": 33,
       "deaths": 5,
       "favorite_weapon": "BK-18",
       "favorite_weapon_kills": 10,
@@ -4565,38 +4597,6 @@
         "Sporter 22": 2
       },
       "weapon_master_kills": 16,
-      "is_admin": false,
-      "aris_score": 0,
-      "aris_score_breakdown": {}
-    },
-    {
-      "ai_kills": 31,
-      "deaths": 7,
-      "favorite_weapon": "CR-527",
-      "favorite_weapon_kills": 20,
-      "first_seen": "2026-11-07T13:43:52.927",
-      "ids": [
-        "rOM4orj73gOuXYYdJs45vw5qeFqgdFrc3H65iczLrmM="
-      ],
-      "last_seen": "2026-12-27T18:00:05.431",
-      "longest_ai_kill_m": 435,
-      "longest_ai_kill_weapon": "CR-550 Savanna",
-      "market_income": 80207,
-      "market_sales": 56,
-      "name": "netahlo",
-      "vehicle_driver_entries": 18,
-      "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 15850.4,
-      "vehicle_trips": 14,
-      "weapons": {
-        "BK-18": 2,
-        "Blaze": 1,
-        "CR-527": 20,
-        "CR-550 Savanna": 3,
-        "Pioneer": 3,
-        "SK 59/66": 2
-      },
-      "weapon_master_kills": 20,
       "is_admin": false,
       "aris_score": 0,
       "aris_score_breakdown": {}
@@ -5293,6 +5293,38 @@
       "aris_score_breakdown": {}
     },
     {
+      "ai_kills": 19,
+      "deaths": 3,
+      "favorite_weapon": "CR-527",
+      "favorite_weapon_kills": 6,
+      "first_seen": "2026-12-26T03:12:44.137",
+      "ids": [
+        "bYr9xww5iBLQ6Nd75JdRz186Rl_KHWDlnqZymnth5AI="
+      ],
+      "last_seen": "2026-12-28T06:23:29.988",
+      "longest_ai_kill_m": 66,
+      "longest_ai_kill_weapon": "CR-527",
+      "market_income": 0,
+      "market_sales": 0,
+      "name": "huskycz_2002",
+      "vehicle_driver_entries": 0,
+      "vehicle_passenger_entries": 0,
+      "vehicle_trip_straightline_m": 0.0,
+      "vehicle_trips": 0,
+      "weapons": {
+        "BK-18": 2,
+        "CR-527": 6,
+        "Crossbow": 5,
+        "Derringer": 2,
+        "Repeater Carbine": 3,
+        "IJ-70": 1
+      },
+      "weapon_master_kills": 6,
+      "is_admin": false,
+      "aris_score": 0,
+      "aris_score_breakdown": {}
+    },
+    {
       "ai_kills": 18,
       "deaths": 5,
       "favorite_weapon": "CR-527",
@@ -5588,37 +5620,6 @@
         "MDT TAC21": 3
       },
       "weapon_master_kills": 9,
-      "is_admin": false,
-      "aris_score": 0,
-      "aris_score_breakdown": {}
-    },
-    {
-      "ai_kills": 16,
-      "deaths": 3,
-      "favorite_weapon": "Crossbow",
-      "favorite_weapon_kills": 5,
-      "first_seen": "2026-12-26T03:12:44.137",
-      "ids": [
-        "bYr9xww5iBLQ6Nd75JdRz186Rl_KHWDlnqZymnth5AI="
-      ],
-      "last_seen": "2026-12-28T04:48:39.459",
-      "longest_ai_kill_m": 64,
-      "longest_ai_kill_weapon": "CR-527",
-      "market_income": 0,
-      "market_sales": 0,
-      "name": "huskycz_2002",
-      "vehicle_driver_entries": 0,
-      "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 0.0,
-      "vehicle_trips": 0,
-      "weapons": {
-        "BK-18": 2,
-        "CR-527": 4,
-        "Crossbow": 5,
-        "Derringer": 2,
-        "Repeater Carbine": 3
-      },
-      "weapon_master_kills": 5,
       "is_admin": false,
       "aris_score": 0,
       "aris_score_breakdown": {}
@@ -9030,7 +9031,7 @@
       }
     },
     {
-      "ai_kills": 167,
+      "ai_kills": 169,
       "deaths": 2,
       "favorite_weapon": "NEMO ARMS OMEN",
       "favorite_weapon_kills": 70,
@@ -9038,7 +9039,7 @@
       "ids": [
         "av0DwFZ9We1mHHBITehwsphBbcd1GCc7Cp4n5dSUEcM="
       ],
-      "last_seen": "2026-12-28T06:00:29.162",
+      "last_seen": "2026-12-28T06:20:15.792",
       "longest_ai_kill_m": 842,
       "longest_ai_kill_weapon": "M70 Tundra",
       "market_income": 952850,
@@ -9046,11 +9047,11 @@
       "name": "Berezino_Master",
       "vehicle_driver_entries": 110,
       "vehicle_passenger_entries": 41,
-      "vehicle_trip_straightline_m": 167728.2,
-      "vehicle_trips": 88,
+      "vehicle_trip_straightline_m": 167734.5,
+      "vehicle_trips": 89,
       "weapons": {
         "Accuracy International AX50": 18,
-        "Barrett Model 98B": 28,
+        "Barrett Model 98B": 30,
         "COLT M4A1 CUSTOM": 10,
         "FX-45": 3,
         "L15 Defense TAN": 1,
@@ -9329,13 +9330,13 @@
       "ids": [
         "bvPSP7NqJ7NHusqLi6Zd_Chqn-lCc4buGoJ4Di_0zAQ="
       ],
-      "last_seen": "2026-12-28T05:33:44.245",
+      "last_seen": "2026-12-28T06:09:04.175",
       "longest_ai_kill_m": 745,
       "longest_ai_kill_weapon": "Desert Tech MDRX",
       "market_income": 430823,
       "market_sales": 460,
       "name": "BOT",
-      "vehicle_driver_entries": 420,
+      "vehicle_driver_entries": 422,
       "vehicle_passenger_entries": 0,
       "vehicle_trip_straightline_m": 522910.4,
       "vehicle_trips": 289,
@@ -11549,7 +11550,7 @@
       "ids": [
         "TmnxLMAcxHaxcrRWuFVZUGPFl6THFLQgf0FzjM_HL3A="
       ],
-      "last_seen": "2026-12-28T06:00:43.196",
+      "last_seen": "2026-12-28T06:03:03.936",
       "longest_ai_kill_m": 490,
       "longest_ai_kill_weapon": "Desert Tech SRS-A2",
       "market_income": 679407,
@@ -12099,7 +12100,7 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 31,
+      "ai_kills": 33,
       "deaths": 7,
       "favorite_weapon": "CR-527",
       "favorite_weapon_kills": 20,
@@ -12107,19 +12108,19 @@
       "ids": [
         "rOM4orj73gOuXYYdJs45vw5qeFqgdFrc3H65iczLrmM="
       ],
-      "last_seen": "2026-12-27T18:00:05.431",
+      "last_seen": "2026-12-28T06:18:42.005",
       "longest_ai_kill_m": 435,
       "longest_ai_kill_weapon": "CR-550 Savanna",
       "market_income": 80207,
       "market_sales": 56,
       "name": "netahlo",
-      "vehicle_driver_entries": 18,
+      "vehicle_driver_entries": 20,
       "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 15850.4,
-      "vehicle_trips": 14,
+      "vehicle_trip_straightline_m": 16981.2,
+      "vehicle_trips": 16,
       "weapons": {
         "BK-18": 2,
-        "Blaze": 1,
+        "Blaze": 3,
         "CR-527": 20,
         "CR-550 Savanna": 3,
         "Pioneer": 3,
@@ -12360,16 +12361,16 @@
         "FaANk4tVlIfT_iFrem0Imqa3NLZetL_QBDBm7KobqTs=",
         "2) (FaANk4tVlIfT_iFrem0Imqa3NLZetL_QBDBm7KobqTs="
       ],
-      "last_seen": "2026-12-28T05:55:05.092",
+      "last_seen": "2026-12-28T06:08:20.388",
       "longest_ai_kill_m": 395,
       "longest_ai_kill_weapon": "CR-527",
       "market_income": 116546,
       "market_sales": 161,
       "name": "MilanT33",
-      "vehicle_driver_entries": 291,
-      "vehicle_passenger_entries": 9,
+      "vehicle_driver_entries": 292,
+      "vehicle_passenger_entries": 10,
       "vehicle_trip_straightline_m": 483090.3,
-      "vehicle_trips": 286,
+      "vehicle_trips": 287,
       "weapons": {
         "Accuracy International AX50": 1,
         "B&T APC9K": 3,
@@ -12378,6 +12379,7 @@
         "Barrett Model 98B": 3,
         "Blaze": 26,
         "CDX-50 TREMOR": 12,
+        "COLT M4A1 CUSTOM": 1,
         "CR-527": 35,
         "Desert Tech SRS-A2": 4,
         "Engraved Kolt 1911": 1,
@@ -12397,8 +12399,7 @@
         "Repeater Carbine": 1,
         "SG5-K": 9,
         "SK 59/66": 48,
-        "SSG 82": 10,
-        "COLT M4A1 CUSTOM": 1
+        "SSG 82": 10
       },
       "weapon_master_kills": 48,
       "is_admin": false,
@@ -15562,6 +15563,38 @@
       "aris_score_breakdown": {}
     },
     {
+      "ai_kills": 19,
+      "deaths": 3,
+      "favorite_weapon": "CR-527",
+      "favorite_weapon_kills": 6,
+      "first_seen": "2026-12-26T03:12:44.137",
+      "ids": [
+        "bYr9xww5iBLQ6Nd75JdRz186Rl_KHWDlnqZymnth5AI="
+      ],
+      "last_seen": "2026-12-28T06:23:29.988",
+      "longest_ai_kill_m": 66,
+      "longest_ai_kill_weapon": "CR-527",
+      "market_income": 0,
+      "market_sales": 0,
+      "name": "huskycz_2002",
+      "vehicle_driver_entries": 0,
+      "vehicle_passenger_entries": 0,
+      "vehicle_trip_straightline_m": 0.0,
+      "vehicle_trips": 0,
+      "weapons": {
+        "BK-18": 2,
+        "CR-527": 6,
+        "Crossbow": 5,
+        "Derringer": 2,
+        "Repeater Carbine": 3,
+        "IJ-70": 1
+      },
+      "weapon_master_kills": 6,
+      "is_admin": false,
+      "aris_score": 0,
+      "aris_score_breakdown": {}
+    },
+    {
       "ai_kills": 1,
       "deaths": 0,
       "favorite_weapon": "BK-18",
@@ -15582,37 +15615,6 @@
         "BK-18": 1
       },
       "weapon_master_kills": 1,
-      "is_admin": false,
-      "aris_score": 0,
-      "aris_score_breakdown": {}
-    },
-    {
-      "ai_kills": 16,
-      "deaths": 3,
-      "favorite_weapon": "Crossbow",
-      "favorite_weapon_kills": 5,
-      "first_seen": "2026-12-26T03:12:44.137",
-      "ids": [
-        "bYr9xww5iBLQ6Nd75JdRz186Rl_KHWDlnqZymnth5AI="
-      ],
-      "last_seen": "2026-12-28T04:48:39.459",
-      "longest_ai_kill_m": 64,
-      "longest_ai_kill_weapon": "CR-527",
-      "market_income": 0,
-      "market_sales": 0,
-      "name": "huskycz_2002",
-      "vehicle_driver_entries": 0,
-      "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 0.0,
-      "vehicle_trips": 0,
-      "weapons": {
-        "BK-18": 2,
-        "CR-527": 4,
-        "Crossbow": 5,
-        "Derringer": 2,
-        "Repeater Carbine": 3
-      },
-      "weapon_master_kills": 5,
       "is_admin": false,
       "aris_score": 0,
       "aris_score_breakdown": {}
@@ -17013,16 +17015,16 @@
         "FaANk4tVlIfT_iFrem0Imqa3NLZetL_QBDBm7KobqTs=",
         "2) (FaANk4tVlIfT_iFrem0Imqa3NLZetL_QBDBm7KobqTs="
       ],
-      "last_seen": "2026-12-28T05:55:05.092",
+      "last_seen": "2026-12-28T06:08:20.388",
       "longest_ai_kill_m": 395,
       "longest_ai_kill_weapon": "CR-527",
       "market_income": 116546,
       "market_sales": 161,
       "name": "MilanT33",
-      "vehicle_driver_entries": 291,
-      "vehicle_passenger_entries": 9,
+      "vehicle_driver_entries": 292,
+      "vehicle_passenger_entries": 10,
       "vehicle_trip_straightline_m": 483090.3,
-      "vehicle_trips": 286,
+      "vehicle_trips": 287,
       "weapons": {
         "Accuracy International AX50": 1,
         "B&T APC9K": 3,
@@ -17031,6 +17033,7 @@
         "Barrett Model 98B": 3,
         "Blaze": 26,
         "CDX-50 TREMOR": 12,
+        "COLT M4A1 CUSTOM": 1,
         "CR-527": 35,
         "Desert Tech SRS-A2": 4,
         "Engraved Kolt 1911": 1,
@@ -17050,8 +17053,7 @@
         "Repeater Carbine": 1,
         "SG5-K": 9,
         "SK 59/66": 48,
-        "SSG 82": 10,
-        "COLT M4A1 CUSTOM": 1
+        "SSG 82": 10
       },
       "weapon_master_kills": 48,
       "is_admin": false,
@@ -18223,7 +18225,7 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 31,
+      "ai_kills": 33,
       "deaths": 7,
       "favorite_weapon": "CR-527",
       "favorite_weapon_kills": 20,
@@ -18231,19 +18233,19 @@
       "ids": [
         "rOM4orj73gOuXYYdJs45vw5qeFqgdFrc3H65iczLrmM="
       ],
-      "last_seen": "2026-12-27T18:00:05.431",
+      "last_seen": "2026-12-28T06:18:42.005",
       "longest_ai_kill_m": 435,
       "longest_ai_kill_weapon": "CR-550 Savanna",
       "market_income": 80207,
       "market_sales": 56,
       "name": "netahlo",
-      "vehicle_driver_entries": 18,
+      "vehicle_driver_entries": 20,
       "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 15850.4,
-      "vehicle_trips": 14,
+      "vehicle_trip_straightline_m": 16981.2,
+      "vehicle_trips": 16,
       "weapons": {
         "BK-18": 2,
-        "Blaze": 1,
+        "Blaze": 3,
         "CR-527": 20,
         "CR-550 Savanna": 3,
         "Pioneer": 3,
@@ -18352,13 +18354,13 @@
       "ids": [
         "bvPSP7NqJ7NHusqLi6Zd_Chqn-lCc4buGoJ4Di_0zAQ="
       ],
-      "last_seen": "2026-12-28T05:33:44.245",
+      "last_seen": "2026-12-28T06:09:04.175",
       "longest_ai_kill_m": 745,
       "longest_ai_kill_weapon": "Desert Tech MDRX",
       "market_income": 430823,
       "market_sales": 460,
       "name": "BOT",
-      "vehicle_driver_entries": 420,
+      "vehicle_driver_entries": 422,
       "vehicle_passenger_entries": 0,
       "vehicle_trip_straightline_m": 522910.4,
       "vehicle_trips": 289,
@@ -19935,7 +19937,7 @@
       "ids": [
         "TmnxLMAcxHaxcrRWuFVZUGPFl6THFLQgf0FzjM_HL3A="
       ],
-      "last_seen": "2026-12-28T06:00:43.196",
+      "last_seen": "2026-12-28T06:03:03.936",
       "longest_ai_kill_m": 490,
       "longest_ai_kill_weapon": "Desert Tech SRS-A2",
       "market_income": 679407,
@@ -20622,16 +20624,16 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 16,
+      "ai_kills": 19,
       "deaths": 3,
-      "favorite_weapon": "Crossbow",
-      "favorite_weapon_kills": 5,
+      "favorite_weapon": "CR-527",
+      "favorite_weapon_kills": 6,
       "first_seen": "2026-12-26T03:12:44.137",
       "ids": [
         "bYr9xww5iBLQ6Nd75JdRz186Rl_KHWDlnqZymnth5AI="
       ],
-      "last_seen": "2026-12-28T04:48:39.459",
-      "longest_ai_kill_m": 64,
+      "last_seen": "2026-12-28T06:23:29.988",
+      "longest_ai_kill_m": 66,
       "longest_ai_kill_weapon": "CR-527",
       "market_income": 0,
       "market_sales": 0,
@@ -20642,12 +20644,13 @@
       "vehicle_trips": 0,
       "weapons": {
         "BK-18": 2,
-        "CR-527": 4,
+        "CR-527": 6,
         "Crossbow": 5,
         "Derringer": 2,
-        "Repeater Carbine": 3
+        "Repeater Carbine": 3,
+        "IJ-70": 1
       },
-      "weapon_master_kills": 5,
+      "weapon_master_kills": 6,
       "is_admin": false,
       "aris_score": 0,
       "aris_score_breakdown": {}
@@ -21389,7 +21392,7 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 167,
+      "ai_kills": 169,
       "deaths": 2,
       "favorite_weapon": "NEMO ARMS OMEN",
       "favorite_weapon_kills": 70,
@@ -21397,7 +21400,7 @@
       "ids": [
         "av0DwFZ9We1mHHBITehwsphBbcd1GCc7Cp4n5dSUEcM="
       ],
-      "last_seen": "2026-12-28T06:00:29.162",
+      "last_seen": "2026-12-28T06:20:15.792",
       "longest_ai_kill_m": 842,
       "longest_ai_kill_weapon": "M70 Tundra",
       "market_income": 952850,
@@ -21405,11 +21408,11 @@
       "name": "Berezino_Master",
       "vehicle_driver_entries": 110,
       "vehicle_passenger_entries": 41,
-      "vehicle_trip_straightline_m": 167728.2,
-      "vehicle_trips": 88,
+      "vehicle_trip_straightline_m": 167734.5,
+      "vehicle_trips": 89,
       "weapons": {
         "Accuracy International AX50": 18,
-        "Barrett Model 98B": 28,
+        "Barrett Model 98B": 30,
         "COLT M4A1 CUSTOM": 10,
         "FX-45": 3,
         "L15 Defense TAN": 1,
@@ -30727,7 +30730,7 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 167,
+      "ai_kills": 169,
       "deaths": 2,
       "favorite_weapon": "NEMO ARMS OMEN",
       "favorite_weapon_kills": 70,
@@ -30735,7 +30738,7 @@
       "ids": [
         "av0DwFZ9We1mHHBITehwsphBbcd1GCc7Cp4n5dSUEcM="
       ],
-      "last_seen": "2026-12-28T06:00:29.162",
+      "last_seen": "2026-12-28T06:20:15.792",
       "longest_ai_kill_m": 842,
       "longest_ai_kill_weapon": "M70 Tundra",
       "market_income": 952850,
@@ -30743,11 +30746,11 @@
       "name": "Berezino_Master",
       "vehicle_driver_entries": 110,
       "vehicle_passenger_entries": 41,
-      "vehicle_trip_straightline_m": 167728.2,
-      "vehicle_trips": 88,
+      "vehicle_trip_straightline_m": 167734.5,
+      "vehicle_trips": 89,
       "weapons": {
         "Accuracy International AX50": 18,
-        "Barrett Model 98B": 28,
+        "Barrett Model 98B": 30,
         "COLT M4A1 CUSTOM": 10,
         "FX-45": 3,
         "L15 Defense TAN": 1,
@@ -31075,7 +31078,7 @@
       "ids": [
         "TmnxLMAcxHaxcrRWuFVZUGPFl6THFLQgf0FzjM_HL3A="
       ],
-      "last_seen": "2026-12-28T06:00:43.196",
+      "last_seen": "2026-12-28T06:03:03.936",
       "longest_ai_kill_m": 490,
       "longest_ai_kill_weapon": "Desert Tech SRS-A2",
       "market_income": 679407,
@@ -31319,13 +31322,13 @@
       "ids": [
         "bvPSP7NqJ7NHusqLi6Zd_Chqn-lCc4buGoJ4Di_0zAQ="
       ],
-      "last_seen": "2026-12-28T05:33:44.245",
+      "last_seen": "2026-12-28T06:09:04.175",
       "longest_ai_kill_m": 745,
       "longest_ai_kill_weapon": "Desert Tech MDRX",
       "market_income": 430823,
       "market_sales": 460,
       "name": "BOT",
-      "vehicle_driver_entries": 420,
+      "vehicle_driver_entries": 422,
       "vehicle_passenger_entries": 0,
       "vehicle_trip_straightline_m": 522910.4,
       "vehicle_trips": 289,
@@ -32122,16 +32125,16 @@
         "FaANk4tVlIfT_iFrem0Imqa3NLZetL_QBDBm7KobqTs=",
         "2) (FaANk4tVlIfT_iFrem0Imqa3NLZetL_QBDBm7KobqTs="
       ],
-      "last_seen": "2026-12-28T05:55:05.092",
+      "last_seen": "2026-12-28T06:08:20.388",
       "longest_ai_kill_m": 395,
       "longest_ai_kill_weapon": "CR-527",
       "market_income": 116546,
       "market_sales": 161,
       "name": "MilanT33",
-      "vehicle_driver_entries": 291,
-      "vehicle_passenger_entries": 9,
+      "vehicle_driver_entries": 292,
+      "vehicle_passenger_entries": 10,
       "vehicle_trip_straightline_m": 483090.3,
-      "vehicle_trips": 286,
+      "vehicle_trips": 287,
       "weapons": {
         "Accuracy International AX50": 1,
         "B&T APC9K": 3,
@@ -32140,6 +32143,7 @@
         "Barrett Model 98B": 3,
         "Blaze": 26,
         "CDX-50 TREMOR": 12,
+        "COLT M4A1 CUSTOM": 1,
         "CR-527": 35,
         "Desert Tech SRS-A2": 4,
         "Engraved Kolt 1911": 1,
@@ -32159,8 +32163,7 @@
         "Repeater Carbine": 1,
         "SG5-K": 9,
         "SK 59/66": 48,
-        "SSG 82": 10,
-        "COLT M4A1 CUSTOM": 1
+        "SSG 82": 10
       },
       "weapon_master_kills": 48,
       "is_admin": false,
@@ -32448,7 +32451,7 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 31,
+      "ai_kills": 33,
       "deaths": 7,
       "favorite_weapon": "CR-527",
       "favorite_weapon_kills": 20,
@@ -32456,19 +32459,19 @@
       "ids": [
         "rOM4orj73gOuXYYdJs45vw5qeFqgdFrc3H65iczLrmM="
       ],
-      "last_seen": "2026-12-27T18:00:05.431",
+      "last_seen": "2026-12-28T06:18:42.005",
       "longest_ai_kill_m": 435,
       "longest_ai_kill_weapon": "CR-550 Savanna",
       "market_income": 80207,
       "market_sales": 56,
       "name": "netahlo",
-      "vehicle_driver_entries": 18,
+      "vehicle_driver_entries": 20,
       "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 15850.4,
-      "vehicle_trips": 14,
+      "vehicle_trip_straightline_m": 16981.2,
+      "vehicle_trips": 16,
       "weapons": {
         "BK-18": 2,
-        "Blaze": 1,
+        "Blaze": 3,
         "CR-527": 20,
         "CR-550 Savanna": 3,
         "Pioneer": 3,
@@ -35897,7 +35900,7 @@
       "ids": [
         "TmnxLMAcxHaxcrRWuFVZUGPFl6THFLQgf0FzjM_HL3A="
       ],
-      "last_seen": "2026-12-28T06:00:43.196",
+      "last_seen": "2026-12-28T06:03:03.936",
       "longest_ai_kill_m": 490,
       "longest_ai_kill_weapon": "Desert Tech SRS-A2",
       "market_income": 679407,
@@ -35968,13 +35971,13 @@
       "ids": [
         "bvPSP7NqJ7NHusqLi6Zd_Chqn-lCc4buGoJ4Di_0zAQ="
       ],
-      "last_seen": "2026-12-28T05:33:44.245",
+      "last_seen": "2026-12-28T06:09:04.175",
       "longest_ai_kill_m": 745,
       "longest_ai_kill_weapon": "Desert Tech MDRX",
       "market_income": 430823,
       "market_sales": 460,
       "name": "BOT",
-      "vehicle_driver_entries": 420,
+      "vehicle_driver_entries": 422,
       "vehicle_passenger_entries": 0,
       "vehicle_trip_straightline_m": 522910.4,
       "vehicle_trips": 289,
@@ -36186,16 +36189,16 @@
         "FaANk4tVlIfT_iFrem0Imqa3NLZetL_QBDBm7KobqTs=",
         "2) (FaANk4tVlIfT_iFrem0Imqa3NLZetL_QBDBm7KobqTs="
       ],
-      "last_seen": "2026-12-28T05:55:05.092",
+      "last_seen": "2026-12-28T06:08:20.388",
       "longest_ai_kill_m": 395,
       "longest_ai_kill_weapon": "CR-527",
       "market_income": 116546,
       "market_sales": 161,
       "name": "MilanT33",
-      "vehicle_driver_entries": 291,
-      "vehicle_passenger_entries": 9,
+      "vehicle_driver_entries": 292,
+      "vehicle_passenger_entries": 10,
       "vehicle_trip_straightline_m": 483090.3,
-      "vehicle_trips": 286,
+      "vehicle_trips": 287,
       "weapons": {
         "Accuracy International AX50": 1,
         "B&T APC9K": 3,
@@ -36204,6 +36207,7 @@
         "Barrett Model 98B": 3,
         "Blaze": 26,
         "CDX-50 TREMOR": 12,
+        "COLT M4A1 CUSTOM": 1,
         "CR-527": 35,
         "Desert Tech SRS-A2": 4,
         "Engraved Kolt 1911": 1,
@@ -36223,8 +36227,7 @@
         "Repeater Carbine": 1,
         "SG5-K": 9,
         "SK 59/66": 48,
-        "SSG 82": 10,
-        "COLT M4A1 CUSTOM": 1
+        "SSG 82": 10
       },
       "weapon_master_kills": 48,
       "is_admin": false,
@@ -37129,7 +37132,7 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 167,
+      "ai_kills": 169,
       "deaths": 2,
       "favorite_weapon": "NEMO ARMS OMEN",
       "favorite_weapon_kills": 70,
@@ -37137,7 +37140,7 @@
       "ids": [
         "av0DwFZ9We1mHHBITehwsphBbcd1GCc7Cp4n5dSUEcM="
       ],
-      "last_seen": "2026-12-28T06:00:29.162",
+      "last_seen": "2026-12-28T06:20:15.792",
       "longest_ai_kill_m": 842,
       "longest_ai_kill_weapon": "M70 Tundra",
       "market_income": 952850,
@@ -37145,11 +37148,11 @@
       "name": "Berezino_Master",
       "vehicle_driver_entries": 110,
       "vehicle_passenger_entries": 41,
-      "vehicle_trip_straightline_m": 167728.2,
-      "vehicle_trips": 88,
+      "vehicle_trip_straightline_m": 167734.5,
+      "vehicle_trips": 89,
       "weapons": {
         "Accuracy International AX50": 18,
-        "Barrett Model 98B": 28,
+        "Barrett Model 98B": 30,
         "COLT M4A1 CUSTOM": 10,
         "FX-45": 3,
         "L15 Defense TAN": 1,
@@ -38503,6 +38506,38 @@
       "aris_score_breakdown": {}
     },
     {
+      "ai_kills": 33,
+      "deaths": 7,
+      "favorite_weapon": "CR-527",
+      "favorite_weapon_kills": 20,
+      "first_seen": "2026-11-07T13:43:52.927",
+      "ids": [
+        "rOM4orj73gOuXYYdJs45vw5qeFqgdFrc3H65iczLrmM="
+      ],
+      "last_seen": "2026-12-28T06:18:42.005",
+      "longest_ai_kill_m": 435,
+      "longest_ai_kill_weapon": "CR-550 Savanna",
+      "market_income": 80207,
+      "market_sales": 56,
+      "name": "netahlo",
+      "vehicle_driver_entries": 20,
+      "vehicle_passenger_entries": 0,
+      "vehicle_trip_straightline_m": 16981.2,
+      "vehicle_trips": 16,
+      "weapons": {
+        "BK-18": 2,
+        "Blaze": 3,
+        "CR-527": 20,
+        "CR-550 Savanna": 3,
+        "Pioneer": 3,
+        "SK 59/66": 2
+      },
+      "weapon_master_kills": 20,
+      "is_admin": false,
+      "aris_score": 0,
+      "aris_score_breakdown": {}
+    },
+    {
       "ai_kills": 98,
       "deaths": 5,
       "favorite_weapon": "SCR 16",
@@ -38562,38 +38597,6 @@
         "SIG SAUER MCX RAPTOR": 1
       },
       "weapon_master_kills": 3,
-      "is_admin": false,
-      "aris_score": 0,
-      "aris_score_breakdown": {}
-    },
-    {
-      "ai_kills": 31,
-      "deaths": 7,
-      "favorite_weapon": "CR-527",
-      "favorite_weapon_kills": 20,
-      "first_seen": "2026-11-07T13:43:52.927",
-      "ids": [
-        "rOM4orj73gOuXYYdJs45vw5qeFqgdFrc3H65iczLrmM="
-      ],
-      "last_seen": "2026-12-27T18:00:05.431",
-      "longest_ai_kill_m": 435,
-      "longest_ai_kill_weapon": "CR-550 Savanna",
-      "market_income": 80207,
-      "market_sales": 56,
-      "name": "netahlo",
-      "vehicle_driver_entries": 18,
-      "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 15850.4,
-      "vehicle_trips": 14,
-      "weapons": {
-        "BK-18": 2,
-        "Blaze": 1,
-        "CR-527": 20,
-        "CR-550 Savanna": 3,
-        "Pioneer": 3,
-        "SK 59/66": 2
-      },
-      "weapon_master_kills": 20,
       "is_admin": false,
       "aris_score": 0,
       "aris_score_breakdown": {}
@@ -41072,7 +41075,7 @@
       "ids": [
         "TmnxLMAcxHaxcrRWuFVZUGPFl6THFLQgf0FzjM_HL3A="
       ],
-      "last_seen": "2026-12-28T06:00:43.196",
+      "last_seen": "2026-12-28T06:03:03.936",
       "longest_ai_kill_m": 490,
       "longest_ai_kill_weapon": "Desert Tech SRS-A2",
       "market_income": 679407,
@@ -41418,13 +41421,13 @@
       "ids": [
         "bvPSP7NqJ7NHusqLi6Zd_Chqn-lCc4buGoJ4Di_0zAQ="
       ],
-      "last_seen": "2026-12-28T05:33:44.245",
+      "last_seen": "2026-12-28T06:09:04.175",
       "longest_ai_kill_m": 745,
       "longest_ai_kill_weapon": "Desert Tech MDRX",
       "market_income": 430823,
       "market_sales": 460,
       "name": "BOT",
-      "vehicle_driver_entries": 420,
+      "vehicle_driver_entries": 422,
       "vehicle_passenger_entries": 0,
       "vehicle_trip_straightline_m": 522910.4,
       "vehicle_trips": 289,
@@ -41598,7 +41601,7 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 167,
+      "ai_kills": 169,
       "deaths": 2,
       "favorite_weapon": "NEMO ARMS OMEN",
       "favorite_weapon_kills": 70,
@@ -41606,7 +41609,7 @@
       "ids": [
         "av0DwFZ9We1mHHBITehwsphBbcd1GCc7Cp4n5dSUEcM="
       ],
-      "last_seen": "2026-12-28T06:00:29.162",
+      "last_seen": "2026-12-28T06:20:15.792",
       "longest_ai_kill_m": 842,
       "longest_ai_kill_weapon": "M70 Tundra",
       "market_income": 952850,
@@ -41614,11 +41617,11 @@
       "name": "Berezino_Master",
       "vehicle_driver_entries": 110,
       "vehicle_passenger_entries": 41,
-      "vehicle_trip_straightline_m": 167728.2,
-      "vehicle_trips": 88,
+      "vehicle_trip_straightline_m": 167734.5,
+      "vehicle_trips": 89,
       "weapons": {
         "Accuracy International AX50": 18,
-        "Barrett Model 98B": 28,
+        "Barrett Model 98B": 30,
         "COLT M4A1 CUSTOM": 10,
         "FX-45": 3,
         "L15 Defense TAN": 1,
@@ -42222,16 +42225,16 @@
         "FaANk4tVlIfT_iFrem0Imqa3NLZetL_QBDBm7KobqTs=",
         "2) (FaANk4tVlIfT_iFrem0Imqa3NLZetL_QBDBm7KobqTs="
       ],
-      "last_seen": "2026-12-28T05:55:05.092",
+      "last_seen": "2026-12-28T06:08:20.388",
       "longest_ai_kill_m": 395,
       "longest_ai_kill_weapon": "CR-527",
       "market_income": 116546,
       "market_sales": 161,
       "name": "MilanT33",
-      "vehicle_driver_entries": 291,
-      "vehicle_passenger_entries": 9,
+      "vehicle_driver_entries": 292,
+      "vehicle_passenger_entries": 10,
       "vehicle_trip_straightline_m": 483090.3,
-      "vehicle_trips": 286,
+      "vehicle_trips": 287,
       "weapons": {
         "Accuracy International AX50": 1,
         "B&T APC9K": 3,
@@ -42240,6 +42243,7 @@
         "Barrett Model 98B": 3,
         "Blaze": 26,
         "CDX-50 TREMOR": 12,
+        "COLT M4A1 CUSTOM": 1,
         "CR-527": 35,
         "Desert Tech SRS-A2": 4,
         "Engraved Kolt 1911": 1,
@@ -42259,8 +42263,7 @@
         "Repeater Carbine": 1,
         "SG5-K": 9,
         "SK 59/66": 48,
-        "SSG 82": 10,
-        "COLT M4A1 CUSTOM": 1
+        "SSG 82": 10
       },
       "weapon_master_kills": 48,
       "is_admin": false,
@@ -43429,7 +43432,7 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 31,
+      "ai_kills": 33,
       "deaths": 7,
       "favorite_weapon": "CR-527",
       "favorite_weapon_kills": 20,
@@ -43437,19 +43440,19 @@
       "ids": [
         "rOM4orj73gOuXYYdJs45vw5qeFqgdFrc3H65iczLrmM="
       ],
-      "last_seen": "2026-12-27T18:00:05.431",
+      "last_seen": "2026-12-28T06:18:42.005",
       "longest_ai_kill_m": 435,
       "longest_ai_kill_weapon": "CR-550 Savanna",
       "market_income": 80207,
       "market_sales": 56,
       "name": "netahlo",
-      "vehicle_driver_entries": 18,
+      "vehicle_driver_entries": 20,
       "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 15850.4,
-      "vehicle_trips": 14,
+      "vehicle_trip_straightline_m": 16981.2,
+      "vehicle_trips": 16,
       "weapons": {
         "BK-18": 2,
-        "Blaze": 1,
+        "Blaze": 3,
         "CR-527": 20,
         "CR-550 Savanna": 3,
         "Pioneer": 3,
@@ -45583,6 +45586,38 @@
       "aris_score_breakdown": {}
     },
     {
+      "ai_kills": 19,
+      "deaths": 3,
+      "favorite_weapon": "CR-527",
+      "favorite_weapon_kills": 6,
+      "first_seen": "2026-12-26T03:12:44.137",
+      "ids": [
+        "bYr9xww5iBLQ6Nd75JdRz186Rl_KHWDlnqZymnth5AI="
+      ],
+      "last_seen": "2026-12-28T06:23:29.988",
+      "longest_ai_kill_m": 66,
+      "longest_ai_kill_weapon": "CR-527",
+      "market_income": 0,
+      "market_sales": 0,
+      "name": "huskycz_2002",
+      "vehicle_driver_entries": 0,
+      "vehicle_passenger_entries": 0,
+      "vehicle_trip_straightline_m": 0.0,
+      "vehicle_trips": 0,
+      "weapons": {
+        "BK-18": 2,
+        "CR-527": 6,
+        "Crossbow": 5,
+        "Derringer": 2,
+        "Repeater Carbine": 3,
+        "IJ-70": 1
+      },
+      "weapon_master_kills": 6,
+      "is_admin": false,
+      "aris_score": 0,
+      "aris_score_breakdown": {}
+    },
+    {
       "ai_kills": 10,
       "deaths": 5,
       "favorite_weapon": "Bizon",
@@ -45667,37 +45702,6 @@
         "SIG SAUER M7": 6
       },
       "weapon_master_kills": 6,
-      "is_admin": false,
-      "aris_score": 0,
-      "aris_score_breakdown": {}
-    },
-    {
-      "ai_kills": 16,
-      "deaths": 3,
-      "favorite_weapon": "Crossbow",
-      "favorite_weapon_kills": 5,
-      "first_seen": "2026-12-26T03:12:44.137",
-      "ids": [
-        "bYr9xww5iBLQ6Nd75JdRz186Rl_KHWDlnqZymnth5AI="
-      ],
-      "last_seen": "2026-12-28T04:48:39.459",
-      "longest_ai_kill_m": 64,
-      "longest_ai_kill_weapon": "CR-527",
-      "market_income": 0,
-      "market_sales": 0,
-      "name": "huskycz_2002",
-      "vehicle_driver_entries": 0,
-      "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 0.0,
-      "vehicle_trips": 0,
-      "weapons": {
-        "BK-18": 2,
-        "CR-527": 4,
-        "Crossbow": 5,
-        "Derringer": 2,
-        "Repeater Carbine": 3
-      },
-      "weapon_master_kills": 5,
       "is_admin": false,
       "aris_score": 0,
       "aris_score_breakdown": {}
@@ -49541,7 +49545,7 @@
       "ids": [
         "TmnxLMAcxHaxcrRWuFVZUGPFl6THFLQgf0FzjM_HL3A="
       ],
-      "last_seen": "2026-12-28T06:00:43.196",
+      "last_seen": "2026-12-28T06:03:03.936",
       "longest_ai_kill_m": 490,
       "longest_ai_kill_weapon": "Desert Tech SRS-A2",
       "market_income": 679407,
@@ -50188,7 +50192,7 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 167,
+      "ai_kills": 169,
       "deaths": 2,
       "favorite_weapon": "NEMO ARMS OMEN",
       "favorite_weapon_kills": 70,
@@ -50196,7 +50200,7 @@
       "ids": [
         "av0DwFZ9We1mHHBITehwsphBbcd1GCc7Cp4n5dSUEcM="
       ],
-      "last_seen": "2026-12-28T06:00:29.162",
+      "last_seen": "2026-12-28T06:20:15.792",
       "longest_ai_kill_m": 842,
       "longest_ai_kill_weapon": "M70 Tundra",
       "market_income": 952850,
@@ -50204,11 +50208,11 @@
       "name": "Berezino_Master",
       "vehicle_driver_entries": 110,
       "vehicle_passenger_entries": 41,
-      "vehicle_trip_straightline_m": 167728.2,
-      "vehicle_trips": 88,
+      "vehicle_trip_straightline_m": 167734.5,
+      "vehicle_trips": 89,
       "weapons": {
         "Accuracy International AX50": 18,
-        "Barrett Model 98B": 28,
+        "Barrett Model 98B": 30,
         "COLT M4A1 CUSTOM": 10,
         "FX-45": 3,
         "L15 Defense TAN": 1,
@@ -50370,13 +50374,13 @@
       "ids": [
         "bvPSP7NqJ7NHusqLi6Zd_Chqn-lCc4buGoJ4Di_0zAQ="
       ],
-      "last_seen": "2026-12-28T05:33:44.245",
+      "last_seen": "2026-12-28T06:09:04.175",
       "longest_ai_kill_m": 745,
       "longest_ai_kill_weapon": "Desert Tech MDRX",
       "market_income": 430823,
       "market_sales": 460,
       "name": "BOT",
-      "vehicle_driver_entries": 420,
+      "vehicle_driver_entries": 422,
       "vehicle_passenger_entries": 0,
       "vehicle_trip_straightline_m": 522910.4,
       "vehicle_trips": 289,
@@ -51118,16 +51122,16 @@
         "FaANk4tVlIfT_iFrem0Imqa3NLZetL_QBDBm7KobqTs=",
         "2) (FaANk4tVlIfT_iFrem0Imqa3NLZetL_QBDBm7KobqTs="
       ],
-      "last_seen": "2026-12-28T05:55:05.092",
+      "last_seen": "2026-12-28T06:08:20.388",
       "longest_ai_kill_m": 395,
       "longest_ai_kill_weapon": "CR-527",
       "market_income": 116546,
       "market_sales": 161,
       "name": "MilanT33",
-      "vehicle_driver_entries": 291,
-      "vehicle_passenger_entries": 9,
+      "vehicle_driver_entries": 292,
+      "vehicle_passenger_entries": 10,
       "vehicle_trip_straightline_m": 483090.3,
-      "vehicle_trips": 286,
+      "vehicle_trips": 287,
       "weapons": {
         "Accuracy International AX50": 1,
         "B&T APC9K": 3,
@@ -51136,6 +51140,7 @@
         "Barrett Model 98B": 3,
         "Blaze": 26,
         "CDX-50 TREMOR": 12,
+        "COLT M4A1 CUSTOM": 1,
         "CR-527": 35,
         "Desert Tech SRS-A2": 4,
         "Engraved Kolt 1911": 1,
@@ -51155,8 +51160,7 @@
         "Repeater Carbine": 1,
         "SG5-K": 9,
         "SK 59/66": 48,
-        "SSG 82": 10,
-        "COLT M4A1 CUSTOM": 1
+        "SSG 82": 10
       },
       "weapon_master_kills": 48,
       "is_admin": false,
@@ -52119,7 +52123,7 @@
       "aris_score_breakdown": {}
     },
     {
-      "ai_kills": 31,
+      "ai_kills": 33,
       "deaths": 7,
       "favorite_weapon": "CR-527",
       "favorite_weapon_kills": 20,
@@ -52127,19 +52131,19 @@
       "ids": [
         "rOM4orj73gOuXYYdJs45vw5qeFqgdFrc3H65iczLrmM="
       ],
-      "last_seen": "2026-12-27T18:00:05.431",
+      "last_seen": "2026-12-28T06:18:42.005",
       "longest_ai_kill_m": 435,
       "longest_ai_kill_weapon": "CR-550 Savanna",
       "market_income": 80207,
       "market_sales": 56,
       "name": "netahlo",
-      "vehicle_driver_entries": 18,
+      "vehicle_driver_entries": 20,
       "vehicle_passenger_entries": 0,
-      "vehicle_trip_straightline_m": 15850.4,
-      "vehicle_trips": 14,
+      "vehicle_trip_straightline_m": 16981.2,
+      "vehicle_trips": 16,
       "weapons": {
         "BK-18": 2,
-        "Blaze": 1,
+        "Blaze": 3,
         "CR-527": 20,
         "CR-550 Savanna": 3,
         "Pioneer": 3,
